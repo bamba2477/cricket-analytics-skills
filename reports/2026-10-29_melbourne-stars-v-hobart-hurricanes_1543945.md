@@ -5,6 +5,17 @@
 **Toss:** Hobart Hurricanes chose to field  
 **Player of the match:** A Sutherland  
 
+<!-- narrative -->
+**Melbourne Stars win by 18 runs thanks to a 109‑run partnership**
+
+Melbourne Stars posted 192/4 in 20.0 overs at a run rate of 9.6, anchored by MM Lanning’s 71 off 52 and A Sutherland’s 57 off 36. The pair added a 109‑run stand off 66 balls, taking the score to 160‑3 by 17.1 overs. The death overs added 61 runs and 2 wickets, with the run‑rate climbing to 12.2, and the Stars survived the late burst of 18 runs in over 14 (I Aery) and 17 runs in over 17 (NJ Carey) before finishing at 192/4.
+
+Hobart Hurricanes fell short at 174/8 in 20.0 overs, run rate 8.7, despite a solid start of 62 runs in the powerplay and a 78‑run middle phase that left them 140/4 at the end of over 15. The chase stalled in the death, where only 34 runs came and 4 wickets fell. Over 19 saw two wickets fall to A Sutherland, and the earlier loss of L Lee for 57 off 33 in the middle phase meant the Hurricanes could not keep pace with the required rate.
+
+Key turning points were the 18‑run over from I Aery, the 17‑run over from NJ Carey, and the two wickets taken by A Sutherland in over 19, which together sealed the Stars’ 18‑run victory.
+
+*Story written by openai/gpt-oss-120b from the computed stats below.*
+
 ## Summary
 - **Melbourne Stars**: 192/4 in 20.0 overs (RR 9.6)
 - **Hobart Hurricanes**: 174/8 in 20.0 overs (RR 8.7, chasing 193)

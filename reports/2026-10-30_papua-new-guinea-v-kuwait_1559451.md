@@ -5,6 +5,17 @@
 **Toss:** Kuwait chose to field  
 **Player of the match:** Yasin Patel  
 
+<!-- narrative -->
+**Kuwait won by 10 wickets, powered by a 123‑run opening partnership**  
+
+Papua New Guinea managed only 119/10 in 39.3 overs, with the powerplay yielding 28 runs for 1 wicket and the middle overs adding 91 runs for 9 wickets. A burst of three wickets fell between overs 19 and 21, and after 15 overs the score was 97 with 23 needed from 35 overs (RRR 0.66). Yasin Patel’s spell of 4/24 in 10.0 overs and Nimish Lathief’s 4/30 in 9.3 overs kept the run rate low at 3.01, while the fall of wickets chart shows the last wicket falling at 119 in the 39.3 over.  
+
+Kuwait’s chase was flawless. The powerplay produced 64 runs without loss at a run rate of 6.4, and the middle phase added another 59 runs at 5.13, taking the total to 123/0 in 21.3 overs (run rate 5.72). The opening stand of 123 runs came from CV Anto’s unbeaten 76 off 67 balls and Meet Bhavsar’s unbeaten 44 off 62 balls, a partnership of 123 off 129 balls.  
+
+Yasin Patel was named player of the match, his tight 2.4 economy and four wickets proving the decisive factor in restricting Papua New Guinea and setting the stage for Kuwait’s untroubled run chase.
+
+*Story written by openai/gpt-oss-120b from the computed stats below.*
+
 ## Summary
 - **Papua New Guinea**: 119/10 in 39.3 overs (RR 3.01)
 - **Kuwait**: 123/0 in 21.3 overs (RR 5.72, chasing 120)

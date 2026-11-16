@@ -5,6 +5,17 @@
 **Toss:** Sri Lanka chose to field  
 **Player of the match:** BM Duckett  
 
+<!-- narrative -->
+**England won by 55 runs, driven by BM Duckett’s 167‑run knock**  
+
+England’s 386/5 came on the back of a steady Powerplay of 62 runs, a dominant Middle phase of 232 runs and a rapid Death spell of 92 runs. The 163‑run partnership between T Banton (74) and BM Duckett set the platform, and Duckett’s 167 from 132 balls anchored the innings as wickets fell only at 163‑1, 270‑2 and 301‑3. LA Dawson’s tight spell of 4/49 helped keep Sri Lanka’s run‑rate in check throughout the innings.  
+
+Sri Lanka’s chase began with 55 runs in the Powerplay but lost a wicket at 13‑1. The Middle phase added 245 runs but saw four more dismissals, including WIA Fernando’s 48 and BKG Mendis’s 89. Turning points such as Over 33 (E Malinga) conceding 18 runs and Over 31 (JE Root) also yielding 18 runs stalled momentum. In the Death, only 31 runs came while five wickets fell, ending at 331/10 in 45.1 overs.  
+
+Key bowlers for England, especially LA Dawson (4/49) and S Baker (2/75), capitalised on the late‑over pressure, while BM Duckett earned Player of the Match for his match‑defining innings.
+
+*Story written by openai/gpt-oss-120b from the computed stats below.*
+
 ## Summary
 - **England**: 386/5 in 50.0 overs (RR 7.72)
 - **Sri Lanka**: 331/10 in 45.1 overs (RR 7.33, chasing 387)

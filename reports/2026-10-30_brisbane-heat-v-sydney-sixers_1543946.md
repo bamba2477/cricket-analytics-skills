@@ -5,6 +5,17 @@
 **Toss:** Sydney Sixers chose to field  
 **Player of the match:** EA Perry  
 
+<!-- narrative -->
+**Sydney Sixers chase 155 to win by 4 wickets, powered by EA Perry’s 58**  
+
+Brisbane Heat set a target of 155 after a steady build‑up. The Powerplay produced 47 runs for 1 wicket, ending at 47/1. A 97‑run partnership between G Redmayne (58 off 44) and C R Knott (57 off 47) carried the score to 117/2 at the close of the middle overs (overs 7‑15). The death overs added 37 runs but also three wickets, with the final wicket falling at 146/5 in the 18.5 over, leaving a total of 154/5.
+
+Sydney Sixers began their chase strongly, posting 53 runs without loss in the first six overs (run rate 8.83). After the first wicket at 53‑1 in the 6.2 over, they kept the required rate manageable, reaching 117/3 by the end of the middle phase (overs 7‑15). A crucial partnership of 53 runs between EA Perry (58 off 38) and S I R Dunkley (37 off 26) steadied the chase through the middle overs.
+
+In the death overs the Sixers added 40 runs for three wickets, finishing at 157/6 in 20 overs. EA Perry’s 58 anchored the innings, while late wickets at 118‑4 and 153‑6 left Sydney just short of the required 155, securing a four‑wicket victory.
+
+*Story written by openai/gpt-oss-120b from the computed stats below.*
+
 ## Summary
 - **Brisbane Heat**: 154/5 in 20.0 overs (RR 7.7)
 - **Sydney Sixers**: 157/6 in 20.0 overs (RR 7.85, chasing 155)

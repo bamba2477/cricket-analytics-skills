@@ -5,6 +5,17 @@
 **Toss:** New South Wales chose to field  
 **Player of the match:** JR Doran  
 
+<!-- narrative -->
+**Tasmania won by 81 runs, the margin built on BM Hope’s 99 and a decisive spell from JM Bird**  
+
+Tasmania posted 427/10 in 119.1 overs, paced at a run‑rate of 3.58. The innings was anchored by BM Hope’s 99 off 182 balls and JR Doran’s 77 off 123, their 181‑run stand turning the match in Tasmania’s favour. Early pressure came when 2 wickets fell in over 10, both credited to JM Bird, but the middle order steadied the ship. A crucial surge came in over 67 when LC Hatcher went for 12 runs, and again in over 111 when BJ Dwarshuis went for 14 runs, yet the total kept climbing to 427.
+
+New South Wales’ reply stalled at 202/10 in 79.2 overs, a run‑rate of 2.55. JM Bird ripped through the chase with figures of 4/39 in 15.0 overs at an economy of 2.6, while BJ Dwarshuis added 4/85 in 22.0 overs. L Shaw’s 45 off 57 was the only bright spot, but the steady pressure from Tasmania’s bowlers kept the scoring rate low and the side fell well short of the target.
+
+Following on, New South Wales managed 144/10 in 50.2 overs at 2.86 runs per over. JM Bird again proved decisive, taking 3/26 in 9.0 overs (economy 2.89), and GT Bell’s 2/13 in 13.0 overs (economy 1.0) wrapped up the innings. The earlier turning points – the 12‑run over from Hatcher and the 14‑run over from Dwarshuis – had already shifted momentum, and Tasmania’s disciplined bowling sealed a victory by 81 runs.
+
+*Story written by openai/gpt-oss-120b from the computed stats below.*
+
 ## Summary
 - **Tasmania**: 427/10 in 119.1 overs (RR 3.58)
 - **New South Wales**: 202/10 in 79.2 overs (RR 2.55)

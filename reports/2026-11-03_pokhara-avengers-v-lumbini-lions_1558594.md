@@ -5,6 +5,15 @@
 **Toss:** Lumbini Lions chose to field  
 **Player of the match:** R Trumpelmann  
 
+<!-- narrative -->
+**Lumbini Lions chase down 98 with eight wickets in hand, driven by a 77‑run partnership**  
+
+Pokhara Avengers slumped early, losing three wickets in the powerplay as the score sat at 23/3 after six overs. A further three wickets fell between overs 15 and 17, and over 18 S Malla went for 15 runs, leaving the Avengers at 97/9 after their full quota. Their death overs produced 46 runs but also three more dismissals, with the final wicket falling at 19.2 overs (C Karunaratne, 25 off 17). R Trumpelmann’s spell of 3/16 in four overs (economy 4.0) and TR Bhandari’s 2/22 (economy 5.5) kept the total low.
+
+Lumbini Lions answered with a steady start, posting 43 runs for two wickets in the powerplay (run rate 7.17). The middle overs added 55 runs without loss, taking the score to 98/2 in 11.4 overs (run rate 8.4). A decisive 77‑run stand off 58 balls between RK Paudel (47 off 32) and N Dickwella (27 off 26) carried the chase, and the Lions reached the target with eight wickets in hand. R Trumpelmann earned player of the match for his three‑wicket haul.
+
+*Story written by openai/gpt-oss-120b from the computed stats below.*
+
 ## Summary
 - **Pokhara Avengers**: 97/9 in 20.0 overs (RR 4.85)
 - **Lumbini Lions**: 98/2 in 11.4 overs (RR 8.4, chasing 98)

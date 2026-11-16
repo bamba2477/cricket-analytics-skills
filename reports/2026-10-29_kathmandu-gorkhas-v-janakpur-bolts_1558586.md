@@ -5,6 +5,17 @@
 **Toss:** Kathmandu Gorkhas chose to bat  
 **Player of the match:** Rahul Yadav  
 
+<!-- narrative -->
+**Janakpur Bolts chase down 116 with MM Ali’s unbeaten 58 to win by 8 wickets**
+
+Kathmandu Gorkhas never got past the middle phase. After a Powerplay of 36 runs for 3 wickets (overs 1‑6), they added 56 runs but lost another 3 wickets in the middle (overs 7‑15), leaving them at 92/6. Rahul Yadav struck twice in over 17, taking 2 wickets as the death overs yielded only 23 runs for the final 4 wickets, ending on 115/10 in 19.3 overs with a run rate of 5.9. The fall of wickets at 6‑1, 19‑2, 29‑3 and 47‑4 shows how quickly the top order collapsed.
+
+Janakpur Bolts steadied early, reaching 39/2 in the Powerplay (overs 1‑6) and then piled on 51 runs without loss in the middle (overs 7‑15) to sit on 90/2. A calm partnership of 79 runs between Saif Hassan (40 off 39) and MM Ali (58 not out) carried them through the death overs, adding 26 runs in the final phase (overs 16‑20) to finish on 116/2 in 17.2 overs at a run rate of 6.69. The early wicket of TR Das at 7‑1 and Mayan Yadav at 37‑2 were the only setbacks.
+
+Rahul Yadav’s 4/31 and the unbeaten 58 from MM Ali were the decisive figures, earning Rahul Yadav the player‑of‑the‑match award as Janakpur Bolts secured the victory.
+
+*Story written by openai/gpt-oss-120b from the computed stats below.*
+
 ## Summary
 - **Kathmandu Gorkhas**: 115/10 in 19.3 overs (RR 5.9)
 - **Janakpur Bolts**: 116/2 in 17.2 overs (RR 6.69, chasing 116)

@@ -5,6 +5,15 @@
 **Toss:** India chose to field  
 **Player of the match:** GD Phillips  
 
+<!-- narrative -->
+**New Zealand won by 87 runs, powered by GD Phillips’ 107 off 49 balls.**
+
+New Zealand’s 259/7 came from a solid Powerplay of 67 runs and 2 wickets (run rate 11.17) and a steady Middle phase of 107 runs and 2 wickets (run rate 11.89). The surge after over 3, when MP Yadav went for 20 runs, was amplified by a 115‑run partnership (off 40 balls) between MG Bracewell 65 off 25 and GD Phillips, while a 59‑run stand (off 31 balls) with FH Allen added further momentum. The Death overs added 85 runs and 3 wickets (run rate 17.0), despite Nithish Kumar Reddy’s costly over of 32 runs and two wickets falling in over 1 to JA Duffy.
+
+India’s reply stalled at 172/9. The Powerplay yielded 61 runs but 4 wickets (run rate 10.17), with JA Duffy claiming two early wickets in over 1 and another two in over 9 (MJ Santner). MP Yadav’s expensive spell (3/48, economy 12.0) and a run‑heavy over 16 (32 runs) kept the required rate high. The Middle phase added 72 runs for 4 wickets (run rate 8.0) and the Death overs produced only 39 runs for 1 wicket (run rate 7.8), leaving India 87 runs short of the 260 target.
+
+*Story written by openai/gpt-oss-120b from the computed stats below.*
+
 ## Summary
 - **New Zealand**: 259/7 in 20.0 overs (RR 12.95)
 - **India**: 172/9 in 20.0 overs (RR 8.6, chasing 260)

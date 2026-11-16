@@ -4,6 +4,15 @@
 **Result:** Biratnagar Kings won by 35 runs  
 **Toss:** Sudur Paschim Royals chose to field  
 
+<!-- narrative -->
+**Biratnagar Kings win by 35 runs as a 21.0 run‑rate powerplay fuels 105/2**  
+
+Biratnagar Kings exploded in the powerplay, posting 105 runs at a run rate of 21.0 in just five overs while losing only two wickets. The Royals’ bowlers leaked 35 runs in the first over (KTH Ratnayake) and 25 runs in the second over (H Dhami), followed by another 18 runs in the second over from AD Mathews and 25 runs in the fifth over from Pratis GC. The burst was anchored by GSNFG Jayasuriya’s 39 off 11 balls before being dismissed lbw by A Bohara (2/28, econ 14.0), and Lokesh Bam’s 25 off 10 balls (c DS Airee b A Bohara). AD Russell added an unbeaten 29 off 10 balls, and a 68‑run partnership off 16 balls between Jayasuriya and Bam set the platform for the total.
+
+Sudur Paschim Royals could only muster 70 runs for three wickets in their five‑over chase, at a run rate of 14.0, falling short of the 106 needed. Early blows came with SE Rutherford out on the first ball and DS Airee dismissed at 1.3 overs, leaving the side 35‑3 after SA Zaib’s dismissal at 3.4 overs. AD Russell’s tight spell (1/8, econ 4.0) and the Royals’ own bowlers struggled, conceding 25 runs in a single over from Pratis GC and 18 runs from Rupesh Singh (1/18, econ 18.0). SC Kuggeleijn’s late 28 off 6 balls and Aarif Sheikh’s 17 off 8 offered resistance, but the chase stalled at 70/3, handing Biratnagar Kings a 35‑run victory.
+
+*Story written by openai/gpt-oss-120b from the computed stats below.*
+
 ## Summary
 - **Biratnagar Kings**: 105/2 in 5.0 overs (RR 21.0)
 - **Sudur Paschim Royals**: 70/3 in 5.0 overs (RR 14.0, chasing 106)

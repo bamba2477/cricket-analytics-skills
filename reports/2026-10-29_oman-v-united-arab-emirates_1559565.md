@@ -5,6 +5,15 @@
 **Toss:** United Arab Emirates chose to field  
 **Player of the match:** Awais Ali Shah  
 
+<!-- narrative -->
+**United Arab Emirates clinched a 4‑wicket win, powered by Awais Ali Shah’s 5/33 spell**  
+
+Oman posted 196/10 in 45.1 overs, with Jatinder Singh anchoring the innings on 88 from 107 balls and a 93‑run partnership with AR Bisht. The UAE bowlers kept the run rate low in the powerplay, 36 runs for 2 wickets, and added 145 runs for 5 wickets in the middle overs. A turning point came in over 39 when Awais Ali Shah claimed two wickets, reducing Oman to 180/6, and he finished with figures of 5/33. Oman’s death overs yielded only 15 runs for 3 wickets, leaving them 42 runs short with 10 overs remaining.  
+
+Chasing 197, the United Arab Emirates reached 199/6 in 47.3 overs. The innings began steadily with 34 runs for 1 wicket in the powerplay, then 121 runs for 4 wickets in the middle phase. A 69‑run stand between Muhammad Shahdad (21) and A Sharma (49) steadied the chase, while a late 55‑run partnership between Awais Ali Shah (21*) and Waseem Muhammad (43 off 35) propelled the side home. The death overs added 44 runs for 1 wicket, and the UAE sealed the win with just two balls to spare.
+
+*Story written by openai/gpt-oss-120b from the computed stats below.*
+
 ## Summary
 - **Oman**: 196/10 in 45.1 overs (RR 4.34)
 - **United Arab Emirates**: 199/6 in 47.3 overs (RR 4.19, chasing 197)

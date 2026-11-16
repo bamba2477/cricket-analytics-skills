@@ -5,6 +5,17 @@
 **Toss:** Melbourne Stars chose to field  
 **Player of the match:** A Wellington  
 
+<!-- narrative -->
+**Adelaide Strikers win by 21 runs thanks to a 76‑run onslaught in the death overs**  
+
+The Strikers posted 185/2 in 20 overs, cruising through the powerplay with 46 runs and no wickets and adding 63 runs for the loss of one wicket in the middle overs. L Wolvaardt anchored the innings with 70 from 50 balls, while TM McGrath supplied a quick‑fire 43‑run unbeaten knock; their 82‑run partnership off 62 balls set the platform for a lethal death‑phase surge of 76 runs and one wicket, taking the total to 185/2.  
+
+Melbourne Stars replied with 164/7, matching the Strikers’ brisk start by scoring 56 runs in the first six overs. However, the middle spell slipped, yielding 70 runs for four wickets, and the death overs produced just 38 runs for three more dismissals. A Wellington’s spell of 3/28 in four overs, including the wicket of MM Lanning, and E Larosa’s 2/23 proved decisive, while DR Gibson’s expensive over of 22 runs in the 19th over and A Sutherland’s 20‑run over in the 20th helped seal the Strikers’ advantage.  
+
+Key turning points came when two wickets fell in over 9 to Wellington, and another pair fell in over 16 to Larosa, leaving the Stars needing a steep run rate in the final five overs. The Strikers’ late‑phase firepower and disciplined bowling held firm, delivering a 21‑run victory.
+
+*Story written by openai/gpt-oss-120b from the computed stats below.*
+
 ## Summary
 - **Adelaide Strikers**: 185/2 in 20.0 overs (RR 9.25)
 - **Melbourne Stars**: 164/7 in 20.0 overs (RR 8.2, chasing 186)

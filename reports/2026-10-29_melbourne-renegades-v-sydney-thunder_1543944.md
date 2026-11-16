@@ -5,6 +5,17 @@
 **Toss:** Sydney Thunder chose to field  
 **Player of the match:** G Voll  
 
+<!-- narrative -->
+**Sydney Thunder chase 139 to win by 6 wickets, G Voll’s 4/26 spell proves decisive**
+
+Melbourne Renegades set a target of 139 after a steady Powerplay that produced 41 runs without loss. The Middle phase added 61 runs but saw three wickets tumble between overs 11 and 13, leaving the score at 84/3. The Death overs delivered five more dismissals, including a burst of three wickets in over 17 credited to G Voll and two in over 18 by N de Klerk, ending the innings at 138/9.
+
+Sydney Thunder’s chase began with 47 runs for the loss of one wicket in the Powerplay. A steady middle spell added 76 runs for only one wicket, taking the score to 123/2. The partnership of HC Knight and A Learoyd, worth 62 runs off 44 balls, carried the side through the final overs, and a quick 17‑run push in the Death phase saw them finish at 140/4 in 17.0 overs, securing victory by 6 wickets.
+
+Key contributions came from G Voll, who claimed 4/26 with the ball and added 25 runs, and A Learoyd’s 48 off 37 balls. The early wickets taken by G Voll in the Renegades innings and the steady run‑rate of 8.24 in Thunder’s chase were the decisive factors.
+
+*Story written by openai/gpt-oss-120b from the computed stats below.*
+
 ## Summary
 - **Melbourne Renegades**: 138/9 in 20.0 overs (RR 6.9)
 - **Sydney Thunder**: 140/4 in 17.0 overs (RR 8.24, chasing 139)
