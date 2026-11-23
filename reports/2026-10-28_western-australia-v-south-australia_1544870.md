@@ -5,6 +5,15 @@
 **Toss:** Western Australia chose to bat  
 **Player of the match:** CT Bancroft  
 
+<!-- narrative -->
+**Western Australia win by 105 runs as a huge first‑innings total and early wickets seal the game**
+
+Western Australia posted 406/5 in 116.0 overs, anchored by CT Bancroft’s 186 off 341 balls and J Goodwin’s 108 off 222 balls. Their 244‑run partnership set the platform, while CK Wasley added an unbeaten 60. Early breakthroughs came in over 7 when two wickets fell to JA Richardson, and over 8 yielded 14 runs, keeping South Australia under pressure. A costly over 113 from BAD Manenti went for 15 runs, further denting the chase.
+
+South Australia could only muster 154/10 in 37.1 overs, with JA Richardson claiming 3/29 in 9.0 overs and AC Agar 2/35 in 7.0 overs. In reply, Western Australia’s bowlers – B Doggett 4/51 in 16.0 overs and AC Agar 2/34 in 12.0 overs – restricted them. South Australia’s second innings reached 316/10 in 100.2 overs, highlighted by MW Harvey’s 90 off 143 balls and a 142‑run stand with NA McSweeney (66). Despite the effort, the deficit from the first innings left them 105 runs short, handing Western Australia a comprehensive victory.
+
+*Story written by openai/gpt-oss-120b from the computed stats below.*
+
 ## Summary
 - **Western Australia**: 406/5 in 116.0 overs (RR 3.5)
 - **South Australia**: 154/10 in 37.1 overs (RR 4.14)

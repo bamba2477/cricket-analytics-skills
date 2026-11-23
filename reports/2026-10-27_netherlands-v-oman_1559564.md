@@ -5,6 +5,15 @@
 **Toss:** Oman chose to field  
 **Player of the match:** BFW de Leede  
 
+<!-- narrative -->
+**Netherlands crush Oman by 106 runs, powered by BFW de Leede’s unbeaten 145.**
+
+The Dutch innings exploded from the start, posting 91 runs for no loss in the Powerplay (overs 1‑10) and adding 182 runs for three wickets in the middle overs (11‑40) before finishing the Death phase (41‑50) with 98 runs and two wickets to reach 371/5 in the full 50 overs. BFW de Leede anchored the chase with 145 from 110 balls, while C de Lange contributed a century (102 off 91) and the pair built a 154‑run partnership. Early wickets fell at 102‑1 (MP O'Dowd, 11.4) and 110‑2 (NRJ Croes, 15.1), but the middle order steadied the ship and the late surge sealed the massive total.
+
+Oman’s reply stalled early, managing only 36 runs for one wicket in the Powerplay (overs 1‑10). The middle overs (11‑40) produced 181 runs but cost six wickets, leaving them 217/7. The Death overs (41‑50) added just 48 runs for three more wickets, and crucial turning points came when Over 47 (Mujibur Ali) went for 16 runs and Over 50 (Hassnain Shah) went for 21 runs, pushing the required run‑rate beyond reach. Zikria Islam’s quick 77 from 46 balls was not enough as the side fell to 265/10 in 49.3 overs, falling 106 runs short of the target.
+
+*Story written by openai/gpt-oss-120b from the computed stats below.*
+
 ## Summary
 - **Netherlands**: 371/5 in 50.0 overs (RR 7.42)
 - **Oman**: 265/10 in 49.3 overs (RR 5.35, chasing 372)

@@ -5,6 +5,17 @@
 **Toss:** India chose to field  
 **Player of the match:** Abhishek Sharma  
 
+<!-- narrative -->
+**India won by 6 wickets thanks to Abhishek Sharma’s 113 off 38 balls**  
+
+New Zealand posted 198/3 in 20.0 overs, building 58 runs in the Powerplay (overs 1‑6) and adding 88 runs in the Middle (overs 7‑15) before a clean Death spell of 52 runs. DJ Mitchell anchored the chase with 89 (52) and an 86‑run partnership with FH Allen, while BJ Jacobs contributed 39 (23). Early pressure came from JA Duffy’s 26 runs in Over 1, B Kumar’s 16 in Over 3 and Prince Yadav’s 16 in Over 8, but New Zealand’s bowlers kept the run rate around 9‑10 in each phase.
+
+India exploded in the Powerplay, scoring 118 runs without loss at a run rate of 19.67, driven by the 133‑run stand between V Suryavanshi (45 (19)) and Abhishek Sharma. The Middle phase added 81 runs while four wickets fell, with a run rate of 11.05. MJ Fisher’s expensive over of 23 runs in Over 8 marked a turning point, yet Sharma’s 113 (38) and the 45‑run partnership with SV Samson (45 off 17 balls) carried the chase to 199/4 in 13.2 overs at 14.93 run rate.
+
+Abhishek Sharma earned Player of the Match for his unbeaten 113, the decisive contribution that turned a 198 target into a 199‑run victory.
+
+*Story written by openai/gpt-oss-120b from the computed stats below.*
+
 ## Summary
 - **New Zealand**: 198/3 in 20.0 overs (RR 9.9)
 - **India**: 199/4 in 13.2 overs (RR 14.93, chasing 199)

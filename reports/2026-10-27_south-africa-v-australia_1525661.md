@@ -5,6 +5,17 @@
 **Toss:** Australia chose to field  
 **Player of the match:** SR Harmer  
 
+<!-- narrative -->
+**South Africa win by 176 runs as SR Harmer’s 6/16 spell clinches the game**
+
+South Africa posted 329/10 in 82.3 overs, anchored by a 158‑run stand between AK Markram and MJ Ackerman and a 95‑run partnership of M Jansen and RD Rickelton. Australia answered with 429/10 in 125.1 overs, highlighted by JP Inglis’s 102 and AT Carey’s 80, before South Africa bowled them out for 111 in 57.1 overs to seal a win by 176 runs.
+
+The turning points arrived early. Over 22 PJ Cummins went for 12 runs and over 25 MA Starc went for 18, giving Australia momentum. The tide turned when two wickets fell in over 57, two more in over 81 and another two in over 83 – all credited to MA Starc. SR Harmer struck twice in over 18, and later over 35 K Rabada went for 16 while over 89 G Coetzee went for 13, tightening the pressure.
+
+SR Harmer’s spell of 6/16 in 21.1 overs was decisive, supported by MA Starc’s 6/72 in 16.3 overs. Harmer’s economy of 0.76 and Starc’s 4.36 kept the run flow in check, turning the match in South Africa’s favour.
+
+*Story written by openai/gpt-oss-120b from the computed stats below.*
+
 ## Summary
 - **South Africa**: 329/10 in 82.3 overs (RR 3.99)
 - **Australia**: 429/10 in 125.1 overs (RR 3.43)

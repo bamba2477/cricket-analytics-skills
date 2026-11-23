@@ -5,6 +5,17 @@
 **Toss:** Sri Lanka chose to field  
 **Player of the match:** D Madushanka  
 
+<!-- narrative -->
+**Sri Lanka chase down 111 with PHKD Mendis’ unbeaten 62 to win by 8 wickets**
+
+Pakistan’s innings stalled early, managing only 47 runs for 3 wickets in the Powerplay (overs 1‑10) before a burst of wickets between overs 13 and 15 reduced them to 61/5. D Madushanka’s spell of 5/34 in 8.3 overs, including the wicket of Shaheen Shah Afridi at 25.3 overs, capped a middle‑phase that saw Pakistan finish on 110/10 in 25.3 overs at a run rate of 4.31.
+
+Sri Lanka’s reply was built on a dominant Powerplay of 70 runs for 2 wickets (overs 1‑10) at a run rate of 7.0. PHKD Mendis anchored the chase with 62 off 60 balls, remaining not out, while a 52‑run partnership with P Rathnayake (56 balls) carried the side past the target in 18.1 overs at a run rate of 6.28. The early wicket of WIA Fernando at 6.5 overs (50 runs) was the only setback before the chase steadied.
+
+Key moments included Over 4 (Naseem Shah) conceding 15 runs and the early loss of three wickets by 15 overs, which left Pakistan needing 63 runs from 44 overs after 6 overs (run‑rate 1.43). Sri Lanka’s steady middle‑phase of 44 runs without loss after the Powerplay ensured the chase was completed comfortably.
+
+*Story written by openai/gpt-oss-120b from the computed stats below.*
+
 ## Summary
 - **Pakistan**: 110/10 in 25.3 overs (RR 4.31)
 - **Sri Lanka**: 114/2 in 18.1 overs (RR 6.28, chasing 111)

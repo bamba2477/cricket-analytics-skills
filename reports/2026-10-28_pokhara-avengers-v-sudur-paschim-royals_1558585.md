@@ -5,6 +5,17 @@
 **Toss:** Sudur Paschim Royals chose to field  
 **Player of the match:** DS Airee  
 
+<!-- narrative -->
+**Sudur Paschim Royals chase down 146 with six wickets, powered by DS Airee’s 51‑run knock.**
+
+Pokhara Avengers set a target of 146 after a mixed effort across the three phases. The powerplay produced 51 runs for the loss of two wickets, but the middle overs slowed to 52 runs for three wickets, and the death overs added 42 runs for two wickets, ending at 145/7. Key turning points were overs 4 and 20, each conceding 15 runs, and the fall of wickets at 14, 49, 68, 78, 83, 115 and 117, which left them 128 for 5 after 15 overs and needing just 18 from the final five overs.
+
+Sudur Paschim Royals answered with a steady chase, matching the powerplay output of 51 runs for two wickets and then accelerating in the middle overs with 77 runs for one wicket to reach 128/3. A crucial 74‑run partnership (off 54 balls) between I Pandey (37) and DS Airee (51 not out) carried them past the target, and they finished at 148/4 in 16.5 overs. The death overs added 20 runs for one wicket, sealing the win.
+
+The Royals’ bowlers kept the Avengers in check, with A Kharel returning figures of 3/23 in three overs (economy 7.67) and H Dhami delivering 1/14 in three overs (economy 4.67). On the batting side, DS Airee’s strike rate of 141.7 and the late surge from I Pandey ensured the chase stayed ahead of the required run rate, earning Airee the player‑of‑the‑match award.
+
+*Story written by openai/gpt-oss-120b from the computed stats below.*
+
 ## Summary
 - **Pokhara Avengers**: 145/7 in 20.0 overs (RR 7.25)
 - **Sudur Paschim Royals**: 148/4 in 16.5 overs (RR 8.79, chasing 146)

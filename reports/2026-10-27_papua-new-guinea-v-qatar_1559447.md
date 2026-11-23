@@ -5,6 +5,15 @@
 **Toss:** Papua New Guinea chose to bat  
 **Player of the match:** Muhammad Asim  
 
+<!-- narrative -->
+**Qatar won by 9 wickets, powered by Shahzeb Afridi’s 85 runs**  
+
+Papua New Guinea’s innings began brightly with a powerplay of 66 runs and no wickets in the first ten overs, but the momentum shifted when over 4 (SI Kamea) went for 20 runs and over 10 (A Vala) went for 18 runs. The middle phase saw all ten wickets fall for 89 runs, with Muhammad Asim claiming 5/34 in his ten overs and Owais Ahmed adding 3/30. TP Ura’s 52 from 44 balls and a 86‑run partnership with S Bau could not stop the collapse, and the final wicket fell at 155/10 in 36.3 overs.
+
+Qatar’s reply was dominated by a blistering powerplay of 121 runs without loss, driven by Shahzeb Afridi’s 85 from 35 balls and a 130‑run stand with Zubair Ali. Afridi was dismissed at 130‑1 in 10.5 overs, but Ali’s unbeaten 58 off 44 balls carried the chase to 157/1 in 14.5 overs, well above the required 156. The only bowler to take a wicket was KV Morea, who returned 1/54 in 5.5 overs, while the other bowlers conceded runs at high economies.
+
+*Story written by openai/gpt-oss-120b from the computed stats below.*
+
 ## Summary
 - **Papua New Guinea**: 155/10 in 36.3 overs (RR 4.25)
 - **Qatar**: 157/1 in 14.5 overs (RR 10.58, chasing 156)

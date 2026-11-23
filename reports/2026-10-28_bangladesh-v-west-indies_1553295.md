@@ -5,6 +5,17 @@
 **Toss:** Bangladesh chose to bat  
 **Player of the match:** JA Warrican  
 
+<!-- narrative -->
+**West Indies clinch Test win by 8 wickets as JA Warrican’s five‑for turns the tide**
+
+Bangladesh set a target of 272 runs in their first innings, anchored by Shadman Islam’s 105 from 234 balls. West Indies bowlers ripped through the line‑up: JA Warrican claimed 5 / 53 in 23.4 overs, RL Chase added 5 / 36 in 15.4 overs and Nayeem Hasan took 4 / 33 in 10.5 overs. The breakthrough came in over 11 when RL Chase dismissed two batsmen, and again in over 98 when JA Warrican removed a further two, leaving Bangladesh 221 / 4 at the fall of Shadman Islam.
+
+In reply West Indies were bowled out for 245 runs. JD Campbell contributed 54, T Chanderpaul 56 and JP Greaves 46, but Bangladesh’s attack struck back. Nayeem Hasan’s 4 / 33 and Taijul Islam’s 2 / 76 kept the run rate in check, and a pair of wickets fell in over 81 under Nayeem Hasan’s spell. Despite the effort, Bangladesh could not defend the modest total.
+
+Bangladesh’s second innings collapsed to 142 / 10, with RL Chase again on fire, taking 5 / 36 and dismissing the tail. West Indies needed just 170 runs to win and chased it down with eight wickets in hand. BA King smashed 81 not out from 115 balls, JD Campbell added 49, and a steady partnership of 112 runs carried the visitors to 170 / 2 in 35.1 overs, sealing an eight‑wicket victory.
+
+*Story written by openai/gpt-oss-120b from the computed stats below.*
+
 ## Summary
 - **Bangladesh**: 272/10 in 97.4 overs (RR 2.78)
 - **West Indies**: 245/10 in 82.5 overs (RR 2.96)

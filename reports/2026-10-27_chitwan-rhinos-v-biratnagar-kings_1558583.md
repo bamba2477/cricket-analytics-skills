@@ -5,6 +5,15 @@
 **Toss:** Biratnagar Kings chose to field  
 **Player of the match:** KS Airee  
 
+<!-- narrative -->
+**Chitwan Rhinos win by 8 runs, powered by KS Airee’s 4/26 in the death overs**
+
+The Rhinos posted 157/3 in 20 overs, cruising through the Powerplay with 50 runs and no wickets (run rate 8.33) and adding 55 runs for three wickets in the middle overs (run rate 6.11). DJ Malan anchored the innings with 70 off 50 balls, while a 67‑run partnership (46 balls) between DR Mousley and RS Bopara finished the death phase with 52 runs and no wickets (run rate 10.4). Over 16, KS Airee conceded 18 runs but then struck twice in over 18, and again in over 19, delivering the two wickets that sealed the final total.
+
+Biratnagar Kings replied with 149/10 in 19.3 overs, falling short of the 158 target. Their Powerplay yielded 46 runs for one wicket (run rate 7.67) and the middle overs added 68 runs for three wickets (run rate 7.56). The death overs produced only 35 runs while six wickets fell, including a burst in over 5 that gave away 17 runs. KS Airee’s spell of 4/26 (economy 6.5) and R Dhakal’s 2/25 (economy 8.33) dismantled the chase, leaving the Kings 8 runs short.
+
+*Story written by openai/gpt-oss-120b from the computed stats below.*
+
 ## Summary
 - **Chitwan Rhinos**: 157/3 in 20.0 overs (RR 7.85)
 - **Biratnagar Kings**: 149/10 in 19.3 overs (RR 7.64, chasing 158)

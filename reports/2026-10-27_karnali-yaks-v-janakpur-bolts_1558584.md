@@ -5,6 +5,17 @@
 **Toss:** Janakpur Bolts chose to field  
 **Player of the match:** UBS Thakuri  
 
+<!-- narrative -->
+**Karnali Yaks win by 19 runs thanks to UBS Thakuri’s three‑wicket spell**  
+
+Karnali Yaks posted 132/9 in 20.0 overs, cruising through the powerplay with 38 runs for 3 wickets and adding 65 runs for 2 wickets in the middle overs to reach 103/5 at the end of the 15th over. Ariful Islam anchored the innings with 43 from 29 balls, while his 42‑run stand with P Sarraf (42 off 40 balls) steadied the chase. A crucial double‑wicket burst in over 13 by Harmeet Singh (2 wickets) slowed the flow, but the Yaks recovered to finish the death phase with 29 runs for 4 wickets, ending at 132/9.
+
+Janakpur Bolts replied with 113/10 in 19.3 overs. Their powerplay yielded 32 runs for 2 wickets, and the middle overs added 62 runs for 4 wickets, leaving them 94/6 at the close of the 15th over. A 32‑run partnership between Harmeet Singh and JDS Neesham (32 off 20 balls) gave them hope, but two wickets fell in over 10 by Hussain Talat (2 wickets) and another double‑wicket spell in over 16 by UBS Thakuri (2 wickets), curbing the run‑rate in the death overs to 4.22. The Bolts could only muster 19 runs for 4 wickets in the final five overs, falling short of the target.
+
+UBS Thakuri’s figures of 3/22 in 4.0 overs earned him player of the match and proved the decisive factor in the Yaks’ 19‑run victory.
+
+*Story written by openai/gpt-oss-120b from the computed stats below.*
+
 ## Summary
 - **Karnali Yaks**: 132/9 in 20.0 overs (RR 6.6)
 - **Janakpur Bolts**: 113/10 in 19.3 overs (RR 5.79, chasing 133)
