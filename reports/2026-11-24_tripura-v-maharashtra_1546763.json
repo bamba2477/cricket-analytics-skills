@@ -1,0 +1,1211 @@
+{
+ "match": {
+  "teams": [
+   "Tripura",
+   "Maharashtra"
+  ],
+  "dates": [
+   "2026-11-24"
+  ],
+  "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",
+  "city": "New Chandigarh",
+  "event": "Syed Mushtaq Ali Trophy",
+  "match_number": null,
+  "match_type": "T20",
+  "overs": 20,
+  "toss": {
+   "decision": "field",
+   "winner": "Maharashtra"
+  },
+  "player_of_match": [
+   "Vivek Shelar"
+  ],
+  "result": "Maharashtra won by 5 wickets"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "Tripura",
+   "batting_team": "Tripura",
+   "bowling_team": "Maharashtra",
+   "super_over": false,
+   "total": 181,
+   "wickets": 9,
+   "overs": "20.0",
+   "run_rate": 9.05,
+   "target": null,
+   "extras": {
+    "wides": 3,
+    "byes": 1
+   },
+   "batting": [
+    {
+     "name": "Mandeep Singh",
+     "dismissal": "c R Sonawane b Vivek Shelar",
+     "runs": 40,
+     "balls": 24,
+     "dots": 10,
+     "fours": 7,
+     "sixes": 1,
+     "strike_rate": 166.7
+    },
+    {
+     "name": "Arkaprabha Sinha",
+     "dismissal": "c SA Veer b VK Ostwal",
+     "runs": 30,
+     "balls": 18,
+     "dots": 4,
+     "fours": 3,
+     "sixes": 1,
+     "strike_rate": 166.7
+    },
+    {
+     "name": "ST Paul",
+     "dismissal": "b PH Solanki",
+     "runs": 7,
+     "balls": 6,
+     "dots": 2,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 116.7
+    },
+    {
+     "name": "AB Bhowmik",
+     "dismissal": "c SA Veer b VK Ostwal",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "L Thareja",
+     "dismissal": "b Vivek Shelar",
+     "runs": 29,
+     "balls": 30,
+     "dots": 10,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 96.7
+    },
+    {
+     "name": "Manisankar Murasingh",
+     "dismissal": "c VK Ostwal b Vivek Shelar",
+     "runs": 66,
+     "balls": 33,
+     "dots": 7,
+     "fours": 5,
+     "sixes": 5,
+     "strike_rate": 200.0
+    },
+    {
+     "name": "AB Barman",
+     "dismissal": "run out (R Sonawane, Mukesh Choudhary)",
+     "runs": 4,
+     "balls": 4,
+     "dots": 0,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "Saurabh Das",
+     "dismissal": "c Mukesh Choudhary b Vivek Shelar",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "AK Sarkar",
+     "dismissal": "run out (R Sonawane, Vivek Shelar)",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "VK Saha",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "dots": 0,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "CK Paul",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Mukesh Choudhary",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 49,
+     "wickets": 0,
+     "economy": 12.25,
+     "dots": 4,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "Pradeep Dadhe",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 40,
+     "wickets": 0,
+     "economy": 13.33,
+     "dots": 5,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "VK Ostwal",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 2,
+     "economy": 4.0,
+     "dots": 13,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "PH Solanki",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 34,
+     "wickets": 1,
+     "economy": 8.5,
+     "dots": 6,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "Vivek Shelar",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 4,
+     "economy": 7.25,
+     "dots": 9,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "SA Veer",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "economy": 12.0,
+     "dots": 0,
+     "wides": 1,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 62,
+     "wickets": 0,
+     "run_rate": 10.33
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 72,
+     "wickets": 4,
+     "run_rate": 8.0
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "5.0",
+     "runs": 47,
+     "wickets": 5,
+     "run_rate": 9.4
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 71,
+     "player": "Mandeep Singh",
+     "over": "6.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 71,
+     "player": "Arkaprabha Sinha",
+     "over": "7.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 71,
+     "player": "AB Bhowmik",
+     "over": "7.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 82,
+     "player": "ST Paul",
+     "over": "9.3",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 5,
+     "score": 161,
+     "player": "L Thareja",
+     "over": "17.3",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 6,
+     "score": 178,
+     "player": "Manisankar Murasingh",
+     "over": "19.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 178,
+     "player": "Saurabh Das",
+     "over": "19.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 8,
+     "score": 178,
+     "player": "AK Sarkar",
+     "over": "19.3",
+     "kind": "run out"
+    },
+    {
+     "wicket": 9,
+     "score": 179,
+     "player": "AB Barman",
+     "over": "19.4",
+     "kind": "run out"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 71,
+     "balls": 41,
+     "batters": [
+      "Mandeep Singh",
+      "Arkaprabha Sinha"
+     ],
+     "contributions": {
+      "Mandeep Singh": 40,
+      "Arkaprabha Sinha": 30
+     },
+     "ended_by": "Mandeep Singh (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 0,
+     "balls": 2,
+     "batters": [
+      "ST Paul",
+      "Arkaprabha Sinha"
+     ],
+     "contributions": {
+      "ST Paul": 0,
+      "Arkaprabha Sinha": 0
+     },
+     "ended_by": "Arkaprabha Sinha (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 0,
+     "balls": 1,
+     "batters": [
+      "AB Bhowmik",
+      "ST Paul"
+     ],
+     "contributions": {
+      "AB Bhowmik": 0,
+      "ST Paul": 0
+     },
+     "ended_by": "AB Bhowmik (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 11,
+     "balls": 13,
+     "batters": [
+      "L Thareja",
+      "ST Paul"
+     ],
+     "contributions": {
+      "L Thareja": 4,
+      "ST Paul": 7
+     },
+     "ended_by": "ST Paul (bowled)"
+    },
+    {
+     "wicket": 5,
+     "runs": 79,
+     "balls": 48,
+     "batters": [
+      "Manisankar Murasingh",
+      "L Thareja"
+     ],
+     "contributions": {
+      "Manisankar Murasingh": 52,
+      "L Thareja": 25
+     },
+     "ended_by": "L Thareja (bowled)"
+    },
+    {
+     "wicket": 6,
+     "runs": 17,
+     "balls": 10,
+     "batters": [
+      "AB Barman",
+      "Manisankar Murasingh"
+     ],
+     "contributions": {
+      "AB Barman": 3,
+      "Manisankar Murasingh": 14
+     },
+     "ended_by": "Manisankar Murasingh (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 0,
+     "balls": 1,
+     "batters": [
+      "Saurabh Das",
+      "AB Barman"
+     ],
+     "contributions": {
+      "Saurabh Das": 0,
+      "AB Barman": 0
+     },
+     "ended_by": "Saurabh Das (caught)"
+    },
+    {
+     "wicket": 8,
+     "runs": 0,
+     "balls": 1,
+     "batters": [
+      "AK Sarkar",
+      "AB Barman"
+     ],
+     "contributions": {
+      "AK Sarkar": 0,
+      "AB Barman": 0
+     },
+     "ended_by": "AK Sarkar (run out)"
+    },
+    {
+     "wicket": 9,
+     "runs": 1,
+     "balls": 1,
+     "batters": [
+      "AB Barman",
+      "VK Saha"
+     ],
+     "contributions": {
+      "AB Barman": 1,
+      "VK Saha": 0
+     },
+     "ended_by": "AB Barman (run out)"
+    },
+    {
+     "wicket": 10,
+     "runs": 2,
+     "balls": 2,
+     "batters": [
+      "CK Paul",
+      "VK Saha"
+     ],
+     "contributions": {
+      "CK Paul": 0,
+      "VK Saha": 1
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mukesh Choudhary",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Pradeep Dadhe",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 18,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mukesh Choudhary",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "VK Ostwal",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "PH Solanki",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 14,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Pradeep Dadhe",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 9,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Vivek Shelar",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 1,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "VK Ostwal",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Vivek Shelar",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "PH Solanki",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Veer",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "PH Solanki",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "VK Ostwal",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 18,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Pradeep Dadhe",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "VK Ostwal",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "PH Solanki",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 13,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mukesh Choudhary",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 10,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Vivek Shelar",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mukesh Choudhary",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 3,
+     "wickets": 4,
+     "bowler_wickets": 2,
+     "bowler": "Vivek Shelar",
+     "legal_balls": 6
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "Maharashtra",
+   "batting_team": "Maharashtra",
+   "bowling_team": "Tripura",
+   "super_over": false,
+   "total": 182,
+   "wickets": 5,
+   "overs": "20.0",
+   "run_rate": 9.1,
+   "target": 182,
+   "extras": {
+    "wides": 2,
+    "legbyes": 1
+   },
+   "batting": [
+    {
+     "name": "PP Shaw",
+     "dismissal": "c L Thareja b VK Saha",
+     "runs": 17,
+     "balls": 9,
+     "dots": 3,
+     "fours": 2,
+     "sixes": 1,
+     "strike_rate": 188.9
+    },
+    {
+     "name": "SU Parakh",
+     "dismissal": "c AB Barman b CK Paul",
+     "runs": 66,
+     "balls": 27,
+     "dots": 7,
+     "fours": 7,
+     "sixes": 5,
+     "strike_rate": 244.4
+    },
+    {
+     "name": "R Sonawane",
+     "dismissal": "c Saurabh Das b CK Paul",
+     "runs": 14,
+     "balls": 9,
+     "dots": 3,
+     "fours": 1,
+     "sixes": 1,
+     "strike_rate": 155.6
+    },
+    {
+     "name": "RD Gaikwad",
+     "dismissal": "b CK Paul",
+     "runs": 4,
+     "balls": 5,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 80.0
+    },
+    {
+     "name": "SA Veer",
+     "dismissal": "not out",
+     "runs": 34,
+     "balls": 34,
+     "dots": 9,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "AA Kulkarni",
+     "dismissal": "c ST Paul b CK Paul",
+     "runs": 21,
+     "balls": 20,
+     "dots": 4,
+     "fours": 0,
+     "sixes": 1,
+     "strike_rate": 105.0
+    },
+    {
+     "name": "VK Ostwal",
+     "dismissal": "not out",
+     "runs": 23,
+     "balls": 16,
+     "dots": 2,
+     "fours": 1,
+     "sixes": 1,
+     "strike_rate": 143.8
+    }
+   ],
+   "bowling": [
+    {
+     "name": "AK Sarkar",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 0,
+     "economy": 15.0,
+     "dots": 4,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "Manisankar Murasingh",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 45,
+     "wickets": 0,
+     "economy": 11.25,
+     "dots": 6,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "Saurabh Das",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 0,
+     "economy": 16.0,
+     "dots": 1,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "VK Saha",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 1,
+     "economy": 10.75,
+     "dots": 3,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "CK Paul",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 4,
+     "economy": 5.75,
+     "dots": 6,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "L Thareja",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 20,
+     "wickets": 0,
+     "economy": 5.0,
+     "dots": 7,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Mandeep Singh",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 0,
+     "economy": 4.0,
+     "dots": 2,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 88,
+     "wickets": 1,
+     "run_rate": 14.67
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 50,
+     "wickets": 4,
+     "run_rate": 5.56
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "5.0",
+     "runs": 44,
+     "wickets": 0,
+     "run_rate": 8.8
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 44,
+     "player": "PP Shaw",
+     "over": "3.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 90,
+     "player": "R Sonawane",
+     "over": "6.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 103,
+     "player": "SU Parakh",
+     "over": "8.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 104,
+     "player": "RD Gaikwad",
+     "over": "8.3",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 5,
+     "score": 136,
+     "player": "AA Kulkarni",
+     "over": "14.4",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 44,
+     "balls": 22,
+     "batters": [
+      "PP Shaw",
+      "SU Parakh"
+     ],
+     "contributions": {
+      "PP Shaw": 17,
+      "SU Parakh": 26
+     },
+     "ended_by": "PP Shaw (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 46,
+     "balls": 17,
+     "batters": [
+      "R Sonawane",
+      "SU Parakh"
+     ],
+     "contributions": {
+      "R Sonawane": 14,
+      "SU Parakh": 31
+     },
+     "ended_by": "R Sonawane (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 13,
+     "balls": 10,
+     "batters": [
+      "RD Gaikwad",
+      "SU Parakh"
+     ],
+     "contributions": {
+      "RD Gaikwad": 4,
+      "SU Parakh": 9
+     },
+     "ended_by": "SU Parakh (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 1,
+     "balls": 2,
+     "batters": [
+      "SA Veer",
+      "RD Gaikwad"
+     ],
+     "contributions": {
+      "SA Veer": 1,
+      "RD Gaikwad": 0
+     },
+     "ended_by": "RD Gaikwad (bowled)"
+    },
+    {
+     "wicket": 5,
+     "runs": 32,
+     "balls": 37,
+     "batters": [
+      "AA Kulkarni",
+      "SA Veer"
+     ],
+     "contributions": {
+      "AA Kulkarni": 21,
+      "SA Veer": 11
+     },
+     "ended_by": "AA Kulkarni (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 46,
+     "balls": 32,
+     "batters": [
+      "VK Ostwal",
+      "SA Veer"
+     ],
+     "contributions": {
+      "VK Ostwal": 23,
+      "SA Veer": 22
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AK Sarkar",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Manisankar Murasingh",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 16,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Saurabh Das",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 16,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "VK Saha",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 17,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Manisankar Murasingh",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 20,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AK Sarkar",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "CK Paul",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "VK Saha",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 4,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "CK Paul",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "L Thareja",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CK Paul",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "L Thareja",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "VK Saha",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "L Thareja",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "CK Paul",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "L Thareja",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Manisankar Murasingh",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "VK Saha",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Manisankar Murasingh",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mandeep Singh",
+     "legal_balls": 6
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "SU Parakh",
+    "runs": 66,
+    "balls": 27,
+    "strike_rate": 244.4
+   },
+   {
+    "name": "Manisankar Murasingh",
+    "runs": 66,
+    "balls": 33,
+    "strike_rate": 200.0
+   },
+   {
+    "name": "Mandeep Singh",
+    "runs": 40,
+    "balls": 24,
+    "strike_rate": 166.7
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "CK Paul",
+    "figures": "4/23",
+    "overs": "4.0",
+    "economy": 5.75
+   },
+   {
+    "name": "Vivek Shelar",
+    "figures": "4/29",
+    "overs": "4.0",
+    "economy": 7.25
+   },
+   {
+    "name": "VK Ostwal",
+    "figures": "2/16",
+    "overs": "4.0",
+    "economy": 4.0
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "Tripura",
+   "type": "big_over",
+   "over": 3,
+   "detail": "Over 3 (Mukesh Choudhary) went for 18 runs"
+  },
+  {
+   "innings": 1,
+   "team": "Tripura",
+   "type": "wicket_burst",
+   "over": 8,
+   "detail": "2 wickets fell in over 8 (bowled by VK Ostwal, 2 credited to VK Ostwal)"
+  },
+  {
+   "innings": 1,
+   "team": "Tripura",
+   "type": "big_over",
+   "over": 14,
+   "detail": "Over 14 (Pradeep Dadhe) went for 18 runs"
+  },
+  {
+   "innings": 1,
+   "team": "Tripura",
+   "type": "wicket_burst",
+   "over": 20,
+   "detail": "4 wickets fell in over 20 (bowled by Vivek Shelar, 2 credited to Vivek Shelar)"
+  },
+  {
+   "innings": 2,
+   "team": "Maharashtra",
+   "type": "big_over",
+   "over": 5,
+   "detail": "Over 5 (Manisankar Murasingh) went for 17 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Maharashtra",
+   "type": "big_over",
+   "over": 6,
+   "detail": "Over 6 (AK Sarkar) went for 20 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Maharashtra",
+   "type": "required_rate",
+   "over": 6,
+   "detail": "After 6 overs: 88 scored, needed 94 from 14 overs (RRR 6.71)"
+  },
+  {
+   "innings": 2,
+   "team": "Maharashtra",
+   "type": "wicket_burst",
+   "over": 9,
+   "detail": "2 wickets fell in over 9 (bowled by CK Paul, 2 credited to CK Paul)"
+  },
+  {
+   "innings": 2,
+   "team": "Maharashtra",
+   "type": "required_rate",
+   "over": 10,
+   "detail": "After 10 overs: 111 scored, needed 71 from 10 overs (RRR 7.1)"
+  },
+  {
+   "innings": 2,
+   "team": "Maharashtra",
+   "type": "required_rate",
+   "over": 15,
+   "detail": "After 15 overs: 138 scored, needed 44 from 5 overs (RRR 8.8)"
+  }
+ ],
+ "checks": []
+}

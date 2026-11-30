@@ -1,0 +1,909 @@
+{
+ "match": {
+  "teams": [
+   "Netherlands",
+   "Sri Lanka"
+  ],
+  "dates": [
+   "2026-11-22"
+  ],
+  "venue": "Karwan Sports Club Cricket Ground, Ajman",
+  "city": "Ajman",
+  "event": "ICC Women's Emerging Nations Trophy",
+  "match_number": 4,
+  "match_type": "T20",
+  "overs": 20,
+  "toss": {
+   "decision": "field",
+   "winner": "Sri Lanka"
+  },
+  "player_of_match": [
+   "WK Dilhari"
+  ],
+  "result": "Sri Lanka won by 9 wickets"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "Netherlands",
+   "batting_team": "Netherlands",
+   "bowling_team": "Sri Lanka",
+   "super_over": false,
+   "total": 57,
+   "wickets": 10,
+   "overs": "17.4",
+   "run_rate": 3.23,
+   "target": null,
+   "extras": {
+    "wides": 4,
+    "byes": 2
+   },
+   "batting": [
+    {
+     "name": "P Molkenboer",
+     "dismissal": "c H Madavi b NM Meepage",
+     "runs": 7,
+     "balls": 18,
+     "dots": 12,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 38.9
+    },
+    {
+     "name": "S Khurana",
+     "dismissal": "c WK Dilhari b S Sandeepani",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "SL Kalis",
+     "dismissal": "c EMKNH Senavirathna b AGC Vimukthi",
+     "runs": 26,
+     "balls": 40,
+     "dots": 23,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 65.0
+    },
+    {
+     "name": "F Overdijk",
+     "dismissal": "lbw b NM Meepage",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "CH van Koolwijk",
+     "dismissal": "c & b WK Dilhari",
+     "runs": 0,
+     "balls": 3,
+     "dots": 3,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "R Rijke",
+     "dismissal": "lbw b WK Dilhari",
+     "runs": 0,
+     "balls": 3,
+     "dots": 3,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "IJR Zwilling",
+     "dismissal": "run out (EMKNH Senavirathna, S Sandeepani)",
+     "runs": 14,
+     "balls": 22,
+     "dots": 9,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 63.6
+    },
+    {
+     "name": "RA Lawrence",
+     "dismissal": "run out (EMKNH Senavirathna, BMSM Kumari)",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "MIW van den Raad",
+     "dismissal": "run out (EMKNH Senavirathna, WK Dilhari)",
+     "runs": 3,
+     "balls": 4,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 75.0
+    },
+    {
+     "name": "S Siegers",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 9,
+     "dots": 8,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 11.1
+    },
+    {
+     "name": "C de Lange",
+     "dismissal": "run out (H Madavi, EMKNH Senavirathna)",
+     "runs": 0,
+     "balls": 4,
+     "dots": 4,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "S Sandeepani",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 10,
+     "wickets": 1,
+     "economy": 3.33,
+     "dots": 8,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "AGC Vimukthi",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 1,
+     "economy": 3.75,
+     "dots": 14,
+     "wides": 3,
+     "noballs": 0
+    },
+    {
+     "name": "BMSM Kumari",
+     "overs": "3.4",
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "economy": 2.45,
+     "dots": 17,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "NM Meepage",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 2,
+     "economy": 4.33,
+     "dots": 10,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "WK Dilhari",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 2,
+     "economy": 2.0,
+     "dots": 17,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 21,
+     "wickets": 3,
+     "run_rate": 3.5
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 32,
+     "wickets": 4,
+     "run_rate": 3.56
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "2.4",
+     "runs": 4,
+     "wickets": 3,
+     "run_rate": 1.5
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 1,
+     "player": "S Khurana",
+     "over": "0.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 21,
+     "player": "P Molkenboer",
+     "over": "5.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 21,
+     "player": "F Overdijk",
+     "over": "5.6",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 4,
+     "score": 24,
+     "player": "CH van Koolwijk",
+     "over": "6.6",
+     "kind": "caught and bowled"
+    },
+    {
+     "wicket": 5,
+     "score": 30,
+     "player": "R Rijke",
+     "over": "8.3",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 6,
+     "score": 49,
+     "player": "SL Kalis",
+     "over": "13.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 49,
+     "player": "RA Lawrence",
+     "over": "13.6",
+     "kind": "run out"
+    },
+    {
+     "wicket": 8,
+     "score": 55,
+     "player": "IJR Zwilling",
+     "over": "15.3",
+     "kind": "run out"
+    },
+    {
+     "wicket": 9,
+     "score": 55,
+     "player": "MIW van den Raad",
+     "over": "15.5",
+     "kind": "run out"
+    },
+    {
+     "wicket": 10,
+     "score": 57,
+     "player": "C de Lange",
+     "over": "17.4",
+     "kind": "run out"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 1,
+     "balls": 2,
+     "batters": [
+      "P Molkenboer",
+      "S Khurana"
+     ],
+     "contributions": {
+      "P Molkenboer": 1,
+      "S Khurana": 0
+     },
+     "ended_by": "S Khurana (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 20,
+     "balls": 33,
+     "batters": [
+      "SL Kalis",
+      "P Molkenboer"
+     ],
+     "contributions": {
+      "SL Kalis": 12,
+      "P Molkenboer": 6
+     },
+     "ended_by": "P Molkenboer (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 0,
+     "balls": 1,
+     "batters": [
+      "F Overdijk",
+      "SL Kalis"
+     ],
+     "contributions": {
+      "F Overdijk": 0,
+      "SL Kalis": 0
+     },
+     "ended_by": "F Overdijk (lbw)"
+    },
+    {
+     "wicket": 4,
+     "runs": 3,
+     "balls": 6,
+     "batters": [
+      "SL Kalis",
+      "CH van Koolwijk"
+     ],
+     "contributions": {
+      "SL Kalis": 1,
+      "CH van Koolwijk": 0
+     },
+     "ended_by": "CH van Koolwijk (caught and bowled)"
+    },
+    {
+     "wicket": 5,
+     "runs": 6,
+     "balls": 9,
+     "batters": [
+      "SL Kalis",
+      "R Rijke"
+     ],
+     "contributions": {
+      "SL Kalis": 6,
+      "R Rijke": 0
+     },
+     "ended_by": "R Rijke (lbw)"
+    },
+    {
+     "wicket": 6,
+     "runs": 19,
+     "balls": 32,
+     "batters": [
+      "IJR Zwilling",
+      "SL Kalis"
+     ],
+     "contributions": {
+      "IJR Zwilling": 11,
+      "SL Kalis": 7
+     },
+     "ended_by": "SL Kalis (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 0,
+     "balls": 1,
+     "batters": [
+      "RA Lawrence",
+      "IJR Zwilling"
+     ],
+     "contributions": {
+      "RA Lawrence": 0,
+      "IJR Zwilling": 0
+     },
+     "ended_by": "RA Lawrence (run out)"
+    },
+    {
+     "wicket": 8,
+     "runs": 6,
+     "balls": 9,
+     "batters": [
+      "IJR Zwilling",
+      "MIW van den Raad"
+     ],
+     "contributions": {
+      "IJR Zwilling": 3,
+      "MIW van den Raad": 3
+     },
+     "ended_by": "IJR Zwilling (run out)"
+    },
+    {
+     "wicket": 9,
+     "runs": 0,
+     "balls": 2,
+     "batters": [
+      "S Siegers",
+      "MIW van den Raad"
+     ],
+     "contributions": {
+      "S Siegers": 0,
+      "MIW van den Raad": 0
+     },
+     "ended_by": "MIW van den Raad (run out)"
+    },
+    {
+     "wicket": 10,
+     "runs": 2,
+     "balls": 11,
+     "batters": [
+      "C de Lange",
+      "S Siegers"
+     ],
+     "contributions": {
+      "C de Lange": 0,
+      "S Siegers": 1
+     },
+     "ended_by": "C de Lange (run out)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "S Sandeepani",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AGC Vimukthi",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BMSM Kumari",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AGC Vimukthi",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Sandeepani",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 4,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "NM Meepage",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "WK Dilhari",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Meepage",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "WK Dilhari",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BMSM Kumari",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "WK Dilhari",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BMSM Kumari",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Sandeepani",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 5,
+     "wickets": 2,
+     "bowler_wickets": 1,
+     "bowler": "AGC Vimukthi",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Meepage",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 3,
+     "wickets": 2,
+     "bowler_wickets": 0,
+     "bowler": "AGC Vimukthi",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "WK Dilhari",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 0,
+     "bowler": "BMSM Kumari",
+     "legal_balls": 4
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "Sri Lanka",
+   "batting_team": "Sri Lanka",
+   "bowling_team": "Netherlands",
+   "super_over": false,
+   "total": 58,
+   "wickets": 1,
+   "overs": "7.2",
+   "run_rate": 7.91,
+   "target": 58,
+   "extras": {
+    "wides": 2
+   },
+   "batting": [
+    {
+     "name": "RMVD Gunaratne",
+     "dismissal": "not out",
+     "runs": 29,
+     "balls": 23,
+     "dots": 10,
+     "fours": 5,
+     "sixes": 0,
+     "strike_rate": 126.1
+    },
+    {
+     "name": "I Dulani",
+     "dismissal": "c RA Lawrence b IJR Zwilling",
+     "runs": 6,
+     "balls": 7,
+     "dots": 4,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 85.7
+    },
+    {
+     "name": "H Madavi",
+     "dismissal": "not out",
+     "runs": 21,
+     "balls": 14,
+     "dots": 6,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 150.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "IJR Zwilling",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 1,
+     "economy": 5.33,
+     "dots": 11,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "S Khurana",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 0,
+     "economy": 7.0,
+     "dots": 2,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "F Overdijk",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 0,
+     "economy": 13.0,
+     "dots": 2,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "R Rijke",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 0,
+     "economy": 7.0,
+     "dots": 3,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "C de Lange",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 10,
+     "wickets": 0,
+     "economy": 10.0,
+     "dots": 2,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "S Siegers",
+     "overs": "0.2",
+     "maidens": 0,
+     "runs": 5,
+     "wickets": 0,
+     "economy": 15.0,
+     "dots": 0,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 43,
+     "wickets": 1,
+     "run_rate": 7.17
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "1.2",
+     "runs": 15,
+     "wickets": 0,
+     "run_rate": 11.25
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 13,
+     "player": "I Dulani",
+     "over": "2.4",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 13,
+     "balls": 16,
+     "batters": [
+      "RMVD Gunaratne",
+      "I Dulani"
+     ],
+     "contributions": {
+      "RMVD Gunaratne": 7,
+      "I Dulani": 6
+     },
+     "ended_by": "I Dulani (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 45,
+     "balls": 28,
+     "batters": [
+      "H Madavi",
+      "RMVD Gunaratne"
+     ],
+     "contributions": {
+      "H Madavi": 21,
+      "RMVD Gunaratne": 22
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "IJR Zwilling",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Khurana",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "IJR Zwilling",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 13,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "F Overdijk",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "IJR Zwilling",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "R Rijke",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "C de Lange",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Siegers",
+     "legal_balls": 2
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "RMVD Gunaratne",
+    "runs": 29,
+    "balls": 23,
+    "strike_rate": 126.1
+   },
+   {
+    "name": "SL Kalis",
+    "runs": 26,
+    "balls": 40,
+    "strike_rate": 65.0
+   },
+   {
+    "name": "H Madavi",
+    "runs": 21,
+    "balls": 14,
+    "strike_rate": 150.0
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "WK Dilhari",
+    "figures": "2/8",
+    "overs": "4.0",
+    "economy": 2.0
+   },
+   {
+    "name": "NM Meepage",
+    "figures": "2/13",
+    "overs": "3.0",
+    "economy": 4.33
+   },
+   {
+    "name": "S Sandeepani",
+    "figures": "1/10",
+    "overs": "3.0",
+    "economy": 3.33
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "Netherlands",
+   "type": "wicket_burst",
+   "over": 6,
+   "detail": "2 wickets fell in over 6 (bowled by NM Meepage, 2 credited to NM Meepage)"
+  },
+  {
+   "innings": 1,
+   "team": "Netherlands",
+   "type": "wicket_burst",
+   "over": 14,
+   "detail": "2 wickets fell in over 14 (bowled by AGC Vimukthi, 1 credited to AGC Vimukthi)"
+  },
+  {
+   "innings": 1,
+   "team": "Netherlands",
+   "type": "wicket_burst",
+   "over": 16,
+   "detail": "2 wickets fell in over 16 (bowled by AGC Vimukthi)"
+  },
+  {
+   "innings": 2,
+   "team": "Sri Lanka",
+   "type": "required_rate",
+   "over": 6,
+   "detail": "After 6 overs: 43 scored, needed 15 from 14 overs (RRR 1.07)"
+  }
+ ],
+ "checks": []
+}

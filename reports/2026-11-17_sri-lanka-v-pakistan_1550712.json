@@ -1,0 +1,3346 @@
+{
+ "match": {
+  "teams": [
+   "Sri Lanka",
+   "Pakistan"
+  ],
+  "dates": [
+   "2026-11-17",
+   "2026-11-18",
+   "2026-11-19",
+   "2026-11-20"
+  ],
+  "venue": "Rawalpindi Cricket Stadium",
+  "city": "Rawalpindi",
+  "event": "Sri Lanka tour of Pakistan",
+  "match_number": 2,
+  "match_type": "Test",
+  "overs": null,
+  "toss": {
+   "decision": "field",
+   "winner": "Pakistan"
+  },
+  "player_of_match": [
+   "Mohammad Abbas"
+  ],
+  "result": "Pakistan won by 8 wickets"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "Sri Lanka",
+   "batting_team": "Sri Lanka",
+   "bowling_team": "Pakistan",
+   "super_over": false,
+   "total": 98,
+   "wickets": 10,
+   "overs": "35.3",
+   "run_rate": 2.76,
+   "target": null,
+   "extras": {
+    "noballs": 8,
+    "legbyes": 6,
+    "byes": 4,
+    "wides": 1
+   },
+   "batting": [
+    {
+     "name": "LU Igalagamage",
+     "dismissal": "c Mohammad Taha b Razaullah",
+     "runs": 4,
+     "balls": 34,
+     "dots": 30,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 11.8
+    },
+    {
+     "name": "DPS Sooriyabandara",
+     "dismissal": "c Ghazi Ghori b Saqib Khan",
+     "runs": 2,
+     "balls": 17,
+     "dots": 15,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 11.8
+    },
+    {
+     "name": "LD Chandimal",
+     "dismissal": "c Azan Awais b Mohammad Abbas",
+     "runs": 7,
+     "balls": 13,
+     "dots": 10,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 53.8
+    },
+    {
+     "name": "PHKD Mendis",
+     "dismissal": "c Tayyab Arif b Mohammad Abbas",
+     "runs": 8,
+     "balls": 16,
+     "dots": 13,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 50.0
+    },
+    {
+     "name": "DM de Silva",
+     "dismissal": "lbw b Razaullah",
+     "runs": 1,
+     "balls": 16,
+     "dots": 15,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 6.2
+    },
+    {
+     "name": "BKG Mendis",
+     "dismissal": "c Saqib Khan b Aamer Jamal",
+     "runs": 32,
+     "balls": 50,
+     "dots": 38,
+     "fours": 5,
+     "sixes": 0,
+     "strike_rate": 64.0
+    },
+    {
+     "name": "GS Dinusha",
+     "dismissal": "c Razaullah b Aamer Jamal",
+     "runs": 21,
+     "balls": 40,
+     "dots": 31,
+     "fours": 4,
+     "sixes": 0,
+     "strike_rate": 52.5
+    },
+    {
+     "name": "RMMP Rathnayake",
+     "dismissal": "b Razaullah",
+     "runs": 0,
+     "balls": 5,
+     "dots": 5,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "NGRP Jayasuriya",
+     "dismissal": "c & b Mohammad Abbas",
+     "runs": 3,
+     "balls": 23,
+     "dots": 20,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 13.0
+    },
+    {
+     "name": "CBRLS Kumara",
+     "dismissal": "c Agha Salman b Aamer Jamal",
+     "runs": 0,
+     "balls": 6,
+     "dots": 6,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "AM Fernando",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "dots": 0,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 100.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Mohammad Abbas",
+     "overs": "14.0",
+     "maidens": 6,
+     "runs": 14,
+     "wickets": 3,
+     "economy": 1.0,
+     "dots": 75,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Saqib Khan",
+     "overs": "8.0",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 1,
+     "economy": 3.62,
+     "dots": 34,
+     "wides": 0,
+     "noballs": 3
+    },
+    {
+     "name": "Razaullah",
+     "overs": "8.0",
+     "maidens": 2,
+     "runs": 21,
+     "wickets": 3,
+     "economy": 2.62,
+     "dots": 42,
+     "wides": 1,
+     "noballs": 4
+    },
+    {
+     "name": "Aamer Jamal",
+     "overs": "5.3",
+     "maidens": 1,
+     "runs": 24,
+     "wickets": 3,
+     "economy": 4.36,
+     "dots": 26,
+     "wides": 0,
+     "noballs": 1
+    }
+   ],
+   "phases": [],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 6,
+     "player": "DPS Sooriyabandara",
+     "over": "3.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 16,
+     "player": "LD Chandimal",
+     "over": "8.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 25,
+     "player": "PHKD Mendis",
+     "over": "12.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 25,
+     "player": "LU Igalagamage",
+     "over": "13.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 36,
+     "player": "DM de Silva",
+     "over": "17.1",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 6,
+     "score": 85,
+     "player": "BKG Mendis",
+     "over": "27.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 85,
+     "player": "RMMP Rathnayake",
+     "over": "29.2",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 8,
+     "score": 97,
+     "player": "NGRP Jayasuriya",
+     "over": "34.1",
+     "kind": "caught and bowled"
+    },
+    {
+     "wicket": 9,
+     "score": 97,
+     "player": "GS Dinusha",
+     "over": "35.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 10,
+     "score": 98,
+     "player": "CBRLS Kumara",
+     "over": "35.3",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 6,
+     "balls": 23,
+     "batters": [
+      "LU Igalagamage",
+      "DPS Sooriyabandara"
+     ],
+     "contributions": {
+      "LU Igalagamage": 2,
+      "DPS Sooriyabandara": 2
+     },
+     "ended_by": "DPS Sooriyabandara (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 10,
+     "balls": 27,
+     "batters": [
+      "LD Chandimal",
+      "LU Igalagamage"
+     ],
+     "contributions": {
+      "LD Chandimal": 7,
+      "LU Igalagamage": 2
+     },
+     "ended_by": "LD Chandimal (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 9,
+     "balls": 24,
+     "batters": [
+      "PHKD Mendis",
+      "LU Igalagamage"
+     ],
+     "contributions": {
+      "PHKD Mendis": 8,
+      "LU Igalagamage": 0
+     },
+     "ended_by": "PHKD Mendis (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 0,
+     "balls": 6,
+     "batters": [
+      "DM de Silva",
+      "LU Igalagamage"
+     ],
+     "contributions": {
+      "DM de Silva": 0,
+      "LU Igalagamage": 0
+     },
+     "ended_by": "LU Igalagamage (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 11,
+     "balls": 23,
+     "batters": [
+      "BKG Mendis",
+      "DM de Silva"
+     ],
+     "contributions": {
+      "BKG Mendis": 6,
+      "DM de Silva": 1
+     },
+     "ended_by": "DM de Silva (lbw)"
+    },
+    {
+     "wicket": 6,
+     "runs": 49,
+     "balls": 62,
+     "batters": [
+      "GS Dinusha",
+      "BKG Mendis"
+     ],
+     "contributions": {
+      "GS Dinusha": 15,
+      "BKG Mendis": 26
+     },
+     "ended_by": "BKG Mendis (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 0,
+     "balls": 11,
+     "batters": [
+      "RMMP Rathnayake",
+      "GS Dinusha"
+     ],
+     "contributions": {
+      "RMMP Rathnayake": 0,
+      "GS Dinusha": 0
+     },
+     "ended_by": "RMMP Rathnayake (bowled)"
+    },
+    {
+     "wicket": 8,
+     "runs": 12,
+     "balls": 29,
+     "batters": [
+      "NGRP Jayasuriya",
+      "GS Dinusha"
+     ],
+     "contributions": {
+      "NGRP Jayasuriya": 3,
+      "GS Dinusha": 6
+     },
+     "ended_by": "NGRP Jayasuriya (caught and bowled)"
+    },
+    {
+     "wicket": 9,
+     "runs": 0,
+     "balls": 6,
+     "batters": [
+      "CBRLS Kumara",
+      "GS Dinusha"
+     ],
+     "contributions": {
+      "CBRLS Kumara": 0,
+      "GS Dinusha": 0
+     },
+     "ended_by": "GS Dinusha (caught)"
+    },
+    {
+     "wicket": 10,
+     "runs": 1,
+     "balls": 2,
+     "batters": [
+      "AM Fernando",
+      "CBRLS Kumara"
+     ],
+     "contributions": {
+      "AM Fernando": 1,
+      "CBRLS Kumara": 0
+     },
+     "ended_by": "CBRLS Kumara (caught)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Saqib Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Saqib Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Saqib Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Saqib Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Saqib Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 9,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Saqib Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Saqib Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Saqib Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 1,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 3
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "Pakistan",
+   "batting_team": "Pakistan",
+   "bowling_team": "Sri Lanka",
+   "super_over": false,
+   "total": 325,
+   "wickets": 10,
+   "overs": "87.5",
+   "run_rate": 3.7,
+   "target": null,
+   "extras": {
+    "byes": 13,
+    "legbyes": 9,
+    "wides": 1,
+    "noballs": 1
+   },
+   "batting": [
+    {
+     "name": "Azan Awais",
+     "dismissal": "c BKG Mendis b CBRLS Kumara",
+     "runs": 47,
+     "balls": 104,
+     "dots": 81,
+     "fours": 6,
+     "sixes": 0,
+     "strike_rate": 45.2
+    },
+    {
+     "name": "Tayyab Arif",
+     "dismissal": "c BKG Mendis b AM Fernando",
+     "runs": 46,
+     "balls": 82,
+     "dots": 61,
+     "fours": 6,
+     "sixes": 0,
+     "strike_rate": 56.1
+    },
+    {
+     "name": "Mohammad Taha",
+     "dismissal": "c DM de Silva b NGRP Jayasuriya",
+     "runs": 8,
+     "balls": 29,
+     "dots": 22,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 27.6
+    },
+    {
+     "name": "Babar Azam",
+     "dismissal": "b CBRLS Kumara",
+     "runs": 8,
+     "balls": 9,
+     "dots": 7,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 88.9
+    },
+    {
+     "name": "Saqib Khan",
+     "dismissal": "lbw b CBRLS Kumara",
+     "runs": 37,
+     "balls": 78,
+     "dots": 58,
+     "fours": 5,
+     "sixes": 0,
+     "strike_rate": 47.4
+    },
+    {
+     "name": "Saud Shakeel",
+     "dismissal": "c BKG Mendis b CBRLS Kumara",
+     "runs": 24,
+     "balls": 50,
+     "dots": 36,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 48.0
+    },
+    {
+     "name": "Agha Salman",
+     "dismissal": "lbw b AM Fernando",
+     "runs": 21,
+     "balls": 26,
+     "dots": 17,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 80.8
+    },
+    {
+     "name": "Ghazi Ghori",
+     "dismissal": "c BKG Mendis b RMMP Rathnayake",
+     "runs": 54,
+     "balls": 90,
+     "dots": 60,
+     "fours": 4,
+     "sixes": 0,
+     "strike_rate": 60.0
+    },
+    {
+     "name": "Aamer Jamal",
+     "dismissal": "c BKG Mendis b AM Fernando",
+     "runs": 12,
+     "balls": 25,
+     "dots": 19,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 48.0
+    },
+    {
+     "name": "Razaullah",
+     "dismissal": "b CBRLS Kumara",
+     "runs": 42,
+     "balls": 32,
+     "dots": 17,
+     "fours": 4,
+     "sixes": 3,
+     "strike_rate": 131.2
+    },
+    {
+     "name": "Mohammad Abbas",
+     "dismissal": "not out",
+     "runs": 2,
+     "balls": 3,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 66.7
+    }
+   ],
+   "bowling": [
+    {
+     "name": "AM Fernando",
+     "overs": "22.0",
+     "maidens": 2,
+     "runs": 88,
+     "wickets": 3,
+     "economy": 4.0,
+     "dots": 91,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "RMMP Rathnayake",
+     "overs": "21.0",
+     "maidens": 6,
+     "runs": 48,
+     "wickets": 1,
+     "economy": 2.29,
+     "dots": 96,
+     "wides": 0,
+     "noballs": 1
+    },
+    {
+     "name": "CBRLS Kumara",
+     "overs": "21.5",
+     "maidens": 5,
+     "runs": 95,
+     "wickets": 5,
+     "economy": 4.35,
+     "dots": 93,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "NGRP Jayasuriya",
+     "overs": "23.0",
+     "maidens": 4,
+     "runs": 72,
+     "wickets": 1,
+     "economy": 3.13,
+     "dots": 98,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 80,
+     "player": "Tayyab Arif",
+     "over": "23.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 103,
+     "player": "Mohammad Taha",
+     "over": "32.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 118,
+     "player": "Babar Azam",
+     "over": "35.3",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 4,
+     "score": 121,
+     "player": "Azan Awais",
+     "over": "39.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 178,
+     "player": "Saud Shakeel",
+     "over": "57.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 193,
+     "player": "Saqib Khan",
+     "over": "59.3",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 7,
+     "score": 219,
+     "player": "Agha Salman",
+     "over": "67.1",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 8,
+     "score": 261,
+     "player": "Aamer Jamal",
+     "over": "77.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 9,
+     "score": 317,
+     "player": "Ghazi Ghori",
+     "over": "86.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 10,
+     "score": 325,
+     "player": "Razaullah",
+     "over": "87.5",
+     "kind": "bowled"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 80,
+     "balls": 143,
+     "batters": [
+      "Azan Awais",
+      "Tayyab Arif"
+     ],
+     "contributions": {
+      "Azan Awais": 28,
+      "Tayyab Arif": 46
+     },
+     "ended_by": "Tayyab Arif (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 23,
+     "balls": 55,
+     "batters": [
+      "Mohammad Taha",
+      "Azan Awais"
+     ],
+     "contributions": {
+      "Mohammad Taha": 8,
+      "Azan Awais": 15
+     },
+     "ended_by": "Mohammad Taha (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 15,
+     "balls": 15,
+     "batters": [
+      "Azan Awais",
+      "Babar Azam"
+     ],
+     "contributions": {
+      "Azan Awais": 3,
+      "Babar Azam": 8
+     },
+     "ended_by": "Babar Azam (bowled)"
+    },
+    {
+     "wicket": 4,
+     "runs": 3,
+     "balls": 25,
+     "batters": [
+      "Saqib Khan",
+      "Azan Awais"
+     ],
+     "contributions": {
+      "Saqib Khan": 2,
+      "Azan Awais": 1
+     },
+     "ended_by": "Azan Awais (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 57,
+     "balls": 106,
+     "batters": [
+      "Saud Shakeel",
+      "Saqib Khan"
+     ],
+     "contributions": {
+      "Saud Shakeel": 24,
+      "Saqib Khan": 24
+     },
+     "ended_by": "Saud Shakeel (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 15,
+     "balls": 13,
+     "batters": [
+      "Agha Salman",
+      "Saqib Khan"
+     ],
+     "contributions": {
+      "Agha Salman": 4,
+      "Saqib Khan": 11
+     },
+     "ended_by": "Saqib Khan (lbw)"
+    },
+    {
+     "wicket": 7,
+     "runs": 26,
+     "balls": 46,
+     "batters": [
+      "Ghazi Ghori",
+      "Agha Salman"
+     ],
+     "contributions": {
+      "Ghazi Ghori": 7,
+      "Agha Salman": 17
+     },
+     "ended_by": "Agha Salman (lbw)"
+    },
+    {
+     "wicket": 8,
+     "runs": 42,
+     "balls": 62,
+     "batters": [
+      "Aamer Jamal",
+      "Ghazi Ghori"
+     ],
+     "contributions": {
+      "Aamer Jamal": 12,
+      "Ghazi Ghori": 27
+     },
+     "ended_by": "Aamer Jamal (caught)"
+    },
+    {
+     "wicket": 9,
+     "runs": 56,
+     "balls": 52,
+     "batters": [
+      "Razaullah",
+      "Ghazi Ghori"
+     ],
+     "contributions": {
+      "Razaullah": 36,
+      "Ghazi Ghori": 20
+     },
+     "ended_by": "Ghazi Ghori (caught)"
+    },
+    {
+     "wicket": 10,
+     "runs": 8,
+     "balls": 10,
+     "batters": [
+      "Mohammad Abbas",
+      "Razaullah"
+     ],
+     "contributions": {
+      "Mohammad Abbas": 2,
+      "Razaullah": 6
+     },
+     "ended_by": "Razaullah (bowled)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Fernando",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RMMP Rathnayake",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Fernando",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RMMP Rathnayake",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Fernando",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RMMP Rathnayake",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CBRLS Kumara",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RMMP Rathnayake",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CBRLS Kumara",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RMMP Rathnayake",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CBRLS Kumara",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RMMP Rathnayake",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CBRLS Kumara",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RMMP Rathnayake",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Fernando",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RMMP Rathnayake",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NGRP Jayasuriya",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Fernando",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NGRP Jayasuriya",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Fernando",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NGRP Jayasuriya",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Fernando",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NGRP Jayasuriya",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "AM Fernando",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NGRP Jayasuriya",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Fernando",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NGRP Jayasuriya",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CBRLS Kumara",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NGRP Jayasuriya",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CBRLS Kumara",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NGRP Jayasuriya",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CBRLS Kumara",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "NGRP Jayasuriya",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CBRLS Kumara",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NGRP Jayasuriya",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "CBRLS Kumara",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NGRP Jayasuriya",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CBRLS Kumara",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RMMP Rathnayake",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "CBRLS Kumara",
+     "legal_balls": 6
+    },
+    {
+     "over": 41,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RMMP Rathnayake",
+     "legal_balls": 6
+    },
+    {
+     "over": 42,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CBRLS Kumara",
+     "legal_balls": 6
+    },
+    {
+     "over": 43,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RMMP Rathnayake",
+     "legal_balls": 6
+    },
+    {
+     "over": 44,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Fernando",
+     "legal_balls": 6
+    },
+    {
+     "over": 45,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RMMP Rathnayake",
+     "legal_balls": 6
+    },
+    {
+     "over": 46,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Fernando",
+     "legal_balls": 6
+    },
+    {
+     "over": 47,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RMMP Rathnayake",
+     "legal_balls": 6
+    },
+    {
+     "over": 48,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Fernando",
+     "legal_balls": 6
+    },
+    {
+     "over": 49,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NGRP Jayasuriya",
+     "legal_balls": 6
+    },
+    {
+     "over": 50,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Fernando",
+     "legal_balls": 6
+    },
+    {
+     "over": 51,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NGRP Jayasuriya",
+     "legal_balls": 6
+    },
+    {
+     "over": 52,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Fernando",
+     "legal_balls": 6
+    },
+    {
+     "over": 53,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NGRP Jayasuriya",
+     "legal_balls": 6
+    },
+    {
+     "over": 54,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CBRLS Kumara",
+     "legal_balls": 6
+    },
+    {
+     "over": 55,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NGRP Jayasuriya",
+     "legal_balls": 6
+    },
+    {
+     "over": 56,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CBRLS Kumara",
+     "legal_balls": 6
+    },
+    {
+     "over": 57,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NGRP Jayasuriya",
+     "legal_balls": 6
+    },
+    {
+     "over": 58,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "CBRLS Kumara",
+     "legal_balls": 6
+    },
+    {
+     "over": 59,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NGRP Jayasuriya",
+     "legal_balls": 6
+    },
+    {
+     "over": 60,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "CBRLS Kumara",
+     "legal_balls": 6
+    },
+    {
+     "over": 61,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NGRP Jayasuriya",
+     "legal_balls": 6
+    },
+    {
+     "over": 62,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CBRLS Kumara",
+     "legal_balls": 6
+    },
+    {
+     "over": 63,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NGRP Jayasuriya",
+     "legal_balls": 6
+    },
+    {
+     "over": 64,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CBRLS Kumara",
+     "legal_balls": 6
+    },
+    {
+     "over": 65,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NGRP Jayasuriya",
+     "legal_balls": 6
+    },
+    {
+     "over": 66,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Fernando",
+     "legal_balls": 6
+    },
+    {
+     "over": 67,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RMMP Rathnayake",
+     "legal_balls": 6
+    },
+    {
+     "over": 68,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "AM Fernando",
+     "legal_balls": 6
+    },
+    {
+     "over": 69,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RMMP Rathnayake",
+     "legal_balls": 6
+    },
+    {
+     "over": 70,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Fernando",
+     "legal_balls": 6
+    },
+    {
+     "over": 71,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RMMP Rathnayake",
+     "legal_balls": 6
+    },
+    {
+     "over": 72,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Fernando",
+     "legal_balls": 6
+    },
+    {
+     "over": 73,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RMMP Rathnayake",
+     "legal_balls": 6
+    },
+    {
+     "over": 74,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Fernando",
+     "legal_balls": 6
+    },
+    {
+     "over": 75,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NGRP Jayasuriya",
+     "legal_balls": 6
+    },
+    {
+     "over": 76,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Fernando",
+     "legal_balls": 6
+    },
+    {
+     "over": 77,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NGRP Jayasuriya",
+     "legal_balls": 6
+    },
+    {
+     "over": 78,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "AM Fernando",
+     "legal_balls": 6
+    },
+    {
+     "over": 79,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NGRP Jayasuriya",
+     "legal_balls": 6
+    },
+    {
+     "over": 80,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Fernando",
+     "legal_balls": 6
+    },
+    {
+     "over": 81,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RMMP Rathnayake",
+     "legal_balls": 6
+    },
+    {
+     "over": 82,
+     "runs": 13,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CBRLS Kumara",
+     "legal_balls": 6
+    },
+    {
+     "over": 83,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RMMP Rathnayake",
+     "legal_balls": 6
+    },
+    {
+     "over": 84,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CBRLS Kumara",
+     "legal_balls": 6
+    },
+    {
+     "over": 85,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RMMP Rathnayake",
+     "legal_balls": 6
+    },
+    {
+     "over": 86,
+     "runs": 15,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CBRLS Kumara",
+     "legal_balls": 6
+    },
+    {
+     "over": 87,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "RMMP Rathnayake",
+     "legal_balls": 6
+    },
+    {
+     "over": 88,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "CBRLS Kumara",
+     "legal_balls": 5
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "team": "Sri Lanka",
+   "batting_team": "Sri Lanka",
+   "bowling_team": "Pakistan",
+   "super_over": false,
+   "total": 316,
+   "wickets": 10,
+   "overs": "95.0",
+   "run_rate": 3.33,
+   "target": null,
+   "extras": {
+    "legbyes": 11,
+    "noballs": 8,
+    "wides": 4,
+    "byes": 14
+   },
+   "batting": [
+    {
+     "name": "DPS Sooriyabandara",
+     "dismissal": "c Ghazi Ghori b Razaullah",
+     "runs": 38,
+     "balls": 116,
+     "dots": 94,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 32.8
+    },
+    {
+     "name": "LU Igalagamage",
+     "dismissal": "c Tayyab Arif b Saqib Khan",
+     "runs": 7,
+     "balls": 13,
+     "dots": 10,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 53.8
+    },
+    {
+     "name": "LD Chandimal",
+     "dismissal": "lbw b Razaullah",
+     "runs": 0,
+     "balls": 8,
+     "dots": 8,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "PHKD Mendis",
+     "dismissal": "c Mohammad Taha b Aamer Jamal",
+     "runs": 16,
+     "balls": 25,
+     "dots": 19,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 64.0
+    },
+    {
+     "name": "DM de Silva",
+     "dismissal": "lbw b Aamer Jamal",
+     "runs": 37,
+     "balls": 47,
+     "dots": 33,
+     "fours": 6,
+     "sixes": 0,
+     "strike_rate": 78.7
+    },
+    {
+     "name": "BKG Mendis",
+     "dismissal": "b Agha Salman",
+     "runs": 53,
+     "balls": 126,
+     "dots": 101,
+     "fours": 8,
+     "sixes": 0,
+     "strike_rate": 42.1
+    },
+    {
+     "name": "GS Dinusha",
+     "dismissal": "c Azan Awais b Aamer Jamal",
+     "runs": 54,
+     "balls": 119,
+     "dots": 89,
+     "fours": 7,
+     "sixes": 0,
+     "strike_rate": 45.4
+    },
+    {
+     "name": "RMMP Rathnayake",
+     "dismissal": "not out",
+     "runs": 66,
+     "balls": 88,
+     "dots": 61,
+     "fours": 12,
+     "sixes": 0,
+     "strike_rate": 75.0
+    },
+    {
+     "name": "NGRP Jayasuriya",
+     "dismissal": "c Tayyab Arif b Mohammad Abbas",
+     "runs": 1,
+     "balls": 12,
+     "dots": 11,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 8.3
+    },
+    {
+     "name": "CBRLS Kumara",
+     "dismissal": "c & b Mohammad Abbas",
+     "runs": 5,
+     "balls": 14,
+     "dots": 12,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 35.7
+    },
+    {
+     "name": "AM Fernando",
+     "dismissal": "lbw b Mohammad Abbas",
+     "runs": 2,
+     "balls": 10,
+     "dots": 9,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 20.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Mohammad Abbas",
+     "overs": "34.0",
+     "maidens": 15,
+     "runs": 55,
+     "wickets": 3,
+     "economy": 1.62,
+     "dots": 180,
+     "wides": 2,
+     "noballs": 1
+    },
+    {
+     "name": "Saqib Khan",
+     "overs": "1.2",
+     "maidens": 0,
+     "runs": 6,
+     "wickets": 1,
+     "economy": 4.5,
+     "dots": 5,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Razaullah",
+     "overs": "25.4",
+     "maidens": 2,
+     "runs": 116,
+     "wickets": 2,
+     "economy": 4.52,
+     "dots": 112,
+     "wides": 0,
+     "noballs": 4
+    },
+    {
+     "name": "Aamer Jamal",
+     "overs": "24.0",
+     "maidens": 5,
+     "runs": 67,
+     "wickets": 3,
+     "economy": 2.79,
+     "dots": 110,
+     "wides": 2,
+     "noballs": 3
+    },
+    {
+     "name": "Agha Salman",
+     "overs": "8.0",
+     "maidens": 0,
+     "runs": 34,
+     "wickets": 1,
+     "economy": 4.25,
+     "dots": 28,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Babar Azam",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 0,
+     "economy": 4.0,
+     "dots": 2,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Mohammad Taha",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "economy": 9.0,
+     "dots": 3,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 8,
+     "player": "LU Igalagamage",
+     "over": "3.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 10,
+     "player": "LD Chandimal",
+     "over": "5.4",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 3,
+     "score": 39,
+     "player": "PHKD Mendis",
+     "over": "14.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 99,
+     "player": "DM de Silva",
+     "over": "29.3",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 5,
+     "score": 134,
+     "player": "DPS Sooriyabandara",
+     "over": "38.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 215,
+     "player": "BKG Mendis",
+     "over": "69.2",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 7,
+     "score": 268,
+     "player": "GS Dinusha",
+     "over": "81.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 8,
+     "score": 273,
+     "player": "NGRP Jayasuriya",
+     "over": "84.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 9,
+     "score": 299,
+     "player": "CBRLS Kumara",
+     "over": "90.4",
+     "kind": "caught and bowled"
+    },
+    {
+     "wicket": 10,
+     "score": 316,
+     "player": "AM Fernando",
+     "over": "94.6",
+     "kind": "lbw"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 8,
+     "balls": 20,
+     "batters": [
+      "DPS Sooriyabandara",
+      "LU Igalagamage"
+     ],
+     "contributions": {
+      "DPS Sooriyabandara": 1,
+      "LU Igalagamage": 7
+     },
+     "ended_by": "LU Igalagamage (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 2,
+     "balls": 14,
+     "batters": [
+      "LD Chandimal",
+      "DPS Sooriyabandara"
+     ],
+     "contributions": {
+      "LD Chandimal": 0,
+      "DPS Sooriyabandara": 2
+     },
+     "ended_by": "LD Chandimal (lbw)"
+    },
+    {
+     "wicket": 3,
+     "runs": 29,
+     "balls": 52,
+     "batters": [
+      "PHKD Mendis",
+      "DPS Sooriyabandara"
+     ],
+     "contributions": {
+      "PHKD Mendis": 16,
+      "DPS Sooriyabandara": 8
+     },
+     "ended_by": "PHKD Mendis (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 60,
+     "balls": 91,
+     "batters": [
+      "DM de Silva",
+      "DPS Sooriyabandara"
+     ],
+     "contributions": {
+      "DM de Silva": 37,
+      "DPS Sooriyabandara": 14
+     },
+     "ended_by": "DM de Silva (lbw)"
+    },
+    {
+     "wicket": 5,
+     "runs": 35,
+     "balls": 54,
+     "batters": [
+      "BKG Mendis",
+      "DPS Sooriyabandara"
+     ],
+     "contributions": {
+      "BKG Mendis": 21,
+      "DPS Sooriyabandara": 13
+     },
+     "ended_by": "DPS Sooriyabandara (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 81,
+     "balls": 185,
+     "batters": [
+      "GS Dinusha",
+      "BKG Mendis"
+     ],
+     "contributions": {
+      "GS Dinusha": 41,
+      "BKG Mendis": 32
+     },
+     "ended_by": "BKG Mendis (bowled)"
+    },
+    {
+     "wicket": 7,
+     "runs": 53,
+     "balls": 74,
+     "batters": [
+      "RMMP Rathnayake",
+      "GS Dinusha"
+     ],
+     "contributions": {
+      "RMMP Rathnayake": 36,
+      "GS Dinusha": 13
+     },
+     "ended_by": "GS Dinusha (caught)"
+    },
+    {
+     "wicket": 8,
+     "runs": 5,
+     "balls": 19,
+     "batters": [
+      "NGRP Jayasuriya",
+      "RMMP Rathnayake"
+     ],
+     "contributions": {
+      "NGRP Jayasuriya": 1,
+      "RMMP Rathnayake": 4
+     },
+     "ended_by": "NGRP Jayasuriya (caught)"
+    },
+    {
+     "wicket": 9,
+     "runs": 26,
+     "balls": 35,
+     "batters": [
+      "CBRLS Kumara",
+      "RMMP Rathnayake"
+     ],
+     "contributions": {
+      "CBRLS Kumara": 5,
+      "RMMP Rathnayake": 13
+     },
+     "ended_by": "CBRLS Kumara (caught and bowled)"
+    },
+    {
+     "wicket": 10,
+     "runs": 17,
+     "balls": 26,
+     "batters": [
+      "AM Fernando",
+      "RMMP Rathnayake"
+     ],
+     "contributions": {
+      "AM Fernando": 2,
+      "RMMP Rathnayake": 13
+     },
+     "ended_by": "AM Fernando (lbw)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Saqib Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 8,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 6
+    },
+    {
+     "over": 41,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 42,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 6
+    },
+    {
+     "over": 43,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 44,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 6
+    },
+    {
+     "over": 45,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 46,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 6
+    },
+    {
+     "over": 47,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 48,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Agha Salman",
+     "legal_balls": 6
+    },
+    {
+     "over": 49,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 50,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Agha Salman",
+     "legal_balls": 6
+    },
+    {
+     "over": 51,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 52,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 53,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 54,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 55,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 56,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 57,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 58,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 59,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 60,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 6
+    },
+    {
+     "over": 61,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 62,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 6
+    },
+    {
+     "over": 63,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 64,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 6
+    },
+    {
+     "over": 65,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 66,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 6
+    },
+    {
+     "over": 67,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 68,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 6
+    },
+    {
+     "over": 69,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 70,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Agha Salman",
+     "legal_balls": 6
+    },
+    {
+     "over": 71,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 72,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Agha Salman",
+     "legal_balls": 6
+    },
+    {
+     "over": 73,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Babar Azam",
+     "legal_balls": 6
+    },
+    {
+     "over": 74,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Agha Salman",
+     "legal_balls": 6
+    },
+    {
+     "over": 75,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Taha",
+     "legal_balls": 6
+    },
+    {
+     "over": 76,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Agha Salman",
+     "legal_balls": 6
+    },
+    {
+     "over": 77,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 6
+    },
+    {
+     "over": 78,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Agha Salman",
+     "legal_balls": 6
+    },
+    {
+     "over": 79,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 6
+    },
+    {
+     "over": 80,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Agha Salman",
+     "legal_balls": 6
+    },
+    {
+     "over": 81,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 82,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 6
+    },
+    {
+     "over": 83,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 84,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 6
+    },
+    {
+     "over": 85,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 86,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 87,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 88,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 89,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 90,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 91,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 92,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aamer Jamal",
+     "legal_balls": 6
+    },
+    {
+     "over": 93,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 94,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Razaullah",
+     "legal_balls": 6
+    },
+    {
+     "over": 95,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Mohammad Abbas",
+     "legal_balls": 6
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "team": "Pakistan",
+   "batting_team": "Pakistan",
+   "bowling_team": "Sri Lanka",
+   "super_over": false,
+   "total": 90,
+   "wickets": 2,
+   "overs": "13.0",
+   "run_rate": 6.92,
+   "target": null,
+   "extras": {
+    "byes": 5,
+    "legbyes": 1,
+    "wides": 1
+   },
+   "batting": [
+    {
+     "name": "Azan Awais",
+     "dismissal": "not out",
+     "runs": 32,
+     "balls": 36,
+     "dots": 24,
+     "fours": 5,
+     "sixes": 0,
+     "strike_rate": 88.9
+    },
+    {
+     "name": "Tayyab Arif",
+     "dismissal": "b CBRLS Kumara",
+     "runs": 13,
+     "balls": 17,
+     "dots": 13,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 76.5
+    },
+    {
+     "name": "Mohammad Taha",
+     "dismissal": "lbw b AM Fernando",
+     "runs": 4,
+     "balls": 3,
+     "dots": 2,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 133.3
+    },
+    {
+     "name": "Aamer Jamal",
+     "dismissal": "not out",
+     "runs": 34,
+     "balls": 22,
+     "dots": 11,
+     "fours": 5,
+     "sixes": 1,
+     "strike_rate": 154.5
+    }
+   ],
+   "bowling": [
+    {
+     "name": "AM Fernando",
+     "overs": "5.0",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 1,
+     "economy": 6.0,
+     "dots": 21,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "CBRLS Kumara",
+     "overs": "5.0",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 1,
+     "economy": 5.4,
+     "dots": 20,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "RMMP Rathnayake",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 0,
+     "economy": 8.0,
+     "dots": 7,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "NGRP Jayasuriya",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 0,
+     "economy": 11.0,
+     "dots": 2,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 30,
+     "player": "Tayyab Arif",
+     "over": "5.5",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 2,
+     "score": 37,
+     "player": "Mohammad Taha",
+     "over": "6.6",
+     "kind": "lbw"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 30,
+     "balls": 35,
+     "batters": [
+      "Azan Awais",
+      "Tayyab Arif"
+     ],
+     "contributions": {
+      "Azan Awais": 11,
+      "Tayyab Arif": 13
+     },
+     "ended_by": "Tayyab Arif (bowled)"
+    },
+    {
+     "wicket": 2,
+     "runs": 7,
+     "balls": 7,
+     "batters": [
+      "Mohammad Taha",
+      "Azan Awais"
+     ],
+     "contributions": {
+      "Mohammad Taha": 4,
+      "Azan Awais": 3
+     },
+     "ended_by": "Mohammad Taha (lbw)"
+    },
+    {
+     "wicket": 3,
+     "runs": 53,
+     "balls": 36,
+     "batters": [
+      "Azan Awais",
+      "Aamer Jamal"
+     ],
+     "contributions": {
+      "Azan Awais": 18,
+      "Aamer Jamal": 34
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Fernando",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CBRLS Kumara",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Fernando",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CBRLS Kumara",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Fernando",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 8,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "CBRLS Kumara",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "AM Fernando",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CBRLS Kumara",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Fernando",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RMMP Rathnayake",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CBRLS Kumara",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RMMP Rathnayake",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NGRP Jayasuriya",
+     "legal_balls": 6
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "RMMP Rathnayake",
+    "runs": 66,
+    "balls": 88,
+    "strike_rate": 75.0
+   },
+   {
+    "name": "Ghazi Ghori",
+    "runs": 54,
+    "balls": 90,
+    "strike_rate": 60.0
+   },
+   {
+    "name": "GS Dinusha",
+    "runs": 54,
+    "balls": 119,
+    "strike_rate": 45.4
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "CBRLS Kumara",
+    "figures": "5/95",
+    "overs": "21.5",
+    "economy": 4.35
+   },
+   {
+    "name": "Mohammad Abbas",
+    "figures": "3/14",
+    "overs": "14.0",
+    "economy": 1.0
+   },
+   {
+    "name": "Razaullah",
+    "figures": "3/21",
+    "overs": "8.0",
+    "economy": 2.62
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "Sri Lanka",
+   "type": "wicket_burst",
+   "over": 36,
+   "detail": "2 wickets fell in over 36 (bowled by Aamer Jamal, 2 credited to Aamer Jamal)"
+  },
+  {
+   "innings": 2,
+   "team": "Pakistan",
+   "type": "big_over",
+   "over": 82,
+   "detail": "Over 82 (CBRLS Kumara) went for 13 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Pakistan",
+   "type": "big_over",
+   "over": 86,
+   "detail": "Over 86 (CBRLS Kumara) went for 15 runs"
+  },
+  {
+   "innings": 3,
+   "team": "Sri Lanka",
+   "type": "big_over",
+   "over": 86,
+   "detail": "Over 86 (Razaullah) went for 12 runs"
+  },
+  {
+   "innings": 4,
+   "team": "Pakistan",
+   "type": "big_over",
+   "over": 9,
+   "detail": "Over 9 (AM Fernando) went for 12 runs"
+  }
+ ],
+ "checks": []
+}

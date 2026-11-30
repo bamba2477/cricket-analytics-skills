@@ -1,0 +1,2870 @@
+{
+ "match": {
+  "teams": [
+   "Bangladesh",
+   "South Africa"
+  ],
+  "dates": [
+   "2026-11-23",
+   "2026-11-24",
+   "2026-11-25"
+  ],
+  "venue": "SuperSport Park, Centurion",
+  "city": "Centurion",
+  "event": "Bangladesh tour of South Africa",
+  "match_number": 2,
+  "match_type": "Test",
+  "overs": null,
+  "toss": {
+   "decision": "field",
+   "winner": "South Africa"
+  },
+  "player_of_match": [
+   "PWA Mulder"
+  ],
+  "result": "South Africa won by 219 runs"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "Bangladesh",
+   "batting_team": "Bangladesh",
+   "bowling_team": "South Africa",
+   "super_over": false,
+   "total": 91,
+   "wickets": 10,
+   "overs": "33.3",
+   "run_rate": 2.72,
+   "target": null,
+   "extras": {
+    "wides": 2,
+    "byes": 8,
+    "legbyes": 1
+   },
+   "batting": [
+    {
+     "name": "Tanzid Hasan",
+     "dismissal": "c PWA Mulder b M Jansen",
+     "runs": 3,
+     "balls": 9,
+     "dots": 8,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 33.3
+    },
+    {
+     "name": "Mahfijul Islam",
+     "dismissal": "b A Nortje",
+     "runs": 23,
+     "balls": 40,
+     "dots": 31,
+     "fours": 4,
+     "sixes": 0,
+     "strike_rate": 57.5
+    },
+    {
+     "name": "Mominul Haque",
+     "dismissal": "b PWA Mulder",
+     "runs": 18,
+     "balls": 51,
+     "dots": 41,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 35.3
+    },
+    {
+     "name": "Nazmul Hossain Shanto",
+     "dismissal": "b A Nortje",
+     "runs": 4,
+     "balls": 2,
+     "dots": 1,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 200.0
+    },
+    {
+     "name": "Towhid Hridoy",
+     "dismissal": "c AK Markram b SR Harmer",
+     "runs": 19,
+     "balls": 42,
+     "dots": 36,
+     "fours": 2,
+     "sixes": 1,
+     "strike_rate": 45.2
+    },
+    {
+     "name": "Liton Das",
+     "dismissal": "c Zubayr Hamza b M Jansen",
+     "runs": 8,
+     "balls": 16,
+     "dots": 12,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 50.0
+    },
+    {
+     "name": "Jaker Ali",
+     "dismissal": "lbw b K Rabada",
+     "runs": 1,
+     "balls": 20,
+     "dots": 19,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 5.0
+    },
+    {
+     "name": "Shoriful Islam",
+     "dismissal": "c MJ Ackerman b K Rabada",
+     "runs": 2,
+     "balls": 2,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "Taskin Ahmed",
+     "dismissal": "c M Jansen b K Rabada",
+     "runs": 2,
+     "balls": 10,
+     "dots": 8,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 20.0
+    },
+    {
+     "name": "Khaled Ahmed",
+     "dismissal": "c SR Harmer b M Jansen",
+     "runs": 0,
+     "balls": 4,
+     "dots": 4,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "Ebadat Hossain",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 5,
+     "dots": 5,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "K Rabada",
+     "overs": "9.0",
+     "maidens": 4,
+     "runs": 23,
+     "wickets": 3,
+     "economy": 2.56,
+     "dots": 44,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "M Jansen",
+     "overs": "10.3",
+     "maidens": 4,
+     "runs": 17,
+     "wickets": 3,
+     "economy": 1.62,
+     "dots": 56,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "A Nortje",
+     "overs": "6.0",
+     "maidens": 3,
+     "runs": 10,
+     "wickets": 2,
+     "economy": 1.67,
+     "dots": 32,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "PWA Mulder",
+     "overs": "6.0",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 1,
+     "economy": 2.5,
+     "dots": 27,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "SR Harmer",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 1,
+     "economy": 8.5,
+     "dots": 7,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 6,
+     "player": "Tanzid Hasan",
+     "over": "1.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 40,
+     "player": "Mahfijul Islam",
+     "over": "13.2",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 3,
+     "score": 44,
+     "player": "Nazmul Hossain Shanto",
+     "over": "13.4",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 4,
+     "score": 60,
+     "player": "Mominul Haque",
+     "over": "20.2",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 5,
+     "score": 73,
+     "player": "Liton Das",
+     "over": "25.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 85,
+     "player": "Towhid Hridoy",
+     "over": "26.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 89,
+     "player": "Shoriful Islam",
+     "over": "28.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 8,
+     "score": 90,
+     "player": "Jaker Ali",
+     "over": "30.6",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 9,
+     "score": 91,
+     "player": "Taskin Ahmed",
+     "over": "32.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 10,
+     "score": 91,
+     "player": "Khaled Ahmed",
+     "over": "33.3",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 6,
+     "balls": 11,
+     "batters": [
+      "Tanzid Hasan",
+      "Mahfijul Islam"
+     ],
+     "contributions": {
+      "Tanzid Hasan": 3,
+      "Mahfijul Islam": 2
+     },
+     "ended_by": "Tanzid Hasan (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 34,
+     "balls": 69,
+     "batters": [
+      "Mominul Haque",
+      "Mahfijul Islam"
+     ],
+     "contributions": {
+      "Mominul Haque": 4,
+      "Mahfijul Islam": 21
+     },
+     "ended_by": "Mahfijul Islam (bowled)"
+    },
+    {
+     "wicket": 3,
+     "runs": 4,
+     "balls": 2,
+     "batters": [
+      "Nazmul Hossain Shanto",
+      "Mominul Haque"
+     ],
+     "contributions": {
+      "Nazmul Hossain Shanto": 4,
+      "Mominul Haque": 0
+     },
+     "ended_by": "Nazmul Hossain Shanto (bowled)"
+    },
+    {
+     "wicket": 4,
+     "runs": 16,
+     "balls": 40,
+     "batters": [
+      "Towhid Hridoy",
+      "Mominul Haque"
+     ],
+     "contributions": {
+      "Towhid Hridoy": 2,
+      "Mominul Haque": 14
+     },
+     "ended_by": "Mominul Haque (bowled)"
+    },
+    {
+     "wicket": 5,
+     "runs": 13,
+     "balls": 32,
+     "batters": [
+      "Liton Das",
+      "Towhid Hridoy"
+     ],
+     "contributions": {
+      "Liton Das": 8,
+      "Towhid Hridoy": 5
+     },
+     "ended_by": "Liton Das (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 12,
+     "balls": 8,
+     "batters": [
+      "Jaker Ali",
+      "Towhid Hridoy"
+     ],
+     "contributions": {
+      "Jaker Ali": 0,
+      "Towhid Hridoy": 12
+     },
+     "ended_by": "Towhid Hridoy (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 4,
+     "balls": 9,
+     "batters": [
+      "Jaker Ali",
+      "Shoriful Islam"
+     ],
+     "contributions": {
+      "Jaker Ali": 1,
+      "Shoriful Islam": 2
+     },
+     "ended_by": "Shoriful Islam (caught)"
+    },
+    {
+     "wicket": 8,
+     "runs": 1,
+     "balls": 15,
+     "batters": [
+      "Taskin Ahmed",
+      "Jaker Ali"
+     ],
+     "contributions": {
+      "Taskin Ahmed": 1,
+      "Jaker Ali": 0
+     },
+     "ended_by": "Jaker Ali (lbw)"
+    },
+    {
+     "wicket": 9,
+     "runs": 1,
+     "balls": 7,
+     "batters": [
+      "Taskin Ahmed",
+      "Khaled Ahmed"
+     ],
+     "contributions": {
+      "Taskin Ahmed": 1,
+      "Khaled Ahmed": 0
+     },
+     "ended_by": "Taskin Ahmed (caught)"
+    },
+    {
+     "wicket": 10,
+     "runs": 0,
+     "balls": 8,
+     "batters": [
+      "Ebadat Hossain",
+      "Khaled Ahmed"
+     ],
+     "contributions": {
+      "Ebadat Hossain": 0,
+      "Khaled Ahmed": 0
+     },
+     "ended_by": "Khaled Ahmed (caught)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "K Rabada",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "M Jansen",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "K Rabada",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Jansen",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "K Rabada",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Jansen",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "K Rabada",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Jansen",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "K Rabada",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Jansen",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "K Rabada",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Nortje",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "PWA Mulder",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 4,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "A Nortje",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "PWA Mulder",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Nortje",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "PWA Mulder",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Nortje",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "PWA Mulder",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Nortje",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 6,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "PWA Mulder",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Nortje",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "PWA Mulder",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Jansen",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SR Harmer",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "M Jansen",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 12,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "SR Harmer",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Jansen",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "K Rabada",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Jansen",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "K Rabada",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Jansen",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "K Rabada",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "M Jansen",
+     "legal_balls": 3
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "South Africa",
+   "batting_team": "South Africa",
+   "bowling_team": "Bangladesh",
+   "super_over": false,
+   "total": 494,
+   "wickets": 7,
+   "overs": "115.0",
+   "run_rate": 4.3,
+   "target": null,
+   "extras": {
+    "wides": 17,
+    "noballs": 2,
+    "legbyes": 4
+   },
+   "batting": [
+    {
+     "name": "AK Markram",
+     "dismissal": "c Liton Das b Ebadat Hossain",
+     "runs": 21,
+     "balls": 23,
+     "dots": 17,
+     "fours": 5,
+     "sixes": 0,
+     "strike_rate": 91.3
+    },
+    {
+     "name": "MJ Ackerman",
+     "dismissal": "lbw b Shoriful Islam",
+     "runs": 150,
+     "balls": 138,
+     "dots": 82,
+     "fours": 23,
+     "sixes": 4,
+     "strike_rate": 108.7
+    },
+    {
+     "name": "Zubayr Hamza",
+     "dismissal": "c Mahfijul Islam b Khaled Ahmed",
+     "runs": 27,
+     "balls": 61,
+     "dots": 49,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 44.3
+    },
+    {
+     "name": "T de Zorzi",
+     "dismissal": "c Jaker Ali b Taskin Ahmed",
+     "runs": 66,
+     "balls": 137,
+     "dots": 98,
+     "fours": 7,
+     "sixes": 0,
+     "strike_rate": 48.2
+    },
+    {
+     "name": "MP Breetzke",
+     "dismissal": "c Jaker Ali b Khaled Ahmed",
+     "runs": 20,
+     "balls": 39,
+     "dots": 32,
+     "fours": 4,
+     "sixes": 0,
+     "strike_rate": 51.3
+    },
+    {
+     "name": "RD Rickelton",
+     "dismissal": "c Jaker Ali b Shoriful Islam",
+     "runs": 20,
+     "balls": 24,
+     "dots": 14,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 83.3
+    },
+    {
+     "name": "PWA Mulder",
+     "dismissal": "c Jaker Ali b Towhid Hridoy",
+     "runs": 100,
+     "balls": 178,
+     "dots": 127,
+     "fours": 12,
+     "sixes": 2,
+     "strike_rate": 56.2
+    },
+    {
+     "name": "M Jansen",
+     "dismissal": "not out",
+     "runs": 67,
+     "balls": 91,
+     "dots": 53,
+     "fours": 6,
+     "sixes": 1,
+     "strike_rate": 73.6
+    },
+    {
+     "name": "SR Harmer",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Taskin Ahmed",
+     "overs": "18.0",
+     "maidens": 2,
+     "runs": 61,
+     "wickets": 1,
+     "economy": 3.39,
+     "dots": 82,
+     "wides": 5,
+     "noballs": 1
+    },
+    {
+     "name": "Shoriful Islam",
+     "overs": "21.0",
+     "maidens": 3,
+     "runs": 95,
+     "wickets": 2,
+     "economy": 4.52,
+     "dots": 92,
+     "wides": 2,
+     "noballs": 1
+    },
+    {
+     "name": "Khaled Ahmed",
+     "overs": "21.0",
+     "maidens": 4,
+     "runs": 88,
+     "wickets": 2,
+     "economy": 4.19,
+     "dots": 93,
+     "wides": 5,
+     "noballs": 0
+    },
+    {
+     "name": "Ebadat Hossain",
+     "overs": "19.0",
+     "maidens": 3,
+     "runs": 89,
+     "wickets": 1,
+     "economy": 4.68,
+     "dots": 80,
+     "wides": 5,
+     "noballs": 0
+    },
+    {
+     "name": "Nazmul Hossain Shanto",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 20,
+     "wickets": 0,
+     "economy": 20.0,
+     "dots": 2,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Mominul Haque",
+     "overs": "23.0",
+     "maidens": 0,
+     "runs": 92,
+     "wickets": 0,
+     "economy": 4.0,
+     "dots": 76,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Towhid Hridoy",
+     "overs": "12.0",
+     "maidens": 1,
+     "runs": 45,
+     "wickets": 1,
+     "economy": 3.75,
+     "dots": 46,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 49,
+     "player": "AK Markram",
+     "over": "9.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 145,
+     "player": "Zubayr Hamza",
+     "over": "30.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 219,
+     "player": "MJ Ackerman",
+     "over": "43.3",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 4,
+     "score": 253,
+     "player": "MP Breetzke",
+     "over": "52.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 296,
+     "player": "RD Rickelton",
+     "over": "61.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 388,
+     "player": "T de Zorzi",
+     "over": "85.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 494,
+     "player": "PWA Mulder",
+     "over": "114.5",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 49,
+     "balls": 55,
+     "batters": [
+      "AK Markram",
+      "MJ Ackerman"
+     ],
+     "contributions": {
+      "AK Markram": 21,
+      "MJ Ackerman": 26
+     },
+     "ended_by": "AK Markram (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 96,
+     "balls": 128,
+     "batters": [
+      "Zubayr Hamza",
+      "MJ Ackerman"
+     ],
+     "contributions": {
+      "Zubayr Hamza": 27,
+      "MJ Ackerman": 57
+     },
+     "ended_by": "Zubayr Hamza (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 74,
+     "balls": 78,
+     "batters": [
+      "T de Zorzi",
+      "MJ Ackerman"
+     ],
+     "contributions": {
+      "T de Zorzi": 7,
+      "MJ Ackerman": 67
+     },
+     "ended_by": "MJ Ackerman (lbw)"
+    },
+    {
+     "wicket": 4,
+     "runs": 34,
+     "balls": 57,
+     "batters": [
+      "MP Breetzke",
+      "T de Zorzi"
+     ],
+     "contributions": {
+      "MP Breetzke": 20,
+      "T de Zorzi": 9
+     },
+     "ended_by": "MP Breetzke (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 43,
+     "balls": 50,
+     "batters": [
+      "T de Zorzi",
+      "RD Rickelton"
+     ],
+     "contributions": {
+      "T de Zorzi": 23,
+      "RD Rickelton": 20
+     },
+     "ended_by": "RD Rickelton (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 92,
+     "balls": 145,
+     "batters": [
+      "PWA Mulder",
+      "T de Zorzi"
+     ],
+     "contributions": {
+      "PWA Mulder": 62,
+      "T de Zorzi": 27
+     },
+     "ended_by": "T de Zorzi (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 106,
+     "balls": 176,
+     "batters": [
+      "M Jansen",
+      "PWA Mulder"
+     ],
+     "contributions": {
+      "M Jansen": 67,
+      "PWA Mulder": 38
+     },
+     "ended_by": "PWA Mulder (caught)"
+    },
+    {
+     "wicket": 8,
+     "runs": 0,
+     "balls": 1,
+     "batters": [
+      "SR Harmer",
+      "M Jansen"
+     ],
+     "contributions": {
+      "SR Harmer": 0,
+      "M Jansen": 0
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Taskin Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Shoriful Islam",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Taskin Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Shoriful Islam",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Taskin Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 13,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Shoriful Islam",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Taskin Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Shoriful Islam",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Khaled Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Ebadat Hossain",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Khaled Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ebadat Hossain",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Khaled Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ebadat Hossain",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Khaled Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ebadat Hossain",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Khaled Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Taskin Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Shoriful Islam",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Taskin Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Shoriful Islam",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Taskin Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Shoriful Islam",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ebadat Hossain",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Shoriful Islam",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ebadat Hossain",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Khaled Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ebadat Hossain",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Khaled Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ebadat Hossain",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Khaled Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ebadat Hossain",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Khaled Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 16,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Shoriful Islam",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Khaled Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 20,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Nazmul Hossain Shanto",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Taskin Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Shoriful Islam",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Taskin Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Shoriful Islam",
+     "legal_balls": 6
+    },
+    {
+     "over": 41,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Taskin Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 42,
+     "runs": 15,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Shoriful Islam",
+     "legal_balls": 6
+    },
+    {
+     "over": 43,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Taskin Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 44,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Shoriful Islam",
+     "legal_balls": 6
+    },
+    {
+     "over": 45,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Taskin Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 46,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Shoriful Islam",
+     "legal_balls": 6
+    },
+    {
+     "over": 47,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Khaled Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 48,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ebadat Hossain",
+     "legal_balls": 6
+    },
+    {
+     "over": 49,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Khaled Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 50,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ebadat Hossain",
+     "legal_balls": 6
+    },
+    {
+     "over": 51,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Khaled Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 52,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mominul Haque",
+     "legal_balls": 6
+    },
+    {
+     "over": 53,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Khaled Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 54,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ebadat Hossain",
+     "legal_balls": 6
+    },
+    {
+     "over": 55,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Khaled Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 56,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ebadat Hossain",
+     "legal_balls": 6
+    },
+    {
+     "over": 57,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mominul Haque",
+     "legal_balls": 6
+    },
+    {
+     "over": 58,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ebadat Hossain",
+     "legal_balls": 6
+    },
+    {
+     "over": 59,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mominul Haque",
+     "legal_balls": 6
+    },
+    {
+     "over": 60,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Shoriful Islam",
+     "legal_balls": 6
+    },
+    {
+     "over": 61,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mominul Haque",
+     "legal_balls": 6
+    },
+    {
+     "over": 62,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Shoriful Islam",
+     "legal_balls": 6
+    },
+    {
+     "over": 63,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mominul Haque",
+     "legal_balls": 6
+    },
+    {
+     "over": 64,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Shoriful Islam",
+     "legal_balls": 6
+    },
+    {
+     "over": 65,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mominul Haque",
+     "legal_balls": 6
+    },
+    {
+     "over": 66,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Taskin Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 67,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mominul Haque",
+     "legal_balls": 6
+    },
+    {
+     "over": 68,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Taskin Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 69,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mominul Haque",
+     "legal_balls": 6
+    },
+    {
+     "over": 70,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Towhid Hridoy",
+     "legal_balls": 6
+    },
+    {
+     "over": 71,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mominul Haque",
+     "legal_balls": 6
+    },
+    {
+     "over": 72,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Towhid Hridoy",
+     "legal_balls": 6
+    },
+    {
+     "over": 73,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mominul Haque",
+     "legal_balls": 6
+    },
+    {
+     "over": 74,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Towhid Hridoy",
+     "legal_balls": 6
+    },
+    {
+     "over": 75,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mominul Haque",
+     "legal_balls": 6
+    },
+    {
+     "over": 76,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Towhid Hridoy",
+     "legal_balls": 6
+    },
+    {
+     "over": 77,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mominul Haque",
+     "legal_balls": 6
+    },
+    {
+     "over": 78,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Towhid Hridoy",
+     "legal_balls": 6
+    },
+    {
+     "over": 79,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mominul Haque",
+     "legal_balls": 6
+    },
+    {
+     "over": 80,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Towhid Hridoy",
+     "legal_balls": 6
+    },
+    {
+     "over": 81,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Khaled Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 82,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Taskin Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 83,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Khaled Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 84,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Taskin Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 85,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Khaled Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 86,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Taskin Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 87,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Shoriful Islam",
+     "legal_balls": 6
+    },
+    {
+     "over": 88,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Taskin Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 89,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Shoriful Islam",
+     "legal_balls": 6
+    },
+    {
+     "over": 90,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ebadat Hossain",
+     "legal_balls": 6
+    },
+    {
+     "over": 91,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Shoriful Islam",
+     "legal_balls": 6
+    },
+    {
+     "over": 92,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ebadat Hossain",
+     "legal_balls": 6
+    },
+    {
+     "over": 93,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Shoriful Islam",
+     "legal_balls": 6
+    },
+    {
+     "over": 94,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ebadat Hossain",
+     "legal_balls": 6
+    },
+    {
+     "over": 95,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mominul Haque",
+     "legal_balls": 6
+    },
+    {
+     "over": 96,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ebadat Hossain",
+     "legal_balls": 6
+    },
+    {
+     "over": 97,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mominul Haque",
+     "legal_balls": 6
+    },
+    {
+     "over": 98,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ebadat Hossain",
+     "legal_balls": 6
+    },
+    {
+     "over": 99,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Khaled Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 100,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mominul Haque",
+     "legal_balls": 6
+    },
+    {
+     "over": 101,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Khaled Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 102,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mominul Haque",
+     "legal_balls": 6
+    },
+    {
+     "over": 103,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Khaled Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 104,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mominul Haque",
+     "legal_balls": 6
+    },
+    {
+     "over": 105,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Towhid Hridoy",
+     "legal_balls": 6
+    },
+    {
+     "over": 106,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mominul Haque",
+     "legal_balls": 6
+    },
+    {
+     "over": 107,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Towhid Hridoy",
+     "legal_balls": 6
+    },
+    {
+     "over": 108,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mominul Haque",
+     "legal_balls": 6
+    },
+    {
+     "over": 109,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Towhid Hridoy",
+     "legal_balls": 6
+    },
+    {
+     "over": 110,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mominul Haque",
+     "legal_balls": 6
+    },
+    {
+     "over": 111,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Towhid Hridoy",
+     "legal_balls": 6
+    },
+    {
+     "over": 112,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mominul Haque",
+     "legal_balls": 6
+    },
+    {
+     "over": 113,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Towhid Hridoy",
+     "legal_balls": 6
+    },
+    {
+     "over": 114,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mominul Haque",
+     "legal_balls": 6
+    },
+    {
+     "over": 115,
+     "runs": 8,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Towhid Hridoy",
+     "legal_balls": 6
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "team": "Bangladesh",
+   "batting_team": "Bangladesh",
+   "bowling_team": "South Africa",
+   "super_over": false,
+   "total": 184,
+   "wickets": 10,
+   "overs": "49.4",
+   "run_rate": 3.7,
+   "target": null,
+   "extras": {
+    "legbyes": 3,
+    "byes": 4,
+    "wides": 1
+   },
+   "batting": [
+    {
+     "name": "Tanzid Hasan",
+     "dismissal": "c RD Rickelton b PWA Mulder",
+     "runs": 29,
+     "balls": 48,
+     "dots": 37,
+     "fours": 4,
+     "sixes": 0,
+     "strike_rate": 60.4
+    },
+    {
+     "name": "Mahfijul Islam",
+     "dismissal": "lbw b M Jansen",
+     "runs": 38,
+     "balls": 62,
+     "dots": 49,
+     "fours": 7,
+     "sixes": 0,
+     "strike_rate": 61.3
+    },
+    {
+     "name": "Mominul Haque",
+     "dismissal": "c RD Rickelton b PWA Mulder",
+     "runs": 0,
+     "balls": 5,
+     "dots": 5,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "Nazmul Hossain Shanto",
+     "dismissal": "c RD Rickelton b PWA Mulder",
+     "runs": 34,
+     "balls": 101,
+     "dots": 85,
+     "fours": 5,
+     "sixes": 0,
+     "strike_rate": 33.7
+    },
+    {
+     "name": "Towhid Hridoy",
+     "dismissal": "c Zubayr Hamza b K Rabada",
+     "runs": 41,
+     "balls": 33,
+     "dots": 18,
+     "fours": 7,
+     "sixes": 1,
+     "strike_rate": 124.2
+    },
+    {
+     "name": "Liton Das",
+     "dismissal": "b PWA Mulder",
+     "runs": 15,
+     "balls": 25,
+     "dots": 18,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 60.0
+    },
+    {
+     "name": "Jaker Ali",
+     "dismissal": "b PWA Mulder",
+     "runs": 2,
+     "balls": 3,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 66.7
+    },
+    {
+     "name": "Shoriful Islam",
+     "dismissal": "b PWA Mulder",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "Taskin Ahmed",
+     "dismissal": "b PWA Mulder",
+     "runs": 10,
+     "balls": 7,
+     "dots": 4,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 142.9
+    },
+    {
+     "name": "Khaled Ahmed",
+     "dismissal": "c PWA Mulder b M Jansen",
+     "runs": 5,
+     "balls": 9,
+     "dots": 7,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 55.6
+    },
+    {
+     "name": "Ebadat Hossain",
+     "dismissal": "not out",
+     "runs": 2,
+     "balls": 4,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 50.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "K Rabada",
+     "overs": "11.0",
+     "maidens": 3,
+     "runs": 37,
+     "wickets": 1,
+     "economy": 3.36,
+     "dots": 51,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "M Jansen",
+     "overs": "10.4",
+     "maidens": 1,
+     "runs": 48,
+     "wickets": 2,
+     "economy": 4.5,
+     "dots": 46,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "A Nortje",
+     "overs": "10.0",
+     "maidens": 2,
+     "runs": 42,
+     "wickets": 0,
+     "economy": 4.2,
+     "dots": 46,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "PWA Mulder",
+     "overs": "11.0",
+     "maidens": 3,
+     "runs": 31,
+     "wickets": 7,
+     "economy": 2.82,
+     "dots": 54,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "SR Harmer",
+     "overs": "7.0",
+     "maidens": 1,
+     "runs": 19,
+     "wickets": 0,
+     "economy": 2.71,
+     "dots": 31,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 58,
+     "player": "Tanzid Hasan",
+     "over": "14.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 58,
+     "player": "Mominul Haque",
+     "over": "16.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 78,
+     "player": "Mahfijul Islam",
+     "over": "21.5",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 4,
+     "score": 128,
+     "player": "Towhid Hridoy",
+     "over": "34.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 158,
+     "player": "Liton Das",
+     "over": "42.6",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 6,
+     "score": 162,
+     "player": "Jaker Ali",
+     "over": "44.4",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 7,
+     "score": 162,
+     "player": "Shoriful Islam",
+     "over": "44.5",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 8,
+     "score": 169,
+     "player": "Nazmul Hossain Shanto",
+     "over": "46.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 9,
+     "score": 182,
+     "player": "Taskin Ahmed",
+     "over": "48.4",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 10,
+     "score": 184,
+     "player": "Khaled Ahmed",
+     "over": "49.4",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 58,
+     "balls": 87,
+     "batters": [
+      "Tanzid Hasan",
+      "Mahfijul Islam"
+     ],
+     "contributions": {
+      "Tanzid Hasan": 29,
+      "Mahfijul Islam": 27
+     },
+     "ended_by": "Tanzid Hasan (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 0,
+     "balls": 11,
+     "batters": [
+      "Mominul Haque",
+      "Mahfijul Islam"
+     ],
+     "contributions": {
+      "Mominul Haque": 0,
+      "Mahfijul Islam": 0
+     },
+     "ended_by": "Mominul Haque (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 20,
+     "balls": 33,
+     "batters": [
+      "Nazmul Hossain Shanto",
+      "Mahfijul Islam"
+     ],
+     "contributions": {
+      "Nazmul Hossain Shanto": 5,
+      "Mahfijul Islam": 11
+     },
+     "ended_by": "Mahfijul Islam (lbw)"
+    },
+    {
+     "wicket": 4,
+     "runs": 50,
+     "balls": 76,
+     "batters": [
+      "Towhid Hridoy",
+      "Nazmul Hossain Shanto"
+     ],
+     "contributions": {
+      "Towhid Hridoy": 41,
+      "Nazmul Hossain Shanto": 7
+     },
+     "ended_by": "Towhid Hridoy (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 30,
+     "balls": 51,
+     "batters": [
+      "Liton Das",
+      "Nazmul Hossain Shanto"
+     ],
+     "contributions": {
+      "Liton Das": 15,
+      "Nazmul Hossain Shanto": 15
+     },
+     "ended_by": "Liton Das (bowled)"
+    },
+    {
+     "wicket": 6,
+     "runs": 4,
+     "balls": 10,
+     "batters": [
+      "Nazmul Hossain Shanto",
+      "Jaker Ali"
+     ],
+     "contributions": {
+      "Nazmul Hossain Shanto": 2,
+      "Jaker Ali": 2
+     },
+     "ended_by": "Jaker Ali (bowled)"
+    },
+    {
+     "wicket": 7,
+     "runs": 0,
+     "balls": 1,
+     "batters": [
+      "Shoriful Islam",
+      "Nazmul Hossain Shanto"
+     ],
+     "contributions": {
+      "Shoriful Islam": 0,
+      "Nazmul Hossain Shanto": 0
+     },
+     "ended_by": "Shoriful Islam (bowled)"
+    },
+    {
+     "wicket": 8,
+     "runs": 7,
+     "balls": 10,
+     "batters": [
+      "Taskin Ahmed",
+      "Nazmul Hossain Shanto"
+     ],
+     "contributions": {
+      "Taskin Ahmed": 2,
+      "Nazmul Hossain Shanto": 5
+     },
+     "ended_by": "Nazmul Hossain Shanto (caught)"
+    },
+    {
+     "wicket": 9,
+     "runs": 13,
+     "balls": 13,
+     "batters": [
+      "Khaled Ahmed",
+      "Taskin Ahmed"
+     ],
+     "contributions": {
+      "Khaled Ahmed": 5,
+      "Taskin Ahmed": 8
+     },
+     "ended_by": "Taskin Ahmed (bowled)"
+    },
+    {
+     "wicket": 10,
+     "runs": 2,
+     "balls": 6,
+     "batters": [
+      "Ebadat Hossain",
+      "Khaled Ahmed"
+     ],
+     "contributions": {
+      "Ebadat Hossain": 2,
+      "Khaled Ahmed": 0
+     },
+     "ended_by": "Khaled Ahmed (caught)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "K Rabada",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Jansen",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "K Rabada",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Jansen",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "K Rabada",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Jansen",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "K Rabada",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Jansen",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "K Rabada",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Nortje",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "K Rabada",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Nortje",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "PWA Mulder",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Nortje",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "PWA Mulder",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Nortje",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "PWA Mulder",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Nortje",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "PWA Mulder",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Nortje",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "PWA Mulder",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "M Jansen",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "PWA Mulder",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Jansen",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "PWA Mulder",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Jansen",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SR Harmer",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Jansen",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SR Harmer",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 13,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Jansen",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SR Harmer",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Nortje",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "K Rabada",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Nortje",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "K Rabada",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Nortje",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "K Rabada",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Nortje",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "K Rabada",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SR Harmer",
+     "legal_balls": 6
+    },
+    {
+     "over": 41,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "K Rabada",
+     "legal_balls": 6
+    },
+    {
+     "over": 42,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SR Harmer",
+     "legal_balls": 6
+    },
+    {
+     "over": 43,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "PWA Mulder",
+     "legal_balls": 6
+    },
+    {
+     "over": 44,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SR Harmer",
+     "legal_balls": 6
+    },
+    {
+     "over": 45,
+     "runs": 3,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "PWA Mulder",
+     "legal_balls": 6
+    },
+    {
+     "over": 46,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SR Harmer",
+     "legal_balls": 6
+    },
+    {
+     "over": 47,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "PWA Mulder",
+     "legal_balls": 6
+    },
+    {
+     "over": 48,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Jansen",
+     "legal_balls": 6
+    },
+    {
+     "over": 49,
+     "runs": 9,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "PWA Mulder",
+     "legal_balls": 6
+    },
+    {
+     "over": 50,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "M Jansen",
+     "legal_balls": 4
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "MJ Ackerman",
+    "runs": 150,
+    "balls": 138,
+    "strike_rate": 108.7
+   },
+   {
+    "name": "PWA Mulder",
+    "runs": 100,
+    "balls": 178,
+    "strike_rate": 56.2
+   },
+   {
+    "name": "M Jansen",
+    "runs": 67,
+    "balls": 91,
+    "strike_rate": 73.6
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "PWA Mulder",
+    "figures": "7/31",
+    "overs": "11.0",
+    "economy": 2.82
+   },
+   {
+    "name": "M Jansen",
+    "figures": "3/17",
+    "overs": "10.3",
+    "economy": 1.62
+   },
+   {
+    "name": "K Rabada",
+    "figures": "3/23",
+    "overs": "9.0",
+    "economy": 2.56
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "Bangladesh",
+   "type": "wicket_burst",
+   "over": 14,
+   "detail": "2 wickets fell in over 14 (bowled by A Nortje, 2 credited to A Nortje)"
+  },
+  {
+   "innings": 1,
+   "team": "Bangladesh",
+   "type": "big_over",
+   "over": 27,
+   "detail": "Over 27 (SR Harmer) went for 12 runs"
+  },
+  {
+   "innings": 2,
+   "team": "South Africa",
+   "type": "big_over",
+   "over": 34,
+   "detail": "Over 34 (Shoriful Islam) went for 16 runs"
+  },
+  {
+   "innings": 2,
+   "team": "South Africa",
+   "type": "big_over",
+   "over": 36,
+   "detail": "Over 36 (Nazmul Hossain Shanto) went for 20 runs"
+  },
+  {
+   "innings": 3,
+   "team": "Bangladesh",
+   "type": "big_over",
+   "over": 30,
+   "detail": "Over 30 (M Jansen) went for 13 runs"
+  },
+  {
+   "innings": 3,
+   "team": "Bangladesh",
+   "type": "wicket_burst",
+   "over": 45,
+   "detail": "2 wickets fell in over 45 (bowled by PWA Mulder, 2 credited to PWA Mulder)"
+  }
+ ],
+ "checks": []
+}

@@ -1,0 +1,1117 @@
+{
+ "match": {
+  "teams": [
+   "Indonesia",
+   "China"
+  ],
+  "dates": [
+   "2026-11-21"
+  ],
+  "venue": "Bayuemas Oval, Kuala Lumpur",
+  "city": "Kuala Lumpur",
+  "event": "Malaysia Women's T20I Tri-Series",
+  "match_number": 2,
+  "match_type": "T20",
+  "overs": 20,
+  "toss": {
+   "decision": "field",
+   "winner": "China"
+  },
+  "player_of_match": [
+   "NLKWR Dewi"
+  ],
+  "result": "Indonesia won by 3 runs"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "Indonesia",
+   "batting_team": "Indonesia",
+   "bowling_team": "China",
+   "super_over": false,
+   "total": 114,
+   "wickets": 3,
+   "overs": "20.0",
+   "run_rate": 5.7,
+   "target": null,
+   "extras": {
+    "wides": 14,
+    "byes": 1,
+    "noballs": 1,
+    "legbyes": 1
+   },
+   "batting": [
+    {
+     "name": "M Corazon",
+     "dismissal": "b Wang Chunjing",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "RD Pangestuti",
+     "dismissal": "b Wang Huiying",
+     "runs": 1,
+     "balls": 4,
+     "dots": 3,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 25.0
+    },
+    {
+     "name": "NLKWR Dewi",
+     "dismissal": "not out",
+     "runs": 59,
+     "balls": 60,
+     "dots": 26,
+     "fours": 3,
+     "sixes": 1,
+     "strike_rate": 98.3
+    },
+    {
+     "name": "NPAN Sakarini",
+     "dismissal": "c Wei Haiting b Zhao Yihan",
+     "runs": 14,
+     "balls": 35,
+     "dots": 24,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 40.0
+    },
+    {
+     "name": "NKF Rada Rani",
+     "dismissal": "not out",
+     "runs": 23,
+     "balls": 21,
+     "dots": 7,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 109.5
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Wang Chunjing",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 1,
+     "economy": 4.5,
+     "dots": 6,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Wang Huiying",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 1,
+     "economy": 6.25,
+     "dots": 13,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "Jiaping Li",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 0,
+     "economy": 4.75,
+     "dots": 12,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "M Zhu",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 0,
+     "economy": 4.75,
+     "dots": 11,
+     "wides": 3,
+     "noballs": 0
+    },
+    {
+     "name": "Gong Yuting",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "economy": 6.0,
+     "dots": 6,
+     "wides": 1,
+     "noballs": 1
+    },
+    {
+     "name": "Wang Kaizhen",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 0,
+     "economy": 7.0,
+     "dots": 4,
+     "wides": 5,
+     "noballs": 0
+    },
+    {
+     "name": "Zhao Yihan",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 1,
+     "economy": 7.0,
+     "dots": 8,
+     "wides": 1,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 24,
+     "wickets": 2,
+     "run_rate": 4.0
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 49,
+     "wickets": 1,
+     "run_rate": 5.44
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "5.0",
+     "runs": 41,
+     "wickets": 0,
+     "run_rate": 8.2
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 0,
+     "player": "M Corazon",
+     "over": "0.1",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 2,
+     "score": 6,
+     "player": "RD Pangestuti",
+     "over": "1.3",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 3,
+     "score": 51,
+     "player": "NPAN Sakarini",
+     "over": "12.1",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 0,
+     "balls": 1,
+     "batters": [
+      "M Corazon",
+      "RD Pangestuti"
+     ],
+     "contributions": {
+      "M Corazon": 0,
+      "RD Pangestuti": 0
+     },
+     "ended_by": "M Corazon (bowled)"
+    },
+    {
+     "wicket": 2,
+     "runs": 6,
+     "balls": 8,
+     "batters": [
+      "NLKWR Dewi",
+      "RD Pangestuti"
+     ],
+     "contributions": {
+      "NLKWR Dewi": 5,
+      "RD Pangestuti": 1
+     },
+     "ended_by": "RD Pangestuti (bowled)"
+    },
+    {
+     "wicket": 3,
+     "runs": 45,
+     "balls": 64,
+     "batters": [
+      "NPAN Sakarini",
+      "NLKWR Dewi"
+     ],
+     "contributions": {
+      "NPAN Sakarini": 14,
+      "NLKWR Dewi": 18
+     },
+     "ended_by": "NPAN Sakarini (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 63,
+     "balls": 47,
+     "batters": [
+      "NKF Rada Rani",
+      "NLKWR Dewi"
+     ],
+     "contributions": {
+      "NKF Rada Rani": 23,
+      "NLKWR Dewi": 36
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Wang Chunjing",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Wang Huiying",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Wang Chunjing",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Wang Huiying",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Jiaping Li",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Zhu",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Jiaping Li",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Zhu",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gong Yuting",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Wang Kaizhen",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Zhao Yihan",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Wang Huiying",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 6,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Zhao Yihan",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Zhu",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gong Yuting",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Jiaping Li",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Zhao Yihan",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Zhu",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Jiaping Li",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 14,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Wang Huiying",
+     "legal_balls": 6
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "China",
+   "batting_team": "China",
+   "bowling_team": "Indonesia",
+   "super_over": false,
+   "total": 111,
+   "wickets": 9,
+   "overs": "20.0",
+   "run_rate": 5.55,
+   "target": 115,
+   "extras": {
+    "wides": 14,
+    "byes": 3,
+    "legbyes": 4
+   },
+   "batting": [
+    {
+     "name": "Wang Huiying",
+     "dismissal": "run out (NPAN Sakarini, DAL Paramitha)",
+     "runs": 17,
+     "balls": 15,
+     "dots": 8,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 113.3
+    },
+    {
+     "name": "Wei Haiting",
+     "dismissal": "b NK Ariani",
+     "runs": 17,
+     "balls": 15,
+     "dots": 8,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 113.3
+    },
+    {
+     "name": "M Zhu",
+     "dismissal": "c D Wulandari b SAN Maypriani",
+     "runs": 17,
+     "balls": 23,
+     "dots": 8,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 73.9
+    },
+    {
+     "name": "Jiaping Li",
+     "dismissal": "c NKF Rada Rani b AEE Yaung",
+     "runs": 4,
+     "balls": 17,
+     "dots": 13,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 23.5
+    },
+    {
+     "name": "Cai Yuzhi",
+     "dismissal": "c D Wulandari b AEE Yaung",
+     "runs": 6,
+     "balls": 13,
+     "dots": 8,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 46.2
+    },
+    {
+     "name": "Gong Yuting",
+     "dismissal": "c NLKWR Dewi b SAN Maypriani",
+     "runs": 6,
+     "balls": 16,
+     "dots": 10,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 37.5
+    },
+    {
+     "name": "Lyu Yihan",
+     "dismissal": "b NK Ariani",
+     "runs": 4,
+     "balls": 4,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "Hong Yali",
+     "dismissal": "not out",
+     "runs": 12,
+     "balls": 12,
+     "dots": 5,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "Wang Kaizhen",
+     "dismissal": "b NK Ariani",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "Zhao Yihan",
+     "dismissal": "run out (NK Ariani)",
+     "runs": 1,
+     "balls": 1,
+     "dots": 0,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "Wang Chunjing",
+     "dismissal": "not out",
+     "runs": 6,
+     "balls": 3,
+     "dots": 0,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 200.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "NMP Suwandewi",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "economy": 12.0,
+     "dots": 3,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "DAL Paramitha",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 0,
+     "economy": 9.33,
+     "dots": 7,
+     "wides": 6,
+     "noballs": 0
+    },
+    {
+     "name": "NK Ariani",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 3,
+     "economy": 4.25,
+     "dots": 13,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "SAN Maypriani",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 2,
+     "economy": 3.25,
+     "dots": 14,
+     "wides": 3,
+     "noballs": 0
+    },
+    {
+     "name": "AEE Yaung",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 2,
+     "economy": 2.25,
+     "dots": 16,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "NLKWR Dewi",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 0,
+     "economy": 6.25,
+     "dots": 9,
+     "wides": 4,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 41,
+     "wickets": 2,
+     "run_rate": 6.83
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 39,
+     "wickets": 2,
+     "run_rate": 4.33
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "5.0",
+     "runs": 31,
+     "wickets": 5,
+     "run_rate": 6.2
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 38,
+     "player": "Wei Haiting",
+     "over": "4.5",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 2,
+     "score": 40,
+     "player": "Wang Huiying",
+     "over": "5.2",
+     "kind": "run out"
+    },
+    {
+     "wicket": 3,
+     "score": 50,
+     "player": "Jiaping Li",
+     "over": "8.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 69,
+     "player": "Cai Yuzhi",
+     "over": "12.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 84,
+     "player": "M Zhu",
+     "over": "16.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 86,
+     "player": "Gong Yuting",
+     "over": "16.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 99,
+     "player": "Lyu Yihan",
+     "over": "18.2",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 8,
+     "score": 99,
+     "player": "Wang Kaizhen",
+     "over": "18.3",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 9,
+     "score": 100,
+     "player": "Zhao Yihan",
+     "over": "18.6",
+     "kind": "run out"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 38,
+     "balls": 29,
+     "batters": [
+      "Wang Huiying",
+      "Wei Haiting"
+     ],
+     "contributions": {
+      "Wang Huiying": 16,
+      "Wei Haiting": 17
+     },
+     "ended_by": "Wei Haiting (bowled)"
+    },
+    {
+     "wicket": 2,
+     "runs": 2,
+     "balls": 3,
+     "batters": [
+      "M Zhu",
+      "Wang Huiying"
+     ],
+     "contributions": {
+      "M Zhu": 0,
+      "Wang Huiying": 1
+     },
+     "ended_by": "Wang Huiying (run out)"
+    },
+    {
+     "wicket": 3,
+     "runs": 10,
+     "balls": 22,
+     "batters": [
+      "Jiaping Li",
+      "M Zhu"
+     ],
+     "contributions": {
+      "Jiaping Li": 4,
+      "M Zhu": 3
+     },
+     "ended_by": "Jiaping Li (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 19,
+     "balls": 21,
+     "batters": [
+      "M Zhu",
+      "Cai Yuzhi"
+     ],
+     "contributions": {
+      "M Zhu": 6,
+      "Cai Yuzhi": 6
+     },
+     "ended_by": "Cai Yuzhi (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 15,
+     "balls": 22,
+     "batters": [
+      "Gong Yuting",
+      "M Zhu"
+     ],
+     "contributions": {
+      "Gong Yuting": 6,
+      "M Zhu": 8
+     },
+     "ended_by": "M Zhu (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 2,
+     "balls": 3,
+     "batters": [
+      "Lyu Yihan",
+      "Gong Yuting"
+     ],
+     "contributions": {
+      "Lyu Yihan": 1,
+      "Gong Yuting": 0
+     },
+     "ended_by": "Gong Yuting (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 13,
+     "balls": 10,
+     "batters": [
+      "Hong Yali",
+      "Lyu Yihan"
+     ],
+     "contributions": {
+      "Hong Yali": 9,
+      "Lyu Yihan": 3
+     },
+     "ended_by": "Lyu Yihan (bowled)"
+    },
+    {
+     "wicket": 8,
+     "runs": 0,
+     "balls": 1,
+     "batters": [
+      "Wang Kaizhen",
+      "Hong Yali"
+     ],
+     "contributions": {
+      "Wang Kaizhen": 0,
+      "Hong Yali": 0
+     },
+     "ended_by": "Wang Kaizhen (bowled)"
+    },
+    {
+     "wicket": 9,
+     "runs": 1,
+     "balls": 3,
+     "batters": [
+      "Zhao Yihan",
+      "Hong Yali"
+     ],
+     "contributions": {
+      "Zhao Yihan": 1,
+      "Hong Yali": 0
+     },
+     "ended_by": "Zhao Yihan (run out)"
+    },
+    {
+     "wicket": 10,
+     "runs": 11,
+     "balls": 6,
+     "batters": [
+      "Wang Chunjing",
+      "Hong Yali"
+     ],
+     "contributions": {
+      "Wang Chunjing": 6,
+      "Hong Yali": 3
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NMP Suwandewi",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "DAL Paramitha",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NK Ariani",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "DAL Paramitha",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "NK Ariani",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 0,
+     "bowler": "SAN Maypriani",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AEE Yaung",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SAN Maypriani",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "AEE Yaung",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SAN Maypriani",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AEE Yaung",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NLKWR Dewi",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "AEE Yaung",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NLKWR Dewi",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NK Ariani",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NLKWR Dewi",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 3,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "SAN Maypriani",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NLKWR Dewi",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 3,
+     "wickets": 3,
+     "bowler_wickets": 2,
+     "bowler": "NK Ariani",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "DAL Paramitha",
+     "legal_balls": 6
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "NLKWR Dewi",
+    "runs": 59,
+    "balls": 60,
+    "strike_rate": 98.3
+   },
+   {
+    "name": "NKF Rada Rani",
+    "runs": 23,
+    "balls": 21,
+    "strike_rate": 109.5
+   },
+   {
+    "name": "Wang Huiying",
+    "runs": 17,
+    "balls": 15,
+    "strike_rate": 113.3
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "NK Ariani",
+    "figures": "3/17",
+    "overs": "4.0",
+    "economy": 4.25
+   },
+   {
+    "name": "AEE Yaung",
+    "figures": "2/9",
+    "overs": "4.0",
+    "economy": 2.25
+   },
+   {
+    "name": "SAN Maypriani",
+    "figures": "2/13",
+    "overs": "4.0",
+    "economy": 3.25
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 2,
+   "team": "China",
+   "type": "required_rate",
+   "over": 6,
+   "detail": "After 6 overs: 41 scored, needed 74 from 14 overs (RRR 5.29)"
+  },
+  {
+   "innings": 2,
+   "team": "China",
+   "type": "required_rate",
+   "over": 10,
+   "detail": "After 10 overs: 54 scored, needed 61 from 10 overs (RRR 6.1)"
+  },
+  {
+   "innings": 2,
+   "team": "China",
+   "type": "required_rate",
+   "over": 15,
+   "detail": "After 15 overs: 80 scored, needed 35 from 5 overs (RRR 7.0)"
+  },
+  {
+   "innings": 2,
+   "team": "China",
+   "type": "wicket_burst",
+   "over": 17,
+   "detail": "2 wickets fell in over 17 (bowled by SAN Maypriani, 2 credited to SAN Maypriani)"
+  },
+  {
+   "innings": 2,
+   "team": "China",
+   "type": "wicket_burst",
+   "over": 19,
+   "detail": "3 wickets fell in over 19 (bowled by NK Ariani, 2 credited to NK Ariani)"
+  }
+ ],
+ "checks": []
+}

@@ -1,0 +1,1029 @@
+{
+ "match": {
+  "teams": [
+   "Costa Rica",
+   "Falkland Islands"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "venue": "Platinum Oval, Stanley",
+  "city": "Stanley",
+  "event": "Costa Rica tour of Falkland Islands",
+  "match_number": 8,
+  "match_type": "T20",
+  "overs": 20,
+  "toss": {
+   "decision": "bat",
+   "winner": "Costa Rica"
+  },
+  "player_of_match": [],
+  "result": "Falkland Islands won by 7 wickets"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "Costa Rica",
+   "batting_team": "Costa Rica",
+   "bowling_team": "Falkland Islands",
+   "super_over": false,
+   "total": 137,
+   "wickets": 7,
+   "overs": "20.0",
+   "run_rate": 6.85,
+   "target": null,
+   "extras": {
+    "wides": 16,
+    "legbyes": 2,
+    "noballs": 3,
+    "byes": 1
+   },
+   "batting": [
+    {
+     "name": "TV Badri Narayanan",
+     "dismissal": "c J Alexander b E Gildenhuys",
+     "runs": 21,
+     "balls": 27,
+     "dots": 12,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 77.8
+    },
+    {
+     "name": "A Balamugunthan",
+     "dismissal": "c H Chaudhury b P Stroud",
+     "runs": 23,
+     "balls": 23,
+     "dots": 9,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "MFW Ara",
+     "dismissal": "c Sarfraz Rao b C Alexander",
+     "runs": 11,
+     "balls": 15,
+     "dots": 5,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 73.3
+    },
+    {
+     "name": "K Shivam",
+     "dismissal": "b J Alexander",
+     "runs": 0,
+     "balls": 3,
+     "dots": 3,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "S Ravikumar",
+     "dismissal": "not out",
+     "runs": 48,
+     "balls": 36,
+     "dots": 14,
+     "fours": 2,
+     "sixes": 3,
+     "strike_rate": 133.3
+    },
+    {
+     "name": "Ashar Abbas",
+     "dismissal": "b C Alexander",
+     "runs": 10,
+     "balls": 14,
+     "dots": 8,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 71.4
+    },
+    {
+     "name": "Pawan Kumar",
+     "dismissal": "b H Chaudhury",
+     "runs": 0,
+     "balls": 2,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "Veera Koti",
+     "dismissal": "c J Scheffer b H Chaudhury",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "Pramod Chilka",
+     "dismissal": "not out",
+     "runs": 2,
+     "balls": 2,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 100.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "D Hercules",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 0,
+     "economy": 8.0,
+     "dots": 5,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "E Gildenhuys",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 1,
+     "economy": 5.75,
+     "dots": 12,
+     "wides": 6,
+     "noballs": 1
+    },
+    {
+     "name": "P Stroud",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 1,
+     "economy": 8.0,
+     "dots": 9,
+     "wides": 3,
+     "noballs": 2
+    },
+    {
+     "name": "J Alexander",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 1,
+     "economy": 4.75,
+     "dots": 13,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "C Alexander",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 20,
+     "wickets": 2,
+     "economy": 6.67,
+     "dots": 9,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "H Chaudhury",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 2,
+     "economy": 8.0,
+     "dots": 4,
+     "wides": 3,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 42,
+     "wickets": 0,
+     "run_rate": 7.0
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 59,
+     "wickets": 4,
+     "run_rate": 6.56
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "5.0",
+     "runs": 36,
+     "wickets": 3,
+     "run_rate": 7.2
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 51,
+     "player": "TV Badri Narayanan",
+     "over": "7.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 59,
+     "player": "A Balamugunthan",
+     "over": "8.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 60,
+     "player": "K Shivam",
+     "over": "9.2",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 4,
+     "score": 101,
+     "player": "MFW Ara",
+     "over": "14.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 134,
+     "player": "Ashar Abbas",
+     "over": "18.6",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 6,
+     "score": 135,
+     "player": "Pawan Kumar",
+     "over": "19.3",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 7,
+     "score": 135,
+     "player": "Veera Koti",
+     "over": "19.4",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 51,
+     "balls": 45,
+     "batters": [
+      "TV Badri Narayanan",
+      "A Balamugunthan"
+     ],
+     "contributions": {
+      "TV Badri Narayanan": 21,
+      "A Balamugunthan": 21
+     },
+     "ended_by": "TV Badri Narayanan (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 8,
+     "balls": 7,
+     "batters": [
+      "MFW Ara",
+      "A Balamugunthan"
+     ],
+     "contributions": {
+      "MFW Ara": 2,
+      "A Balamugunthan": 2
+     },
+     "ended_by": "A Balamugunthan (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 1,
+     "balls": 4,
+     "batters": [
+      "K Shivam",
+      "MFW Ara"
+     ],
+     "contributions": {
+      "K Shivam": 0,
+      "MFW Ara": 1
+     },
+     "ended_by": "K Shivam (bowled)"
+    },
+    {
+     "wicket": 4,
+     "runs": 41,
+     "balls": 31,
+     "batters": [
+      "S Ravikumar",
+      "MFW Ara"
+     ],
+     "contributions": {
+      "S Ravikumar": 27,
+      "MFW Ara": 8
+     },
+     "ended_by": "MFW Ara (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 33,
+     "balls": 27,
+     "batters": [
+      "Ashar Abbas",
+      "S Ravikumar"
+     ],
+     "contributions": {
+      "Ashar Abbas": 10,
+      "S Ravikumar": 20
+     },
+     "ended_by": "Ashar Abbas (bowled)"
+    },
+    {
+     "wicket": 6,
+     "runs": 1,
+     "balls": 3,
+     "batters": [
+      "S Ravikumar",
+      "Pawan Kumar"
+     ],
+     "contributions": {
+      "S Ravikumar": 1,
+      "Pawan Kumar": 0
+     },
+     "ended_by": "Pawan Kumar (bowled)"
+    },
+    {
+     "wicket": 7,
+     "runs": 0,
+     "balls": 1,
+     "batters": [
+      "Veera Koti",
+      "S Ravikumar"
+     ],
+     "contributions": {
+      "Veera Koti": 0,
+      "S Ravikumar": 0
+     },
+     "ended_by": "Veera Koti (caught)"
+    },
+    {
+     "wicket": 8,
+     "runs": 2,
+     "balls": 2,
+     "batters": [
+      "Pramod Chilka",
+      "S Ravikumar"
+     ],
+     "contributions": {
+      "Pramod Chilka": 2,
+      "S Ravikumar": 0
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "D Hercules",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "E Gildenhuys",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "D Hercules",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "E Gildenhuys",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "D Hercules",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "E Gildenhuys",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "P Stroud",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "E Gildenhuys",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 6,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "P Stroud",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "J Alexander",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "P Stroud",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Alexander",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "P Stroud",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Alexander",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "C Alexander",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Alexander",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "C Alexander",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 13,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "H Chaudhury",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 10,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "C Alexander",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 3,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "H Chaudhury",
+     "legal_balls": 6
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "Falkland Islands",
+   "batting_team": "Falkland Islands",
+   "bowling_team": "Costa Rica",
+   "super_over": false,
+   "total": 138,
+   "wickets": 3,
+   "overs": "18.2",
+   "run_rate": 7.53,
+   "target": 138,
+   "extras": {
+    "wides": 6,
+    "noballs": 1
+   },
+   "batting": [
+    {
+     "name": "J Alexander",
+     "dismissal": "not out",
+     "runs": 84,
+     "balls": 62,
+     "dots": 22,
+     "fours": 7,
+     "sixes": 2,
+     "strike_rate": 135.5
+    },
+    {
+     "name": "P Stroud",
+     "dismissal": "b Pramod Chilka",
+     "runs": 8,
+     "balls": 8,
+     "dots": 3,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "Sarfraz Rao",
+     "dismissal": "lbw b MFW Ara",
+     "runs": 1,
+     "balls": 3,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 33.3
+    },
+    {
+     "name": "E Gildenhuys",
+     "dismissal": "b MFW Ara",
+     "runs": 24,
+     "balls": 27,
+     "dots": 11,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 88.9
+    },
+    {
+     "name": "D Johnson",
+     "dismissal": "not out",
+     "runs": 14,
+     "balls": 11,
+     "dots": 4,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 127.3
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Pramod Chilka",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 1,
+     "economy": 5.5,
+     "dots": 12,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "MFW Ara",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 2,
+     "economy": 4.25,
+     "dots": 14,
+     "wides": 1,
+     "noballs": 1
+    },
+    {
+     "name": "S Murari",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 31,
+     "wickets": 0,
+     "economy": 10.33,
+     "dots": 4,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "S Ravikumar",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 37,
+     "wickets": 0,
+     "economy": 9.25,
+     "dots": 4,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "Ashar Abbas",
+     "overs": "3.2",
+     "maidens": 0,
+     "runs": 31,
+     "wickets": 0,
+     "economy": 9.3,
+     "dots": 7,
+     "wides": 2,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 26,
+     "wickets": 2,
+     "run_rate": 4.33
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 75,
+     "wickets": 1,
+     "run_rate": 8.33
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "3.2",
+     "runs": 37,
+     "wickets": 0,
+     "run_rate": 11.1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 15,
+     "player": "P Stroud",
+     "over": "2.4",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 2,
+     "score": 16,
+     "player": "Sarfraz Rao",
+     "over": "3.1",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 3,
+     "score": 85,
+     "player": "E Gildenhuys",
+     "over": "13.3",
+     "kind": "bowled"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 15,
+     "balls": 16,
+     "batters": [
+      "J Alexander",
+      "P Stroud"
+     ],
+     "contributions": {
+      "J Alexander": 7,
+      "P Stroud": 8
+     },
+     "ended_by": "P Stroud (bowled)"
+    },
+    {
+     "wicket": 2,
+     "runs": 1,
+     "balls": 3,
+     "batters": [
+      "Sarfraz Rao",
+      "J Alexander"
+     ],
+     "contributions": {
+      "Sarfraz Rao": 1,
+      "J Alexander": 0
+     },
+     "ended_by": "Sarfraz Rao (lbw)"
+    },
+    {
+     "wicket": 3,
+     "runs": 69,
+     "balls": 62,
+     "batters": [
+      "E Gildenhuys",
+      "J Alexander"
+     ],
+     "contributions": {
+      "E Gildenhuys": 24,
+      "J Alexander": 42
+     },
+     "ended_by": "E Gildenhuys (bowled)"
+    },
+    {
+     "wicket": 4,
+     "runs": 53,
+     "balls": 29,
+     "batters": [
+      "D Johnson",
+      "J Alexander"
+     ],
+     "contributions": {
+      "D Johnson": 14,
+      "J Alexander": 35
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Pramod Chilka",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MFW Ara",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Pramod Chilka",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "MFW Ara",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Pramod Chilka",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MFW Ara",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Murari",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 13,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Ravikumar",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 14,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Murari",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Ravikumar",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ashar Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Ravikumar",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ashar Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "MFW Ara",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 16,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ashar Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 13,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Murari",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Pramod Chilka",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Ravikumar",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ashar Abbas",
+     "legal_balls": 2
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "J Alexander",
+    "runs": 84,
+    "balls": 62,
+    "strike_rate": 135.5
+   },
+   {
+    "name": "S Ravikumar",
+    "runs": 48,
+    "balls": 36,
+    "strike_rate": 133.3
+   },
+   {
+    "name": "E Gildenhuys",
+    "runs": 24,
+    "balls": 27,
+    "strike_rate": 88.9
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "H Chaudhury",
+    "figures": "2/16",
+    "overs": "2.0",
+    "economy": 8.0
+   },
+   {
+    "name": "MFW Ara",
+    "figures": "2/17",
+    "overs": "4.0",
+    "economy": 4.25
+   },
+   {
+    "name": "C Alexander",
+    "figures": "2/20",
+    "overs": "3.0",
+    "economy": 6.67
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "Costa Rica",
+   "type": "collapse",
+   "over": 8,
+   "detail": "3 wickets fell between overs 8 and 10"
+  },
+  {
+   "innings": 1,
+   "team": "Costa Rica",
+   "type": "wicket_burst",
+   "over": 20,
+   "detail": "2 wickets fell in over 20 (bowled by H Chaudhury, 2 credited to H Chaudhury)"
+  },
+  {
+   "innings": 2,
+   "team": "Falkland Islands",
+   "type": "required_rate",
+   "over": 6,
+   "detail": "After 6 overs: 26 scored, needed 112 from 14 overs (RRR 8.0)"
+  },
+  {
+   "innings": 2,
+   "team": "Falkland Islands",
+   "type": "required_rate",
+   "over": 10,
+   "detail": "After 10 overs: 65 scored, needed 73 from 10 overs (RRR 7.3)"
+  },
+  {
+   "innings": 2,
+   "team": "Falkland Islands",
+   "type": "big_over",
+   "over": 15,
+   "detail": "Over 15 (Ashar Abbas) went for 16 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Falkland Islands",
+   "type": "required_rate",
+   "over": 15,
+   "detail": "After 15 overs: 101 scored, needed 37 from 5 overs (RRR 7.4)"
+  }
+ ],
+ "checks": []
+}

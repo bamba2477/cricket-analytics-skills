@@ -1,0 +1,1152 @@
+{
+ "match": {
+  "teams": [
+   "Delhi",
+   "Bihar"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "venue": "Daly College Ground, Indore",
+  "city": "Indore",
+  "event": "Syed Mushtaq Ali Trophy",
+  "match_number": null,
+  "match_type": "T20",
+  "overs": 20,
+  "toss": {
+   "decision": "field",
+   "winner": "Bihar"
+  },
+  "player_of_match": [
+   "R Pratap Singh"
+  ],
+  "result": "Bihar won by 2 wickets"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "Delhi",
+   "batting_team": "Delhi",
+   "bowling_team": "Bihar",
+   "super_over": false,
+   "total": 224,
+   "wickets": 5,
+   "overs": "20.0",
+   "run_rate": 11.2,
+   "target": null,
+   "extras": {
+    "wides": 4,
+    "legbyes": 4
+   },
+   "batting": [
+    {
+     "name": "Priyansh Arya",
+     "dismissal": "b Prashant Singh",
+     "runs": 0,
+     "balls": 2,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "Sarthak Ranjan",
+     "dismissal": "c Ashish Kumar b Suraj Kashyap",
+     "runs": 18,
+     "balls": 17,
+     "dots": 8,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 105.9
+    },
+    {
+     "name": "YV Dhull",
+     "dismissal": "c Prithvi Raj b R Pratap Singh",
+     "runs": 125,
+     "balls": 59,
+     "dots": 19,
+     "fours": 16,
+     "sixes": 7,
+     "strike_rate": 211.9
+    },
+    {
+     "name": "N Rana",
+     "dismissal": "c Mayank Kumar b R Pratap Singh",
+     "runs": 7,
+     "balls": 7,
+     "dots": 3,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "T Dahiya",
+     "dismissal": "c Altamish Ashraf b R Pratap Singh",
+     "runs": 51,
+     "balls": 25,
+     "dots": 7,
+     "fours": 4,
+     "sixes": 4,
+     "strike_rate": 204.0
+    },
+    {
+     "name": "Himmat Singh",
+     "dismissal": "not out",
+     "runs": 2,
+     "balls": 3,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 66.7
+    },
+    {
+     "name": "KG Dabas",
+     "dismissal": "not out",
+     "runs": 13,
+     "balls": 7,
+     "dots": 2,
+     "fours": 1,
+     "sixes": 1,
+     "strike_rate": 185.7
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Prashant Singh",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 1,
+     "economy": 7.0,
+     "dots": 13,
+     "wides": 3,
+     "noballs": 0
+    },
+    {
+     "name": "Nawaz Khan",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 45,
+     "wickets": 0,
+     "economy": 11.25,
+     "dots": 6,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Suraj Kashyap",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 42,
+     "wickets": 1,
+     "economy": 10.5,
+     "dots": 8,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Mayank Kumar",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 61,
+     "wickets": 0,
+     "economy": 15.25,
+     "dots": 7,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "R Pratap Singh",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 44,
+     "wickets": 3,
+     "economy": 11.0,
+     "dots": 8,
+     "wides": 1,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 43,
+     "wickets": 1,
+     "run_rate": 7.17
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 102,
+     "wickets": 2,
+     "run_rate": 11.33
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "5.0",
+     "runs": 79,
+     "wickets": 2,
+     "run_rate": 15.8
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 0,
+     "player": "Priyansh Arya",
+     "over": "0.2",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 2,
+     "score": 45,
+     "player": "Sarthak Ranjan",
+     "over": "6.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 81,
+     "player": "N Rana",
+     "over": "10.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 207,
+     "player": "T Dahiya",
+     "over": "18.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 209,
+     "player": "YV Dhull",
+     "over": "18.3",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 0,
+     "balls": 2,
+     "batters": [
+      "Priyansh Arya",
+      "Sarthak Ranjan"
+     ],
+     "contributions": {
+      "Priyansh Arya": 0,
+      "Sarthak Ranjan": 0
+     },
+     "ended_by": "Priyansh Arya (bowled)"
+    },
+    {
+     "wicket": 2,
+     "runs": 45,
+     "balls": 38,
+     "batters": [
+      "YV Dhull",
+      "Sarthak Ranjan"
+     ],
+     "contributions": {
+      "YV Dhull": 25,
+      "Sarthak Ranjan": 18
+     },
+     "ended_by": "Sarthak Ranjan (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 36,
+     "balls": 22,
+     "batters": [
+      "N Rana",
+      "YV Dhull"
+     ],
+     "contributions": {
+      "N Rana": 7,
+      "YV Dhull": 29
+     },
+     "ended_by": "N Rana (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 126,
+     "balls": 47,
+     "batters": [
+      "T Dahiya",
+      "YV Dhull"
+     ],
+     "contributions": {
+      "T Dahiya": 51,
+      "YV Dhull": 71
+     },
+     "ended_by": "T Dahiya (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 2,
+     "balls": 2,
+     "batters": [
+      "Himmat Singh",
+      "YV Dhull"
+     ],
+     "contributions": {
+      "Himmat Singh": 1,
+      "YV Dhull": 0
+     },
+     "ended_by": "YV Dhull (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 15,
+     "balls": 9,
+     "batters": [
+      "KG Dabas",
+      "Himmat Singh"
+     ],
+     "contributions": {
+      "KG Dabas": 13,
+      "Himmat Singh": 1
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Prashant Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Nawaz Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Prashant Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Nawaz Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Suraj Kashyap",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Prashant Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Suraj Kashyap",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mayank Kumar",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 18,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Suraj Kashyap",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mayank Kumar",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 14,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "R Pratap Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 20,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mayank Kumar",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "R Pratap Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Nawaz Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Suraj Kashyap",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 18,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "R Pratap Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 27,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mayank Kumar",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 17,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Nawaz Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 5,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "R Pratap Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Prashant Singh",
+     "legal_balls": 6
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "Bihar",
+   "batting_team": "Bihar",
+   "bowling_team": "Delhi",
+   "super_over": false,
+   "total": 227,
+   "wickets": 8,
+   "overs": "19.5",
+   "run_rate": 11.45,
+   "target": 225,
+   "extras": {
+    "wides": 10,
+    "legbyes": 3,
+    "noballs": 2
+   },
+   "batting": [
+    {
+     "name": "AA Loharuka",
+     "dismissal": "c & b DS Rathi",
+     "runs": 50,
+     "balls": 22,
+     "dots": 9,
+     "fours": 7,
+     "sixes": 3,
+     "strike_rate": 227.3
+    },
+    {
+     "name": "Ashish Kumar",
+     "dismissal": "c YV Dhull b Simarjeet Singh",
+     "runs": 11,
+     "balls": 6,
+     "dots": 3,
+     "fours": 1,
+     "sixes": 1,
+     "strike_rate": 183.3
+    },
+    {
+     "name": "Bipin Saurabh",
+     "dismissal": "c KG Dabas b DS Rathi",
+     "runs": 49,
+     "balls": 19,
+     "dots": 6,
+     "fours": 3,
+     "sixes": 5,
+     "strike_rate": 257.9
+    },
+    {
+     "name": "Altamish Ashraf",
+     "dismissal": "b Suyash Sharma",
+     "runs": 2,
+     "balls": 5,
+     "dots": 3,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 40.0
+    },
+    {
+     "name": "Tarun Kumar Singh",
+     "dismissal": "c R Dadar b KG Dabas",
+     "runs": 15,
+     "balls": 10,
+     "dots": 3,
+     "fours": 1,
+     "sixes": 1,
+     "strike_rate": 150.0
+    },
+    {
+     "name": "Prithvi Raj",
+     "dismissal": "run out (YV Dhull)",
+     "runs": 12,
+     "balls": 13,
+     "dots": 4,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 92.3
+    },
+    {
+     "name": "R Pratap Singh",
+     "dismissal": "lbw b DS Rathi",
+     "runs": 25,
+     "balls": 15,
+     "dots": 4,
+     "fours": 1,
+     "sixes": 2,
+     "strike_rate": 166.7
+    },
+    {
+     "name": "Suraj Kashyap",
+     "dismissal": "c T Dahiya b R Dadar",
+     "runs": 11,
+     "balls": 10,
+     "dots": 5,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 110.0
+    },
+    {
+     "name": "Prashant Singh",
+     "dismissal": "not out",
+     "runs": 13,
+     "balls": 8,
+     "dots": 1,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 162.5
+    },
+    {
+     "name": "Mayank Kumar",
+     "dismissal": "not out",
+     "runs": 24,
+     "balls": 13,
+     "dots": 4,
+     "fours": 0,
+     "sixes": 3,
+     "strike_rate": 184.6
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Simarjeet Singh",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 41,
+     "wickets": 1,
+     "economy": 10.25,
+     "dots": 7,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "R Dadar",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 1,
+     "economy": 9.5,
+     "dots": 13,
+     "wides": 2,
+     "noballs": 1
+    },
+    {
+     "name": "DS Rathi",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 47,
+     "wickets": 3,
+     "economy": 11.75,
+     "dots": 8,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "Suyash Sharma",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 40,
+     "wickets": 1,
+     "economy": 10.0,
+     "dots": 8,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "KG Dabas",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 51,
+     "wickets": 1,
+     "economy": 17.0,
+     "dots": 4,
+     "wides": 6,
+     "noballs": 1
+    },
+    {
+     "name": "N Rana",
+     "overs": "0.5",
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 0,
+     "economy": 8.4,
+     "dots": 1,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 96,
+     "wickets": 1,
+     "run_rate": 16.0
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 76,
+     "wickets": 5,
+     "run_rate": 8.44
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "4.5",
+     "runs": 55,
+     "wickets": 2,
+     "run_rate": 11.38
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 25,
+     "player": "Ashish Kumar",
+     "over": "2.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 117,
+     "player": "Bipin Saurabh",
+     "over": "7.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 118,
+     "player": "AA Loharuka",
+     "over": "7.5",
+     "kind": "caught and bowled"
+    },
+    {
+     "wicket": 4,
+     "score": 124,
+     "player": "Altamish Ashraf",
+     "over": "8.5",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 5,
+     "score": 138,
+     "player": "Tarun Kumar Singh",
+     "over": "11.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 161,
+     "player": "Prithvi Raj",
+     "over": "13.2",
+     "kind": "run out"
+    },
+    {
+     "wicket": 7,
+     "score": 186,
+     "player": "R Pratap Singh",
+     "over": "15.6",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 8,
+     "score": 189,
+     "player": "Suraj Kashyap",
+     "over": "16.3",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 25,
+     "balls": 14,
+     "batters": [
+      "AA Loharuka",
+      "Ashish Kumar"
+     ],
+     "contributions": {
+      "AA Loharuka": 14,
+      "Ashish Kumar": 11
+     },
+     "ended_by": "Ashish Kumar (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 92,
+     "balls": 31,
+     "batters": [
+      "Bipin Saurabh",
+      "AA Loharuka"
+     ],
+     "contributions": {
+      "Bipin Saurabh": 49,
+      "AA Loharuka": 36
+     },
+     "ended_by": "Bipin Saurabh (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 1,
+     "balls": 2,
+     "batters": [
+      "Altamish Ashraf",
+      "AA Loharuka"
+     ],
+     "contributions": {
+      "Altamish Ashraf": 1,
+      "AA Loharuka": 0
+     },
+     "ended_by": "AA Loharuka (caught and bowled)"
+    },
+    {
+     "wicket": 4,
+     "runs": 6,
+     "balls": 6,
+     "batters": [
+      "Tarun Kumar Singh",
+      "Altamish Ashraf"
+     ],
+     "contributions": {
+      "Tarun Kumar Singh": 5,
+      "Altamish Ashraf": 1
+     },
+     "ended_by": "Altamish Ashraf (bowled)"
+    },
+    {
+     "wicket": 5,
+     "runs": 14,
+     "balls": 14,
+     "batters": [
+      "Prithvi Raj",
+      "Tarun Kumar Singh"
+     ],
+     "contributions": {
+      "Prithvi Raj": 4,
+      "Tarun Kumar Singh": 10
+     },
+     "ended_by": "Tarun Kumar Singh (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 23,
+     "balls": 13,
+     "batters": [
+      "R Pratap Singh",
+      "Prithvi Raj"
+     ],
+     "contributions": {
+      "R Pratap Singh": 13,
+      "Prithvi Raj": 8
+     },
+     "ended_by": "Prithvi Raj (run out)"
+    },
+    {
+     "wicket": 7,
+     "runs": 25,
+     "balls": 16,
+     "batters": [
+      "R Pratap Singh",
+      "Suraj Kashyap"
+     ],
+     "contributions": {
+      "R Pratap Singh": 12,
+      "Suraj Kashyap": 10
+     },
+     "ended_by": "R Pratap Singh (lbw)"
+    },
+    {
+     "wicket": 8,
+     "runs": 3,
+     "balls": 3,
+     "batters": [
+      "Suraj Kashyap",
+      "Prashant Singh"
+     ],
+     "contributions": {
+      "Suraj Kashyap": 1,
+      "Prashant Singh": 1
+     },
+     "ended_by": "Suraj Kashyap (caught)"
+    },
+    {
+     "wicket": 9,
+     "runs": 38,
+     "balls": 20,
+     "batters": [
+      "Mayank Kumar",
+      "Prashant Singh"
+     ],
+     "contributions": {
+      "Mayank Kumar": 24,
+      "Prashant Singh": 12
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Simarjeet Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "R Dadar",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 18,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Simarjeet Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 22,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "DS Rathi",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 14,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "R Dadar",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 21,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Suyash Sharma",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 18,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KG Dabas",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 8,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "DS Rathi",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Suyash Sharma",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "DS Rathi",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Suyash Sharma",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 14,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "KG Dabas",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Suyash Sharma",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 9,
+     "wickets": 1,
+     "bowler_wickets": 0,
+     "bowler": "Simarjeet Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "R Dadar",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 14,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "DS Rathi",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 10,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "R Dadar",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 19,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KG Dabas",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Simarjeet Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "N Rana",
+     "legal_balls": 5
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "YV Dhull",
+    "runs": 125,
+    "balls": 59,
+    "strike_rate": 211.9
+   },
+   {
+    "name": "T Dahiya",
+    "runs": 51,
+    "balls": 25,
+    "strike_rate": 204.0
+   },
+   {
+    "name": "AA Loharuka",
+    "runs": 50,
+    "balls": 22,
+    "strike_rate": 227.3
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "R Pratap Singh",
+    "figures": "3/44",
+    "overs": "4.0",
+    "economy": 11.0
+   },
+   {
+    "name": "DS Rathi",
+    "figures": "3/47",
+    "overs": "4.0",
+    "economy": 11.75
+   },
+   {
+    "name": "Prashant Singh",
+    "figures": "1/28",
+    "overs": "4.0",
+    "economy": 7.0
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "Delhi",
+   "type": "big_over",
+   "over": 12,
+   "detail": "Over 12 (Mayank Kumar) went for 20 runs"
+  },
+  {
+   "innings": 1,
+   "team": "Delhi",
+   "type": "big_over",
+   "over": 17,
+   "detail": "Over 17 (Mayank Kumar) went for 27 runs"
+  },
+  {
+   "innings": 1,
+   "team": "Delhi",
+   "type": "wicket_burst",
+   "over": 19,
+   "detail": "2 wickets fell in over 19 (bowled by R Pratap Singh, 2 credited to R Pratap Singh)"
+  },
+  {
+   "innings": 2,
+   "team": "Bihar",
+   "type": "big_over",
+   "over": 4,
+   "detail": "Over 4 (DS Rathi) went for 22 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Bihar",
+   "type": "big_over",
+   "over": 6,
+   "detail": "Over 6 (Suyash Sharma) went for 21 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Bihar",
+   "type": "required_rate",
+   "over": 6,
+   "detail": "After 6 overs: 96 scored, needed 129 from 14 overs (RRR 9.21)"
+  },
+  {
+   "innings": 2,
+   "team": "Bihar",
+   "type": "wicket_burst",
+   "over": 8,
+   "detail": "2 wickets fell in over 8 (bowled by DS Rathi, 2 credited to DS Rathi)"
+  },
+  {
+   "innings": 2,
+   "team": "Bihar",
+   "type": "required_rate",
+   "over": 10,
+   "detail": "After 10 overs: 128 scored, needed 97 from 10 overs (RRR 9.7)"
+  },
+  {
+   "innings": 2,
+   "team": "Bihar",
+   "type": "required_rate",
+   "over": 15,
+   "detail": "After 15 overs: 172 scored, needed 53 from 5 overs (RRR 10.6)"
+  }
+ ],
+ "checks": []
+}

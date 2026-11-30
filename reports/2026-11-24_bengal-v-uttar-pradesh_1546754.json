@@ -1,0 +1,942 @@
+{
+ "match": {
+  "teams": [
+   "Bengal",
+   "Uttar Pradesh"
+  ],
+  "dates": [
+   "2026-11-24"
+  ],
+  "venue": "Bandra Kurla Complex, Mumbai",
+  "city": "Mumbai",
+  "event": "Syed Mushtaq Ali Trophy",
+  "match_number": null,
+  "match_type": "T20",
+  "overs": 20,
+  "toss": {
+   "decision": "field",
+   "winner": "Uttar Pradesh"
+  },
+  "player_of_match": [
+   "Karan Lal"
+  ],
+  "result": "Bengal won by 93 runs"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "Bengal",
+   "batting_team": "Bengal",
+   "bowling_team": "Uttar Pradesh",
+   "super_over": false,
+   "total": 201,
+   "wickets": 3,
+   "overs": "15.0",
+   "run_rate": 13.4,
+   "target": null,
+   "extras": {
+    "legbyes": 1,
+    "wides": 5,
+    "byes": 3,
+    "noballs": 3
+   },
+   "batting": [
+    {
+     "name": "Abishek Porel",
+     "dismissal": "c PR Veer b Yash Dayal",
+     "runs": 69,
+     "balls": 39,
+     "dots": 9,
+     "fours": 7,
+     "sixes": 3,
+     "strike_rate": 176.9
+    },
+    {
+     "name": "SK Gharami",
+     "dismissal": "c Aryan Juyal b Shivam Mavi",
+     "runs": 1,
+     "balls": 5,
+     "dots": 4,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 20.0
+    },
+    {
+     "name": "AR Easwaran",
+     "dismissal": "c Sameer Rizvi b Kuldeep Yadav",
+     "runs": 19,
+     "balls": 13,
+     "dots": 5,
+     "fours": 2,
+     "sixes": 1,
+     "strike_rate": 146.2
+    },
+    {
+     "name": "Karan Lal",
+     "dismissal": "not out",
+     "runs": 82,
+     "balls": 29,
+     "dots": 3,
+     "fours": 5,
+     "sixes": 8,
+     "strike_rate": 282.8
+    },
+    {
+     "name": "Rishabh Chaudhary",
+     "dismissal": "not out",
+     "runs": 18,
+     "balls": 7,
+     "dots": 2,
+     "fours": 1,
+     "sixes": 2,
+     "strike_rate": 257.1
+    }
+   ],
+   "bowling": [
+    {
+     "name": "B Kumar",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 55,
+     "wickets": 0,
+     "economy": 18.33,
+     "dots": 3,
+     "wides": 1,
+     "noballs": 1
+    },
+    {
+     "name": "Yash Dayal",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 1,
+     "economy": 8.33,
+     "dots": 10,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "Shivam Mavi",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 1,
+     "economy": 14.0,
+     "dots": 2,
+     "wides": 0,
+     "noballs": 1
+    },
+    {
+     "name": "PR Veer",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 0,
+     "economy": 7.67,
+     "dots": 3,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Kuldeep Yadav",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 41,
+     "wickets": 1,
+     "economy": 13.67,
+     "dots": 4,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "D Joshi",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 39,
+     "wickets": 0,
+     "economy": 19.5,
+     "dots": 1,
+     "wides": 1,
+     "noballs": 1
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 55,
+     "wickets": 2,
+     "run_rate": 9.17
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 146,
+     "wickets": 1,
+     "run_rate": 16.22
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 15,
+     "player": "SK Gharami",
+     "over": "2.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 54,
+     "player": "AR Easwaran",
+     "over": "5.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 162,
+     "player": "Abishek Porel",
+     "over": "12.5",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 15,
+     "balls": 13,
+     "batters": [
+      "Abishek Porel",
+      "SK Gharami"
+     ],
+     "contributions": {
+      "Abishek Porel": 13,
+      "SK Gharami": 1
+     },
+     "ended_by": "SK Gharami (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 39,
+     "balls": 22,
+     "batters": [
+      "AR Easwaran",
+      "Abishek Porel"
+     ],
+     "contributions": {
+      "AR Easwaran": 19,
+      "Abishek Porel": 18
+     },
+     "ended_by": "AR Easwaran (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 108,
+     "balls": 42,
+     "batters": [
+      "Karan Lal",
+      "Abishek Porel"
+     ],
+     "contributions": {
+      "Karan Lal": 61,
+      "Abishek Porel": 38
+     },
+     "ended_by": "Abishek Porel (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 39,
+     "balls": 13,
+     "batters": [
+      "Rishabh Chaudhary",
+      "Karan Lal"
+     ],
+     "contributions": {
+      "Rishabh Chaudhary": 18,
+      "Karan Lal": 21
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "B Kumar",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Yash Dayal",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 9,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Shivam Mavi",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Yash Dayal",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "PR Veer",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 13,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Kuldeep Yadav",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "PR Veer",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 19,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Kuldeep Yadav",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "PR Veer",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 21,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "D Joshi",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Kuldeep Yadav",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 30,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "B Kumar",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 9,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Yash Dayal",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 16,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "B Kumar",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 23,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "D Joshi",
+     "legal_balls": 6
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "Uttar Pradesh",
+   "batting_team": "Uttar Pradesh",
+   "bowling_team": "Bengal",
+   "super_over": false,
+   "total": 108,
+   "wickets": 7,
+   "overs": "15.0",
+   "run_rate": 7.2,
+   "target": 202,
+   "extras": {
+    "wides": 5
+   },
+   "batting": [
+    {
+     "name": "D Joshi",
+     "dismissal": "c Abishek Porel b Mukesh Kumar",
+     "runs": 1,
+     "balls": 4,
+     "dots": 3,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 25.0
+    },
+    {
+     "name": "KS Sharma",
+     "dismissal": "c Rishabh Chaudhary b Pradipta Pramanik",
+     "runs": 27,
+     "balls": 18,
+     "dots": 5,
+     "fours": 3,
+     "sixes": 1,
+     "strike_rate": 150.0
+    },
+    {
+     "name": "Adarsh Singh",
+     "dismissal": "c SK Gharami b Akhilesh Yadav",
+     "runs": 19,
+     "balls": 14,
+     "dots": 6,
+     "fours": 2,
+     "sixes": 1,
+     "strike_rate": 135.7
+    },
+    {
+     "name": "Sameer Rizvi",
+     "dismissal": "c AR Easwaran b Pradipta Pramanik",
+     "runs": 2,
+     "balls": 3,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 66.7
+    },
+    {
+     "name": "Abhishek Goswami",
+     "dismissal": "c SK Gharami b Pradipta Pramanik",
+     "runs": 0,
+     "balls": 2,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "Aryan Juyal",
+     "dismissal": "c SK Gharami b Akhilesh Yadav",
+     "runs": 8,
+     "balls": 5,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 1,
+     "strike_rate": 160.0
+    },
+    {
+     "name": "PR Veer",
+     "dismissal": "c S Habib Gandhi b Sayan Ghosh",
+     "runs": 12,
+     "balls": 8,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 1,
+     "strike_rate": 150.0
+    },
+    {
+     "name": "B Kumar",
+     "dismissal": "not out",
+     "runs": 25,
+     "balls": 21,
+     "dots": 4,
+     "fours": 0,
+     "sixes": 1,
+     "strike_rate": 119.0
+    },
+    {
+     "name": "Kuldeep Yadav",
+     "dismissal": "not out",
+     "runs": 9,
+     "balls": 15,
+     "dots": 6,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 60.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Mohammed Shami",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 0,
+     "economy": 7.67,
+     "dots": 6,
+     "wides": 5,
+     "noballs": 0
+    },
+    {
+     "name": "Mukesh Kumar",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 1,
+     "economy": 6.33,
+     "dots": 7,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Sayan Ghosh",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 1,
+     "economy": 8.0,
+     "dots": 4,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Akhilesh Yadav",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 2,
+     "economy": 9.0,
+     "dots": 6,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Pradipta Pramanik",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 3,
+     "economy": 5.0,
+     "dots": 8,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 47,
+     "wickets": 4,
+     "run_rate": 7.83
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 61,
+     "wickets": 3,
+     "run_rate": 6.78
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 20,
+     "player": "D Joshi",
+     "over": "1.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 43,
+     "player": "Adarsh Singh",
+     "over": "4.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 46,
+     "player": "Sameer Rizvi",
+     "over": "5.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 46,
+     "player": "Abhishek Goswami",
+     "over": "5.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 61,
+     "player": "Aryan Juyal",
+     "over": "6.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 69,
+     "player": "KS Sharma",
+     "over": "7.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 84,
+     "player": "PR Veer",
+     "over": "9.5",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 20,
+     "balls": 9,
+     "batters": [
+      "D Joshi",
+      "KS Sharma"
+     ],
+     "contributions": {
+      "D Joshi": 1,
+      "KS Sharma": 14
+     },
+     "ended_by": "D Joshi (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 23,
+     "balls": 19,
+     "batters": [
+      "Adarsh Singh",
+      "KS Sharma"
+     ],
+     "contributions": {
+      "Adarsh Singh": 19,
+      "KS Sharma": 4
+     },
+     "ended_by": "Adarsh Singh (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 3,
+     "balls": 5,
+     "batters": [
+      "Sameer Rizvi",
+      "KS Sharma"
+     ],
+     "contributions": {
+      "Sameer Rizvi": 2,
+      "KS Sharma": 1
+     },
+     "ended_by": "Sameer Rizvi (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 0,
+     "balls": 2,
+     "batters": [
+      "Abhishek Goswami",
+      "KS Sharma"
+     ],
+     "contributions": {
+      "Abhishek Goswami": 0,
+      "KS Sharma": 0
+     },
+     "ended_by": "Abhishek Goswami (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 15,
+     "balls": 7,
+     "batters": [
+      "Aryan Juyal",
+      "KS Sharma"
+     ],
+     "contributions": {
+      "Aryan Juyal": 8,
+      "KS Sharma": 7
+     },
+     "ended_by": "Aryan Juyal (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 8,
+     "balls": 6,
+     "batters": [
+      "KS Sharma",
+      "PR Veer"
+     ],
+     "contributions": {
+      "KS Sharma": 1,
+      "PR Veer": 7
+     },
+     "ended_by": "KS Sharma (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 15,
+     "balls": 11,
+     "batters": [
+      "PR Veer",
+      "B Kumar"
+     ],
+     "contributions": {
+      "PR Veer": 5,
+      "B Kumar": 10
+     },
+     "ended_by": "PR Veer (caught)"
+    },
+    {
+     "wicket": 8,
+     "runs": 24,
+     "balls": 31,
+     "batters": [
+      "Kuldeep Yadav",
+      "B Kumar"
+     ],
+     "contributions": {
+      "Kuldeep Yadav": 9,
+      "B Kumar": 15
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 15,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammed Shami",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 9,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Mukesh Kumar",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammed Shami",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 13,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Sayan Ghosh",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Akhilesh Yadav",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 3,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "Pradipta Pramanik",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 14,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Akhilesh Yadav",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 8,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Pradipta Pramanik",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akhilesh Yadav",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 6,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Sayan Ghosh",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Pradipta Pramanik",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Sayan Ghosh",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mukesh Kumar",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohammed Shami",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mukesh Kumar",
+     "legal_balls": 6
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "Karan Lal",
+    "runs": 82,
+    "balls": 29,
+    "strike_rate": 282.8
+   },
+   {
+    "name": "Abishek Porel",
+    "runs": 69,
+    "balls": 39,
+    "strike_rate": 176.9
+   },
+   {
+    "name": "KS Sharma",
+    "runs": 27,
+    "balls": 18,
+    "strike_rate": 150.0
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "Pradipta Pramanik",
+    "figures": "3/15",
+    "overs": "3.0",
+    "economy": 5.0
+   },
+   {
+    "name": "Akhilesh Yadav",
+    "figures": "2/27",
+    "overs": "3.0",
+    "economy": 9.0
+   },
+   {
+    "name": "Shivam Mavi",
+    "figures": "1/14",
+    "overs": "1.0",
+    "economy": 14.0
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "Bengal",
+   "type": "big_over",
+   "over": 12,
+   "detail": "Over 12 (B Kumar) went for 30 runs"
+  },
+  {
+   "innings": 1,
+   "team": "Bengal",
+   "type": "big_over",
+   "over": 15,
+   "detail": "Over 15 (D Joshi) went for 23 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Uttar Pradesh",
+   "type": "big_over",
+   "over": 1,
+   "detail": "Over 1 (Mohammed Shami) went for 15 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Uttar Pradesh",
+   "type": "wicket_burst",
+   "over": 6,
+   "detail": "2 wickets fell in over 6 (bowled by Pradipta Pramanik, 2 credited to Pradipta Pramanik)"
+  },
+  {
+   "innings": 2,
+   "team": "Uttar Pradesh",
+   "type": "required_rate",
+   "over": 6,
+   "detail": "After 6 overs: 47 scored, needed 155 from 9 overs (RRR 17.22)"
+  },
+  {
+   "innings": 2,
+   "team": "Uttar Pradesh",
+   "type": "required_rate",
+   "over": 10,
+   "detail": "After 10 overs: 85 scored, needed 117 from 5 overs (RRR 23.4)"
+  }
+ ],
+ "checks": []
+}

@@ -1,0 +1,3609 @@
+{
+ "match": {
+  "teams": [
+   "Auckland Aces",
+   "Northern Districts"
+  ],
+  "dates": [
+   "2026-11-19",
+   "2026-11-20",
+   "2026-11-21"
+  ],
+  "venue": "Seddon Park, Hamilton",
+  "city": "Hamilton",
+  "event": "Plunket Shield",
+  "match_number": 1,
+  "match_type": "MDM",
+  "overs": null,
+  "toss": {
+   "decision": "field",
+   "winner": "Northern Districts"
+  },
+  "player_of_match": [],
+  "result": "Northern Districts won by 7 wickets"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "Auckland Aces",
+   "batting_team": "Auckland Aces",
+   "bowling_team": "Northern Districts",
+   "super_over": false,
+   "total": 137,
+   "wickets": 10,
+   "overs": "51.5",
+   "run_rate": 2.64,
+   "target": null,
+   "extras": {
+    "legbyes": 3,
+    "wides": 2,
+    "noballs": 3
+   },
+   "batting": [
+    {
+     "name": "SM Solia",
+     "dismissal": "c RR O'Donnell b KDC Clarke",
+     "runs": 0,
+     "balls": 4,
+     "dots": 4,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "DN Phillips",
+     "dismissal": "c & b KDC Clarke",
+     "runs": 0,
+     "balls": 7,
+     "dots": 7,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "LD Watson",
+     "dismissal": "c SK Patel b JH Brown",
+     "runs": 11,
+     "balls": 35,
+     "dots": 29,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 31.4
+    },
+    {
+     "name": "BJ Jacobs",
+     "dismissal": "b BR Hampton",
+     "runs": 68,
+     "balls": 114,
+     "dots": 87,
+     "fours": 10,
+     "sixes": 1,
+     "strike_rate": 59.6
+    },
+    {
+     "name": "MP O'Dowd",
+     "dismissal": "b JH Brown",
+     "runs": 2,
+     "balls": 18,
+     "dots": 16,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 11.1
+    },
+    {
+     "name": "RD Harrison",
+     "dismissal": "lbw b JH Brown",
+     "runs": 0,
+     "balls": 3,
+     "dots": 3,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "CD Fletcher",
+     "dismissal": "c BJ Pomare b ZN Gibson",
+     "runs": 20,
+     "balls": 50,
+     "dots": 39,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 40.0
+    },
+    {
+     "name": "S Dixit",
+     "dismissal": "c BJ Pomare b KDC Clarke",
+     "runs": 24,
+     "balls": 69,
+     "dots": 60,
+     "fours": 5,
+     "sixes": 0,
+     "strike_rate": 34.8
+    },
+    {
+     "name": "AL Olliver",
+     "dismissal": "c RR O'Donnell b KDC Clarke",
+     "runs": 0,
+     "balls": 8,
+     "dots": 8,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "Samrath Singh",
+     "dismissal": "not out",
+     "runs": 4,
+     "balls": 4,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "HT Cullen-Hieat",
+     "dismissal": "lbw b BR Hampton",
+     "runs": 0,
+     "balls": 2,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "KDC Clarke",
+     "overs": "14.0",
+     "maidens": 3,
+     "runs": 28,
+     "wickets": 4,
+     "economy": 2.0,
+     "dots": 70,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "ZN Gibson",
+     "overs": "13.0",
+     "maidens": 3,
+     "runs": 33,
+     "wickets": 1,
+     "economy": 2.54,
+     "dots": 64,
+     "wides": 0,
+     "noballs": 1
+    },
+    {
+     "name": "JH Brown",
+     "overs": "12.0",
+     "maidens": 2,
+     "runs": 46,
+     "wickets": 3,
+     "economy": 3.83,
+     "dots": 57,
+     "wides": 0,
+     "noballs": 2
+    },
+    {
+     "name": "BR Hampton",
+     "overs": "10.5",
+     "maidens": 4,
+     "runs": 26,
+     "wickets": 2,
+     "economy": 2.4,
+     "dots": 53,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "TJG Pringle",
+     "overs": "2.0",
+     "maidens": 1,
+     "runs": 1,
+     "wickets": 0,
+     "economy": 0.5,
+     "dots": 11,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 0,
+     "player": "SM Solia",
+     "over": "0.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 1,
+     "player": "DN Phillips",
+     "over": "2.5",
+     "kind": "caught and bowled"
+    },
+    {
+     "wicket": 3,
+     "score": 26,
+     "player": "LD Watson",
+     "over": "11.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 34,
+     "player": "MP O'Dowd",
+     "over": "15.4",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 5,
+     "score": 34,
+     "player": "RD Harrison",
+     "over": "17.1",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 6,
+     "score": 82,
+     "player": "CD Fletcher",
+     "over": "32.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 133,
+     "player": "BJ Jacobs",
+     "over": "49.1",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 8,
+     "score": 133,
+     "player": "S Dixit",
+     "over": "50.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 9,
+     "score": 134,
+     "player": "AL Olliver",
+     "over": "50.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 10,
+     "score": 137,
+     "player": "HT Cullen-Hieat",
+     "over": "51.5",
+     "kind": "lbw"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 0,
+     "balls": 4,
+     "batters": [
+      "SM Solia",
+      "DN Phillips"
+     ],
+     "contributions": {
+      "SM Solia": 0,
+      "DN Phillips": 0
+     },
+     "ended_by": "SM Solia (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 1,
+     "balls": 13,
+     "batters": [
+      "LD Watson",
+      "DN Phillips"
+     ],
+     "contributions": {
+      "LD Watson": 1,
+      "DN Phillips": 0
+     },
+     "ended_by": "DN Phillips (caught and bowled)"
+    },
+    {
+     "wicket": 3,
+     "runs": 25,
+     "balls": 53,
+     "batters": [
+      "BJ Jacobs",
+      "LD Watson"
+     ],
+     "contributions": {
+      "BJ Jacobs": 13,
+      "LD Watson": 10
+     },
+     "ended_by": "LD Watson (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 8,
+     "balls": 24,
+     "batters": [
+      "MP O'Dowd",
+      "BJ Jacobs"
+     ],
+     "contributions": {
+      "MP O'Dowd": 2,
+      "BJ Jacobs": 6
+     },
+     "ended_by": "MP O'Dowd (bowled)"
+    },
+    {
+     "wicket": 5,
+     "runs": 0,
+     "balls": 9,
+     "batters": [
+      "RD Harrison",
+      "BJ Jacobs"
+     ],
+     "contributions": {
+      "RD Harrison": 0,
+      "BJ Jacobs": 0
+     },
+     "ended_by": "RD Harrison (lbw)"
+    },
+    {
+     "wicket": 6,
+     "runs": 48,
+     "balls": 91,
+     "batters": [
+      "CD Fletcher",
+      "BJ Jacobs"
+     ],
+     "contributions": {
+      "CD Fletcher": 20,
+      "BJ Jacobs": 26
+     },
+     "ended_by": "CD Fletcher (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 51,
+     "balls": 101,
+     "batters": [
+      "S Dixit",
+      "BJ Jacobs"
+     ],
+     "contributions": {
+      "S Dixit": 24,
+      "BJ Jacobs": 23
+     },
+     "ended_by": "BJ Jacobs (bowled)"
+    },
+    {
+     "wicket": 8,
+     "runs": 0,
+     "balls": 7,
+     "batters": [
+      "AL Olliver",
+      "S Dixit"
+     ],
+     "contributions": {
+      "AL Olliver": 0,
+      "S Dixit": 0
+     },
+     "ended_by": "S Dixit (caught)"
+    },
+    {
+     "wicket": 9,
+     "runs": 1,
+     "balls": 4,
+     "batters": [
+      "Samrath Singh",
+      "AL Olliver"
+     ],
+     "contributions": {
+      "Samrath Singh": 1,
+      "AL Olliver": 0
+     },
+     "ended_by": "AL Olliver (caught)"
+    },
+    {
+     "wicket": 10,
+     "runs": 3,
+     "balls": 5,
+     "batters": [
+      "Samrath Singh",
+      "HT Cullen-Hieat"
+     ],
+     "contributions": {
+      "Samrath Singh": 3,
+      "HT Cullen-Hieat": 0
+     },
+     "ended_by": "HT Cullen-Hieat (lbw)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BR Hampton",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BR Hampton",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BR Hampton",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJG Pringle",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BR Hampton",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJG Pringle",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BR Hampton",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BR Hampton",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 41,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 42,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 43,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 44,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BR Hampton",
+     "legal_balls": 6
+    },
+    {
+     "over": 45,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 46,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BR Hampton",
+     "legal_balls": 6
+    },
+    {
+     "over": 47,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 48,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BR Hampton",
+     "legal_balls": 6
+    },
+    {
+     "over": 49,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 50,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "BR Hampton",
+     "legal_balls": 6
+    },
+    {
+     "over": 51,
+     "runs": 1,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 52,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "BR Hampton",
+     "legal_balls": 5
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "Northern Districts",
+   "batting_team": "Northern Districts",
+   "bowling_team": "Auckland Aces",
+   "super_over": false,
+   "total": 292,
+   "wickets": 10,
+   "overs": "80.3",
+   "run_rate": 3.63,
+   "target": null,
+   "extras": {
+    "noballs": 7,
+    "wides": 6,
+    "legbyes": 4
+   },
+   "batting": [
+    {
+     "name": "HR Cooper",
+     "dismissal": "lbw b HT Cullen-Hieat",
+     "runs": 2,
+     "balls": 29,
+     "dots": 27,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 6.9
+    },
+    {
+     "name": "SK Patel",
+     "dismissal": "lbw b AL Olliver",
+     "runs": 2,
+     "balls": 17,
+     "dots": 15,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 11.8
+    },
+    {
+     "name": "JF Carter",
+     "dismissal": "c SM Solia b AL Olliver",
+     "runs": 15,
+     "balls": 37,
+     "dots": 31,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 40.5
+    },
+    {
+     "name": "NF Kelly",
+     "dismissal": "c S Dixit b AL Olliver",
+     "runs": 10,
+     "balls": 26,
+     "dots": 19,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 38.5
+    },
+    {
+     "name": "RR O'Donnell",
+     "dismissal": "lbw b AL Olliver",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "BR Hampton",
+     "dismissal": "c RD Harrison b Samrath Singh",
+     "runs": 128,
+     "balls": 169,
+     "dots": 110,
+     "fours": 20,
+     "sixes": 0,
+     "strike_rate": 75.7
+    },
+    {
+     "name": "KDC Clarke",
+     "dismissal": "c LD Watson b Samrath Singh",
+     "runs": 46,
+     "balls": 79,
+     "dots": 55,
+     "fours": 5,
+     "sixes": 0,
+     "strike_rate": 58.2
+    },
+    {
+     "name": "BJ Pomare",
+     "dismissal": "st CD Fletcher b S Dixit",
+     "runs": 17,
+     "balls": 57,
+     "dots": 48,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 29.8
+    },
+    {
+     "name": "ZN Gibson",
+     "dismissal": "c LD Watson b AL Olliver",
+     "runs": 34,
+     "balls": 39,
+     "dots": 21,
+     "fours": 4,
+     "sixes": 0,
+     "strike_rate": 87.2
+    },
+    {
+     "name": "JH Brown",
+     "dismissal": "c BJ Jacobs b S Dixit",
+     "runs": 19,
+     "balls": 28,
+     "dots": 19,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 67.9
+    },
+    {
+     "name": "TJG Pringle",
+     "dismissal": "not out",
+     "runs": 2,
+     "balls": 8,
+     "dots": 6,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 25.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "AL Olliver",
+     "overs": "24.3",
+     "maidens": 5,
+     "runs": 80,
+     "wickets": 5,
+     "economy": 3.27,
+     "dots": 111,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "HT Cullen-Hieat",
+     "overs": "15.0",
+     "maidens": 1,
+     "runs": 71,
+     "wickets": 1,
+     "economy": 4.73,
+     "dots": 60,
+     "wides": 1,
+     "noballs": 1
+    },
+    {
+     "name": "SM Solia",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 0,
+     "economy": 2.0,
+     "dots": 19,
+     "wides": 0,
+     "noballs": 1
+    },
+    {
+     "name": "Samrath Singh",
+     "overs": "18.0",
+     "maidens": 4,
+     "runs": 66,
+     "wickets": 2,
+     "economy": 3.67,
+     "dots": 81,
+     "wides": 0,
+     "noballs": 5
+    },
+    {
+     "name": "RD Harrison",
+     "overs": "10.0",
+     "maidens": 0,
+     "runs": 44,
+     "wickets": 0,
+     "economy": 4.4,
+     "dots": 41,
+     "wides": 3,
+     "noballs": 0
+    },
+    {
+     "name": "S Dixit",
+     "overs": "9.0",
+     "maidens": 1,
+     "runs": 19,
+     "wickets": 2,
+     "economy": 2.11,
+     "dots": 36,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 3,
+     "player": "SK Patel",
+     "over": "6.1",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 2,
+     "score": 14,
+     "player": "HR Cooper",
+     "over": "9.3",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 3,
+     "score": 31,
+     "player": "NF Kelly",
+     "over": "16.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 31,
+     "player": "RR O'Donnell",
+     "over": "16.6",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 5,
+     "score": 32,
+     "player": "JF Carter",
+     "over": "18.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 168,
+     "player": "KDC Clarke",
+     "over": "47.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 236,
+     "player": "BJ Pomare",
+     "over": "67.3",
+     "kind": "stumped"
+    },
+    {
+     "wicket": 8,
+     "score": 236,
+     "player": "BR Hampton",
+     "over": "68.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 9,
+     "score": 266,
+     "player": "JH Brown",
+     "over": "75.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 10,
+     "score": 292,
+     "player": "ZN Gibson",
+     "over": "80.3",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 3,
+     "balls": 37,
+     "batters": [
+      "HR Cooper",
+      "SK Patel"
+     ],
+     "contributions": {
+      "HR Cooper": 1,
+      "SK Patel": 2
+     },
+     "ended_by": "SK Patel (lbw)"
+    },
+    {
+     "wicket": 2,
+     "runs": 11,
+     "balls": 20,
+     "batters": [
+      "JF Carter",
+      "HR Cooper"
+     ],
+     "contributions": {
+      "JF Carter": 9,
+      "HR Cooper": 1
+     },
+     "ended_by": "HR Cooper (lbw)"
+    },
+    {
+     "wicket": 3,
+     "runs": 17,
+     "balls": 44,
+     "batters": [
+      "NF Kelly",
+      "JF Carter"
+     ],
+     "contributions": {
+      "NF Kelly": 10,
+      "JF Carter": 5
+     },
+     "ended_by": "NF Kelly (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 0,
+     "balls": 1,
+     "batters": [
+      "RR O'Donnell",
+      "JF Carter"
+     ],
+     "contributions": {
+      "RR O'Donnell": 0,
+      "JF Carter": 0
+     },
+     "ended_by": "RR O'Donnell (lbw)"
+    },
+    {
+     "wicket": 5,
+     "runs": 1,
+     "balls": 7,
+     "batters": [
+      "JF Carter",
+      "BR Hampton"
+     ],
+     "contributions": {
+      "JF Carter": 1,
+      "BR Hampton": 0
+     },
+     "ended_by": "JF Carter (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 136,
+     "balls": 174,
+     "batters": [
+      "KDC Clarke",
+      "BR Hampton"
+     ],
+     "contributions": {
+      "KDC Clarke": 46,
+      "BR Hampton": 83
+     },
+     "ended_by": "KDC Clarke (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 68,
+     "balls": 122,
+     "batters": [
+      "BJ Pomare",
+      "BR Hampton"
+     ],
+     "contributions": {
+      "BJ Pomare": 17,
+      "BR Hampton": 45
+     },
+     "ended_by": "BJ Pomare (stumped)"
+    },
+    {
+     "wicket": 8,
+     "runs": 0,
+     "balls": 7,
+     "batters": [
+      "ZN Gibson",
+      "BR Hampton"
+     ],
+     "contributions": {
+      "ZN Gibson": 0,
+      "BR Hampton": 0
+     },
+     "ended_by": "BR Hampton (caught)"
+    },
+    {
+     "wicket": 9,
+     "runs": 30,
+     "balls": 44,
+     "batters": [
+      "JH Brown",
+      "ZN Gibson"
+     ],
+     "contributions": {
+      "JH Brown": 19,
+      "ZN Gibson": 10
+     },
+     "ended_by": "JH Brown (caught)"
+    },
+    {
+     "wicket": 10,
+     "runs": 26,
+     "balls": 27,
+     "batters": [
+      "ZN Gibson",
+      "TJG Pringle"
+     ],
+     "contributions": {
+      "ZN Gibson": 24,
+      "TJG Pringle": 2
+     },
+     "ended_by": "ZN Gibson (caught)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HT Cullen-Hieat",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HT Cullen-Hieat",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HT Cullen-Hieat",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HT Cullen-Hieat",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "HT Cullen-Hieat",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HT Cullen-Hieat",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HT Cullen-Hieat",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SM Solia",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 1,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SM Solia",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SM Solia",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SM Solia",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HT Cullen-Hieat",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 18,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HT Cullen-Hieat",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HT Cullen-Hieat",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 41,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 42,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 43,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 44,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 45,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 46,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 47,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HT Cullen-Hieat",
+     "legal_balls": 6
+    },
+    {
+     "over": 48,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 49,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HT Cullen-Hieat",
+     "legal_balls": 6
+    },
+    {
+     "over": 50,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 51,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HT Cullen-Hieat",
+     "legal_balls": 6
+    },
+    {
+     "over": 52,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 53,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HT Cullen-Hieat",
+     "legal_balls": 6
+    },
+    {
+     "over": 54,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 55,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HT Cullen-Hieat",
+     "legal_balls": 6
+    },
+    {
+     "over": 56,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 57,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 58,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 59,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 60,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 61,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 62,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 63,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 64,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Dixit",
+     "legal_balls": 6
+    },
+    {
+     "over": 65,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 66,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Dixit",
+     "legal_balls": 6
+    },
+    {
+     "over": 67,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 68,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "S Dixit",
+     "legal_balls": 6
+    },
+    {
+     "over": 69,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 70,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Dixit",
+     "legal_balls": 6
+    },
+    {
+     "over": 71,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 72,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Dixit",
+     "legal_balls": 6
+    },
+    {
+     "over": 73,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 74,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Dixit",
+     "legal_balls": 6
+    },
+    {
+     "over": 75,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 76,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "S Dixit",
+     "legal_balls": 6
+    },
+    {
+     "over": 77,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 78,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Dixit",
+     "legal_balls": 6
+    },
+    {
+     "over": 79,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 80,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Dixit",
+     "legal_balls": 6
+    },
+    {
+     "over": 81,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "AL Olliver",
+     "legal_balls": 3
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "team": "Auckland Aces",
+   "batting_team": "Auckland Aces",
+   "bowling_team": "Northern Districts",
+   "super_over": false,
+   "total": 292,
+   "wickets": 10,
+   "overs": "102.4",
+   "run_rate": 2.84,
+   "target": null,
+   "extras": {
+    "wides": 3,
+    "legbyes": 9,
+    "noballs": 7,
+    "byes": 4
+   },
+   "batting": [
+    {
+     "name": "SM Solia",
+     "dismissal": "c BR Hampton b KDC Clarke",
+     "runs": 0,
+     "balls": 4,
+     "dots": 4,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "DN Phillips",
+     "dismissal": "lbw b KDC Clarke",
+     "runs": 78,
+     "balls": 79,
+     "dots": 46,
+     "fours": 14,
+     "sixes": 0,
+     "strike_rate": 98.7
+    },
+    {
+     "name": "LD Watson",
+     "dismissal": "c JH Brown b BR Hampton",
+     "runs": 54,
+     "balls": 199,
+     "dots": 165,
+     "fours": 4,
+     "sixes": 0,
+     "strike_rate": 27.1
+    },
+    {
+     "name": "BJ Jacobs",
+     "dismissal": "c RR O'Donnell b BR Hampton",
+     "runs": 60,
+     "balls": 111,
+     "dots": 80,
+     "fours": 8,
+     "sixes": 1,
+     "strike_rate": 54.1
+    },
+    {
+     "name": "MP O'Dowd",
+     "dismissal": "c KDC Clarke b JH Brown",
+     "runs": 12,
+     "balls": 27,
+     "dots": 19,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 44.4
+    },
+    {
+     "name": "RD Harrison",
+     "dismissal": "c ZN Gibson b BR Hampton",
+     "runs": 26,
+     "balls": 73,
+     "dots": 58,
+     "fours": 1,
+     "sixes": 1,
+     "strike_rate": 35.6
+    },
+    {
+     "name": "CD Fletcher",
+     "dismissal": "c RR O'Donnell b KDC Clarke",
+     "runs": 13,
+     "balls": 43,
+     "dots": 36,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 30.2
+    },
+    {
+     "name": "S Dixit",
+     "dismissal": "b ZN Gibson",
+     "runs": 6,
+     "balls": 39,
+     "dots": 36,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 15.4
+    },
+    {
+     "name": "AL Olliver",
+     "dismissal": "c ZN Gibson b BR Hampton",
+     "runs": 0,
+     "balls": 7,
+     "dots": 7,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "Samrath Singh",
+     "dismissal": "c HR Cooper b TJG Pringle",
+     "runs": 20,
+     "balls": 39,
+     "dots": 30,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 51.3
+    },
+    {
+     "name": "HT Cullen-Hieat",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 2,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "KDC Clarke",
+     "overs": "22.0",
+     "maidens": 3,
+     "runs": 57,
+     "wickets": 3,
+     "economy": 2.59,
+     "dots": 101,
+     "wides": 1,
+     "noballs": 3
+    },
+    {
+     "name": "ZN Gibson",
+     "overs": "19.0",
+     "maidens": 3,
+     "runs": 78,
+     "wickets": 1,
+     "economy": 4.11,
+     "dots": 85,
+     "wides": 0,
+     "noballs": 1
+    },
+    {
+     "name": "JH Brown",
+     "overs": "18.0",
+     "maidens": 9,
+     "runs": 32,
+     "wickets": 1,
+     "economy": 1.78,
+     "dots": 95,
+     "wides": 0,
+     "noballs": 2
+    },
+    {
+     "name": "BR Hampton",
+     "overs": "19.0",
+     "maidens": 4,
+     "runs": 50,
+     "wickets": 4,
+     "economy": 2.63,
+     "dots": 89,
+     "wides": 2,
+     "noballs": 1
+    },
+    {
+     "name": "TJG Pringle",
+     "overs": "24.4",
+     "maidens": 6,
+     "runs": 62,
+     "wickets": 1,
+     "economy": 2.51,
+     "dots": 107,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 0,
+     "player": "SM Solia",
+     "over": "0.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 111,
+     "player": "DN Phillips",
+     "over": "23.6",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 3,
+     "score": 206,
+     "player": "LD Watson",
+     "over": "63.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 209,
+     "player": "BJ Jacobs",
+     "over": "65.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 239,
+     "player": "MP O'Dowd",
+     "over": "74.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 266,
+     "player": "CD Fletcher",
+     "over": "87.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 266,
+     "player": "RD Harrison",
+     "over": "88.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 8,
+     "score": 268,
+     "player": "AL Olliver",
+     "over": "90.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 9,
+     "score": 288,
+     "player": "S Dixit",
+     "over": "101.4",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 10,
+     "score": 292,
+     "player": "Samrath Singh",
+     "over": "102.4",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 0,
+     "balls": 4,
+     "batters": [
+      "SM Solia",
+      "DN Phillips"
+     ],
+     "contributions": {
+      "SM Solia": 0,
+      "DN Phillips": 0
+     },
+     "ended_by": "SM Solia (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 111,
+     "balls": 140,
+     "batters": [
+      "LD Watson",
+      "DN Phillips"
+     ],
+     "contributions": {
+      "LD Watson": 22,
+      "DN Phillips": 78
+     },
+     "ended_by": "DN Phillips (lbw)"
+    },
+    {
+     "wicket": 3,
+     "runs": 95,
+     "balls": 240,
+     "batters": [
+      "LD Watson",
+      "BJ Jacobs"
+     ],
+     "contributions": {
+      "LD Watson": 32,
+      "BJ Jacobs": 59
+     },
+     "ended_by": "LD Watson (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 3,
+     "balls": 9,
+     "batters": [
+      "BJ Jacobs",
+      "MP O'Dowd"
+     ],
+     "contributions": {
+      "BJ Jacobs": 1,
+      "MP O'Dowd": 2
+     },
+     "ended_by": "BJ Jacobs (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 30,
+     "balls": 56,
+     "batters": [
+      "RD Harrison",
+      "MP O'Dowd"
+     ],
+     "contributions": {
+      "RD Harrison": 14,
+      "MP O'Dowd": 10
+     },
+     "ended_by": "MP O'Dowd (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 27,
+     "balls": 77,
+     "batters": [
+      "CD Fletcher",
+      "RD Harrison"
+     ],
+     "contributions": {
+      "CD Fletcher": 13,
+      "RD Harrison": 12
+     },
+     "ended_by": "CD Fletcher (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 0,
+     "balls": 5,
+     "batters": [
+      "S Dixit",
+      "RD Harrison"
+     ],
+     "contributions": {
+      "S Dixit": 0,
+      "RD Harrison": 0
+     },
+     "ended_by": "RD Harrison (caught)"
+    },
+    {
+     "wicket": 8,
+     "runs": 2,
+     "balls": 13,
+     "batters": [
+      "AL Olliver",
+      "S Dixit"
+     ],
+     "contributions": {
+      "AL Olliver": 0,
+      "S Dixit": 2
+     },
+     "ended_by": "AL Olliver (caught)"
+    },
+    {
+     "wicket": 9,
+     "runs": 20,
+     "balls": 66,
+     "batters": [
+      "Samrath Singh",
+      "S Dixit"
+     ],
+     "contributions": {
+      "Samrath Singh": 16,
+      "S Dixit": 4
+     },
+     "ended_by": "S Dixit (bowled)"
+    },
+    {
+     "wicket": 10,
+     "runs": 4,
+     "balls": 6,
+     "batters": [
+      "HT Cullen-Hieat",
+      "Samrath Singh"
+     ],
+     "contributions": {
+      "HT Cullen-Hieat": 0,
+      "Samrath Singh": 4
+     },
+     "ended_by": "Samrath Singh (caught)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BR Hampton",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BR Hampton",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BR Hampton",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJG Pringle",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BR Hampton",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJG Pringle",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BR Hampton",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJG Pringle",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJG Pringle",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 6,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJG Pringle",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJG Pringle",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJG Pringle",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJG Pringle",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJG Pringle",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJG Pringle",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 41,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 42,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 43,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 44,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 45,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 46,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 47,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 48,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 49,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 50,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 51,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJG Pringle",
+     "legal_balls": 6
+    },
+    {
+     "over": 52,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 53,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJG Pringle",
+     "legal_balls": 6
+    },
+    {
+     "over": 54,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 55,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJG Pringle",
+     "legal_balls": 6
+    },
+    {
+     "over": 56,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 57,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJG Pringle",
+     "legal_balls": 6
+    },
+    {
+     "over": 58,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BR Hampton",
+     "legal_balls": 6
+    },
+    {
+     "over": 59,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJG Pringle",
+     "legal_balls": 6
+    },
+    {
+     "over": 60,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BR Hampton",
+     "legal_balls": 6
+    },
+    {
+     "over": 61,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJG Pringle",
+     "legal_balls": 6
+    },
+    {
+     "over": 62,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BR Hampton",
+     "legal_balls": 6
+    },
+    {
+     "over": 63,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJG Pringle",
+     "legal_balls": 6
+    },
+    {
+     "over": 64,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "BR Hampton",
+     "legal_balls": 6
+    },
+    {
+     "over": 65,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJG Pringle",
+     "legal_balls": 6
+    },
+    {
+     "over": 66,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "BR Hampton",
+     "legal_balls": 6
+    },
+    {
+     "over": 67,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 68,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BR Hampton",
+     "legal_balls": 6
+    },
+    {
+     "over": 69,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 70,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BR Hampton",
+     "legal_balls": 6
+    },
+    {
+     "over": 71,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 72,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJG Pringle",
+     "legal_balls": 6
+    },
+    {
+     "over": 73,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 74,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJG Pringle",
+     "legal_balls": 6
+    },
+    {
+     "over": 75,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 76,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJG Pringle",
+     "legal_balls": 6
+    },
+    {
+     "over": 77,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 78,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJG Pringle",
+     "legal_balls": 6
+    },
+    {
+     "over": 79,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 80,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJG Pringle",
+     "legal_balls": 6
+    },
+    {
+     "over": 81,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 82,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 83,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BR Hampton",
+     "legal_balls": 6
+    },
+    {
+     "over": 84,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 85,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BR Hampton",
+     "legal_balls": 6
+    },
+    {
+     "over": 86,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 87,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BR Hampton",
+     "legal_balls": 6
+    },
+    {
+     "over": 88,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 89,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "BR Hampton",
+     "legal_balls": 6
+    },
+    {
+     "over": 90,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 91,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "BR Hampton",
+     "legal_balls": 6
+    },
+    {
+     "over": 92,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 93,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BR Hampton",
+     "legal_balls": 6
+    },
+    {
+     "over": 94,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KDC Clarke",
+     "legal_balls": 6
+    },
+    {
+     "over": 95,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BR Hampton",
+     "legal_balls": 6
+    },
+    {
+     "over": 96,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 97,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 98,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 99,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JH Brown",
+     "legal_balls": 6
+    },
+    {
+     "over": 100,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 101,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJG Pringle",
+     "legal_balls": 6
+    },
+    {
+     "over": 102,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "ZN Gibson",
+     "legal_balls": 6
+    },
+    {
+     "over": 103,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "TJG Pringle",
+     "legal_balls": 4
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "team": "Northern Districts",
+   "batting_team": "Northern Districts",
+   "bowling_team": "Auckland Aces",
+   "super_over": false,
+   "total": 138,
+   "wickets": 3,
+   "overs": "21.2",
+   "run_rate": 6.47,
+   "target": null,
+   "extras": {
+    "noballs": 4,
+    "legbyes": 2,
+    "wides": 1
+   },
+   "batting": [
+    {
+     "name": "SK Patel",
+     "dismissal": "c SM Solia b AL Olliver",
+     "runs": 31,
+     "balls": 39,
+     "dots": 25,
+     "fours": 5,
+     "sixes": 0,
+     "strike_rate": 79.5
+    },
+    {
+     "name": "HR Cooper",
+     "dismissal": "not out",
+     "runs": 53,
+     "balls": 52,
+     "dots": 26,
+     "fours": 6,
+     "sixes": 1,
+     "strike_rate": 101.9
+    },
+    {
+     "name": "JF Carter",
+     "dismissal": "hit wicket b AL Olliver",
+     "runs": 13,
+     "balls": 8,
+     "dots": 4,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 162.5
+    },
+    {
+     "name": "NF Kelly",
+     "dismissal": "c HT Cullen-Hieat b RD Harrison",
+     "runs": 34,
+     "balls": 29,
+     "dots": 17,
+     "fours": 2,
+     "sixes": 3,
+     "strike_rate": 117.2
+    },
+    {
+     "name": "RR O'Donnell",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 4,
+     "dots": 4,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "AL Olliver",
+     "overs": "7.0",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 2,
+     "economy": 4.57,
+     "dots": 30,
+     "wides": 0,
+     "noballs": 2
+    },
+    {
+     "name": "HT Cullen-Hieat",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 0,
+     "economy": 8.33,
+     "dots": 7,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Samrath Singh",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 0,
+     "economy": 9.5,
+     "dots": 13,
+     "wides": 0,
+     "noballs": 2
+    },
+    {
+     "name": "S Dixit",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 0,
+     "economy": 2.0,
+     "dots": 16,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "RD Harrison",
+     "overs": "3.2",
+     "maidens": 0,
+     "runs": 33,
+     "wickets": 1,
+     "economy": 9.9,
+     "dots": 7,
+     "wides": 1,
+     "noballs": 0
+    }
+   ],
+   "phases": [],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 78,
+     "player": "SK Patel",
+     "over": "11.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 92,
+     "player": "JF Carter",
+     "over": "13.2",
+     "kind": "hit wicket"
+    },
+    {
+     "wicket": 3,
+     "score": 136,
+     "player": "NF Kelly",
+     "over": "19.5",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 78,
+     "balls": 71,
+     "batters": [
+      "SK Patel",
+      "HR Cooper"
+     ],
+     "contributions": {
+      "SK Patel": 31,
+      "HR Cooper": 43
+     },
+     "ended_by": "SK Patel (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 14,
+     "balls": 9,
+     "batters": [
+      "JF Carter",
+      "HR Cooper"
+     ],
+     "contributions": {
+      "JF Carter": 13,
+      "HR Cooper": 0
+     },
+     "ended_by": "JF Carter (hit wicket)"
+    },
+    {
+     "wicket": 3,
+     "runs": 44,
+     "balls": 39,
+     "batters": [
+      "NF Kelly",
+      "HR Cooper"
+     ],
+     "contributions": {
+      "NF Kelly": 34,
+      "HR Cooper": 8
+     },
+     "ended_by": "NF Kelly (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 2,
+     "balls": 9,
+     "batters": [
+      "RR O'Donnell",
+      "HR Cooper"
+     ],
+     "contributions": {
+      "RR O'Donnell": 0,
+      "HR Cooper": 2
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HT Cullen-Hieat",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HT Cullen-Hieat",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 15,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HT Cullen-Hieat",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 17,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 13,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "AL Olliver",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Dixit",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Dixit",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 20,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Dixit",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 9,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Dixit",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Harrison",
+     "legal_balls": 2
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "BR Hampton",
+    "runs": 128,
+    "balls": 169,
+    "strike_rate": 75.7
+   },
+   {
+    "name": "DN Phillips",
+    "runs": 78,
+    "balls": 79,
+    "strike_rate": 98.7
+   },
+   {
+    "name": "BJ Jacobs",
+    "runs": 68,
+    "balls": 114,
+    "strike_rate": 59.6
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "AL Olliver",
+    "figures": "5/80",
+    "overs": "24.3",
+    "economy": 3.27
+   },
+   {
+    "name": "KDC Clarke",
+    "figures": "4/28",
+    "overs": "14.0",
+    "economy": 2.0
+   },
+   {
+    "name": "BR Hampton",
+    "figures": "4/50",
+    "overs": "19.0",
+    "economy": 2.63
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "Auckland Aces",
+   "type": "wicket_burst",
+   "over": 51,
+   "detail": "2 wickets fell in over 51 (bowled by KDC Clarke, 2 credited to KDC Clarke)"
+  },
+  {
+   "innings": 2,
+   "team": "Northern Districts",
+   "type": "wicket_burst",
+   "over": 17,
+   "detail": "2 wickets fell in over 17 (bowled by AL Olliver, 2 credited to AL Olliver)"
+  },
+  {
+   "innings": 2,
+   "team": "Northern Districts",
+   "type": "big_over",
+   "over": 28,
+   "detail": "Over 28 (HT Cullen-Hieat) went for 18 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Northern Districts",
+   "type": "big_over",
+   "over": 55,
+   "detail": "Over 55 (HT Cullen-Hieat) went for 12 runs"
+  },
+  {
+   "innings": 4,
+   "team": "Northern Districts",
+   "type": "big_over",
+   "over": 7,
+   "detail": "Over 7 (Samrath Singh) went for 17 runs"
+  },
+  {
+   "innings": 4,
+   "team": "Northern Districts",
+   "type": "big_over",
+   "over": 18,
+   "detail": "Over 18 (RD Harrison) went for 20 runs"
+  }
+ ],
+ "checks": []
+}

@@ -1,0 +1,4367 @@
+{
+ "match": {
+  "teams": [
+   "Canterbury",
+   "Otago Volts"
+  ],
+  "dates": [
+   "2026-11-19",
+   "2026-11-20",
+   "2026-11-21",
+   "2026-11-22"
+  ],
+  "venue": "University Oval, Dunedin",
+  "city": "Dunedin",
+  "event": "Plunket Shield",
+  "match_number": 3,
+  "match_type": "MDM",
+  "overs": null,
+  "toss": {
+   "decision": "field",
+   "winner": "Otago Volts"
+  },
+  "player_of_match": [],
+  "result": "Draw"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "Canterbury",
+   "batting_team": "Canterbury",
+   "bowling_team": "Otago Volts",
+   "super_over": false,
+   "total": 485,
+   "wickets": 10,
+   "overs": "131.0",
+   "run_rate": 3.7,
+   "target": null,
+   "extras": {
+    "byes": 4,
+    "wides": 6,
+    "legbyes": 16
+   },
+   "batting": [
+    {
+     "name": "RA Mariu",
+     "dismissal": "b MB Bacon",
+     "runs": 0,
+     "balls": 14,
+     "dots": 14,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "SJG Janett",
+     "dismissal": "c JM Cumming b LI Georgeson",
+     "runs": 6,
+     "balls": 37,
+     "dots": 34,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 16.2
+    },
+    {
+     "name": "CE McConchie",
+     "dismissal": "c JM Cumming b LI Georgeson",
+     "runs": 59,
+     "balls": 140,
+     "dots": 112,
+     "fours": 8,
+     "sixes": 0,
+     "strike_rate": 42.1
+    },
+    {
+     "name": "MWT Boyle",
+     "dismissal": "c JCT Boyle b LI Georgeson",
+     "runs": 75,
+     "balls": 105,
+     "dots": 76,
+     "fours": 11,
+     "sixes": 1,
+     "strike_rate": 71.4
+    },
+    {
+     "name": "LJ Carter",
+     "dismissal": "st MW Chu b BNJ Lockrose",
+     "runs": 26,
+     "balls": 44,
+     "dots": 29,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 59.1
+    },
+    {
+     "name": "MJ Hay",
+     "dismissal": "lbw b MB Bacon",
+     "runs": 100,
+     "balls": 153,
+     "dots": 103,
+     "fours": 11,
+     "sixes": 1,
+     "strike_rate": 65.4
+    },
+    {
+     "name": "CB Paul",
+     "dismissal": "c LI Georgeson b BNJ Lockrose",
+     "runs": 53,
+     "balls": 95,
+     "dots": 69,
+     "fours": 6,
+     "sixes": 0,
+     "strike_rate": 55.8
+    },
+    {
+     "name": "AW McKenzie",
+     "dismissal": "b JT Todd",
+     "runs": 54,
+     "balls": 106,
+     "dots": 74,
+     "fours": 6,
+     "sixes": 0,
+     "strike_rate": 50.9
+    },
+    {
+     "name": "FW Sheat",
+     "dismissal": "b BNJ Lockrose",
+     "runs": 53,
+     "balls": 68,
+     "dots": 43,
+     "fours": 7,
+     "sixes": 1,
+     "strike_rate": 77.9
+    },
+    {
+     "name": "T Muller",
+     "dismissal": "not out",
+     "runs": 11,
+     "balls": 15,
+     "dots": 8,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 73.3
+    },
+    {
+     "name": "MD Rae",
+     "dismissal": "run out (MB Bacon)",
+     "runs": 22,
+     "balls": 9,
+     "dots": 1,
+     "fours": 1,
+     "sixes": 2,
+     "strike_rate": 244.4
+    }
+   ],
+   "bowling": [
+    {
+     "name": "TC O'Connor",
+     "overs": "25.0",
+     "maidens": 5,
+     "runs": 98,
+     "wickets": 0,
+     "economy": 3.92,
+     "dots": 111,
+     "wides": 4,
+     "noballs": 0
+    },
+    {
+     "name": "MB Bacon",
+     "overs": "26.0",
+     "maidens": 4,
+     "runs": 83,
+     "wickets": 2,
+     "economy": 3.19,
+     "dots": 118,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "LI Georgeson",
+     "overs": "22.0",
+     "maidens": 6,
+     "runs": 61,
+     "wickets": 3,
+     "economy": 2.77,
+     "dots": 107,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "TJ Hart",
+     "overs": "22.0",
+     "maidens": 2,
+     "runs": 92,
+     "wickets": 0,
+     "economy": 4.18,
+     "dots": 90,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "BNJ Lockrose",
+     "overs": "29.0",
+     "maidens": 1,
+     "runs": 104,
+     "wickets": 3,
+     "economy": 3.59,
+     "dots": 108,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "JM Cumming",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 6,
+     "wickets": 0,
+     "economy": 6.0,
+     "dots": 4,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "JT Todd",
+     "overs": "6.0",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 1,
+     "economy": 3.5,
+     "dots": 25,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 1,
+     "player": "RA Mariu",
+     "over": "5.1",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 2,
+     "score": 16,
+     "player": "SJG Janett",
+     "over": "11.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 149,
+     "player": "MWT Boyle",
+     "over": "46.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 156,
+     "player": "CE McConchie",
+     "over": "50.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 186,
+     "player": "LJ Carter",
+     "over": "61.6",
+     "kind": "stumped"
+    },
+    {
+     "wicket": 6,
+     "score": 307,
+     "player": "CB Paul",
+     "over": "89.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 385,
+     "player": "MJ Hay",
+     "over": "109.2",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 8,
+     "score": 450,
+     "player": "AW McKenzie",
+     "over": "125.4",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 9,
+     "score": 460,
+     "player": "FW Sheat",
+     "over": "128.5",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 10,
+     "score": 485,
+     "player": "MD Rae",
+     "over": "130.6",
+     "kind": "run out"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 1,
+     "balls": 31,
+     "batters": [
+      "RA Mariu",
+      "SJG Janett"
+     ],
+     "contributions": {
+      "RA Mariu": 0,
+      "SJG Janett": 1
+     },
+     "ended_by": "RA Mariu (bowled)"
+    },
+    {
+     "wicket": 2,
+     "runs": 15,
+     "balls": 40,
+     "batters": [
+      "CE McConchie",
+      "SJG Janett"
+     ],
+     "contributions": {
+      "CE McConchie": 6,
+      "SJG Janett": 5
+     },
+     "ended_by": "SJG Janett (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 133,
+     "balls": 209,
+     "batters": [
+      "MWT Boyle",
+      "CE McConchie"
+     ],
+     "contributions": {
+      "MWT Boyle": 75,
+      "CE McConchie": 51
+     },
+     "ended_by": "MWT Boyle (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 7,
+     "balls": 25,
+     "batters": [
+      "LJ Carter",
+      "CE McConchie"
+     ],
+     "contributions": {
+      "LJ Carter": 5,
+      "CE McConchie": 2
+     },
+     "ended_by": "CE McConchie (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 30,
+     "balls": 67,
+     "batters": [
+      "MJ Hay",
+      "LJ Carter"
+     ],
+     "contributions": {
+      "MJ Hay": 8,
+      "LJ Carter": 21
+     },
+     "ended_by": "LJ Carter (stumped)"
+    },
+    {
+     "wicket": 6,
+     "runs": 121,
+     "balls": 165,
+     "batters": [
+      "MJ Hay",
+      "CB Paul"
+     ],
+     "contributions": {
+      "MJ Hay": 57,
+      "CB Paul": 53
+     },
+     "ended_by": "CB Paul (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 78,
+     "balls": 119,
+     "batters": [
+      "AW McKenzie",
+      "MJ Hay"
+     ],
+     "contributions": {
+      "AW McKenzie": 42,
+      "MJ Hay": 35
+     },
+     "ended_by": "MJ Hay (lbw)"
+    },
+    {
+     "wicket": 8,
+     "runs": 65,
+     "balls": 98,
+     "batters": [
+      "FW Sheat",
+      "AW McKenzie"
+     ],
+     "contributions": {
+      "FW Sheat": 51,
+      "AW McKenzie": 12
+     },
+     "ended_by": "AW McKenzie (bowled)"
+    },
+    {
+     "wicket": 9,
+     "runs": 10,
+     "balls": 19,
+     "batters": [
+      "T Muller",
+      "FW Sheat"
+     ],
+     "contributions": {
+      "T Muller": 8,
+      "FW Sheat": 2
+     },
+     "ended_by": "FW Sheat (bowled)"
+    },
+    {
+     "wicket": 10,
+     "runs": 25,
+     "balls": 13,
+     "batters": [
+      "MD Rae",
+      "T Muller"
+     ],
+     "contributions": {
+      "MD Rae": 22,
+      "T Muller": 3
+     },
+     "ended_by": "MD Rae (run out)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LI Georgeson",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "LI Georgeson",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LI Georgeson",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LI Georgeson",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LI Georgeson",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LI Georgeson",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LI Georgeson",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 41,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 42,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 43,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 44,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 45,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LI Georgeson",
+     "legal_balls": 6
+    },
+    {
+     "over": 46,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 47,
+     "runs": 10,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "LI Georgeson",
+     "legal_balls": 6
+    },
+    {
+     "over": 48,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 49,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LI Georgeson",
+     "legal_balls": 6
+    },
+    {
+     "over": 50,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 51,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "LI Georgeson",
+     "legal_balls": 6
+    },
+    {
+     "over": 52,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 53,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LI Georgeson",
+     "legal_balls": 6
+    },
+    {
+     "over": 54,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 55,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LI Georgeson",
+     "legal_balls": 6
+    },
+    {
+     "over": 56,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 57,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 58,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 59,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 60,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 61,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 62,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 63,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 64,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 65,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 66,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 67,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 68,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 69,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 70,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 71,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 72,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 73,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 74,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 75,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 76,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 77,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 78,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 79,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JM Cumming",
+     "legal_balls": 6
+    },
+    {
+     "over": 80,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 81,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 82,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LI Georgeson",
+     "legal_balls": 6
+    },
+    {
+     "over": 83,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 84,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LI Georgeson",
+     "legal_balls": 6
+    },
+    {
+     "over": 85,
+     "runs": 15,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 86,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LI Georgeson",
+     "legal_balls": 6
+    },
+    {
+     "over": 87,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 88,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LI Georgeson",
+     "legal_balls": 6
+    },
+    {
+     "over": 89,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 90,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 91,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 92,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 93,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JT Todd",
+     "legal_balls": 6
+    },
+    {
+     "over": 94,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 95,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JT Todd",
+     "legal_balls": 6
+    },
+    {
+     "over": 96,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 97,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 98,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LI Georgeson",
+     "legal_balls": 6
+    },
+    {
+     "over": 99,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 100,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LI Georgeson",
+     "legal_balls": 6
+    },
+    {
+     "over": 101,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 102,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LI Georgeson",
+     "legal_balls": 6
+    },
+    {
+     "over": 103,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 104,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 105,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LI Georgeson",
+     "legal_balls": 6
+    },
+    {
+     "over": 106,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 107,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LI Georgeson",
+     "legal_balls": 6
+    },
+    {
+     "over": 108,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 109,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 110,
+     "runs": 10,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 111,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 112,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 113,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 114,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 115,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 116,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 117,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 118,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 119,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 120,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 121,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 122,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 123,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 124,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JT Todd",
+     "legal_balls": 6
+    },
+    {
+     "over": 125,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 126,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "JT Todd",
+     "legal_balls": 6
+    },
+    {
+     "over": 127,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 128,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JT Todd",
+     "legal_balls": 6
+    },
+    {
+     "over": 129,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 130,
+     "runs": 14,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JT Todd",
+     "legal_balls": 6
+    },
+    {
+     "over": 131,
+     "runs": 11,
+     "wickets": 1,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "Otago Volts",
+   "batting_team": "Otago Volts",
+   "bowling_team": "Canterbury",
+   "super_over": false,
+   "total": 410,
+   "wickets": 7,
+   "overs": "115.3",
+   "run_rate": 3.55,
+   "target": null,
+   "extras": {
+    "noballs": 4,
+    "legbyes": 4,
+    "wides": 4
+   },
+   "batting": [
+    {
+     "name": "JM Cumming",
+     "dismissal": "c RA Mariu b FW Sheat",
+     "runs": 35,
+     "balls": 29,
+     "dots": 18,
+     "fours": 8,
+     "sixes": 0,
+     "strike_rate": 120.7
+    },
+    {
+     "name": "JCT Boyle",
+     "dismissal": "c FW Sheat b T Muller",
+     "runs": 41,
+     "balls": 86,
+     "dots": 66,
+     "fours": 5,
+     "sixes": 0,
+     "strike_rate": 47.7
+    },
+    {
+     "name": "TK Parkes",
+     "dismissal": "c MD Rae b CE McConchie",
+     "runs": 181,
+     "balls": 295,
+     "dots": 219,
+     "fours": 21,
+     "sixes": 5,
+     "strike_rate": 61.4
+    },
+    {
+     "name": "TC Jones",
+     "dismissal": "c CB Paul b FW Sheat",
+     "runs": 20,
+     "balls": 65,
+     "dots": 55,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 30.8
+    },
+    {
+     "name": "MW Chu",
+     "dismissal": "c MJ Hay b CB Paul",
+     "runs": 6,
+     "balls": 11,
+     "dots": 8,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 54.5
+    },
+    {
+     "name": "LI Georgeson",
+     "dismissal": "c LJ Carter b FW Sheat",
+     "runs": 72,
+     "balls": 181,
+     "dots": 148,
+     "fours": 10,
+     "sixes": 1,
+     "strike_rate": 39.8
+    },
+    {
+     "name": "JT Todd",
+     "dismissal": "not out",
+     "runs": 43,
+     "balls": 28,
+     "dots": 14,
+     "fours": 3,
+     "sixes": 4,
+     "strike_rate": 153.6
+    },
+    {
+     "name": "BNJ Lockrose",
+     "dismissal": "b FW Sheat",
+     "runs": 0,
+     "balls": 2,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "FW Sheat",
+     "overs": "20.3",
+     "maidens": 5,
+     "runs": 53,
+     "wickets": 4,
+     "economy": 2.59,
+     "dots": 102,
+     "wides": 2,
+     "noballs": 1
+    },
+    {
+     "name": "AW McKenzie",
+     "overs": "22.0",
+     "maidens": 5,
+     "runs": 74,
+     "wickets": 0,
+     "economy": 3.36,
+     "dots": 98,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "MD Rae",
+     "overs": "21.0",
+     "maidens": 4,
+     "runs": 97,
+     "wickets": 0,
+     "economy": 4.62,
+     "dots": 85,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "T Muller",
+     "overs": "19.0",
+     "maidens": 7,
+     "runs": 27,
+     "wickets": 1,
+     "economy": 1.42,
+     "dots": 99,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "CB Paul",
+     "overs": "15.0",
+     "maidens": 4,
+     "runs": 71,
+     "wickets": 1,
+     "economy": 4.73,
+     "dots": 68,
+     "wides": 1,
+     "noballs": 3
+    },
+    {
+     "name": "CE McConchie",
+     "overs": "18.0",
+     "maidens": 4,
+     "runs": 84,
+     "wickets": 1,
+     "economy": 4.67,
+     "dots": 74,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 38,
+     "player": "JM Cumming",
+     "over": "6.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 132,
+     "player": "JCT Boyle",
+     "over": "34.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 181,
+     "player": "TC Jones",
+     "over": "51.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 187,
+     "player": "MW Chu",
+     "over": "55.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 354,
+     "player": "TK Parkes",
+     "over": "106.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 410,
+     "player": "LI Georgeson",
+     "over": "115.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 410,
+     "player": "BNJ Lockrose",
+     "over": "115.3",
+     "kind": "bowled"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 38,
+     "balls": 42,
+     "batters": [
+      "JM Cumming",
+      "JCT Boyle"
+     ],
+     "contributions": {
+      "JM Cumming": 35,
+      "JCT Boyle": 3
+     },
+     "ended_by": "JM Cumming (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 94,
+     "balls": 163,
+     "batters": [
+      "JCT Boyle",
+      "TK Parkes"
+     ],
+     "contributions": {
+      "JCT Boyle": 38,
+      "TK Parkes": 51
+     },
+     "ended_by": "JCT Boyle (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 49,
+     "balls": 107,
+     "batters": [
+      "TC Jones",
+      "TK Parkes"
+     ],
+     "contributions": {
+      "TC Jones": 20,
+      "TK Parkes": 24
+     },
+     "ended_by": "TC Jones (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 6,
+     "balls": 21,
+     "batters": [
+      "TK Parkes",
+      "MW Chu"
+     ],
+     "contributions": {
+      "TK Parkes": 0,
+      "MW Chu": 6
+     },
+     "ended_by": "MW Chu (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 167,
+     "balls": 306,
+     "batters": [
+      "LI Georgeson",
+      "TK Parkes"
+     ],
+     "contributions": {
+      "LI Georgeson": 59,
+      "TK Parkes": 106
+     },
+     "ended_by": "TK Parkes (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 56,
+     "balls": 52,
+     "batters": [
+      "JT Todd",
+      "LI Georgeson"
+     ],
+     "contributions": {
+      "JT Todd": 43,
+      "LI Georgeson": 13
+     },
+     "ended_by": "LI Georgeson (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 0,
+     "balls": 2,
+     "batters": [
+      "BNJ Lockrose",
+      "JT Todd"
+     ],
+     "contributions": {
+      "BNJ Lockrose": 0,
+      "JT Todd": 0
+     },
+     "ended_by": "BNJ Lockrose (bowled)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "FW Sheat",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "FW Sheat",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "FW Sheat",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "FW Sheat",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "FW Sheat",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "FW Sheat",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Muller",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Muller",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Muller",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Muller",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CB Paul",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CB Paul",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CB Paul",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "FW Sheat",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "FW Sheat",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "FW Sheat",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CB Paul",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "FW Sheat",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CB Paul",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "T Muller",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CB Paul",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Muller",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CB Paul",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Muller",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 41,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Muller",
+     "legal_balls": 6
+    },
+    {
+     "over": 42,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 43,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 44,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 45,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 46,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 47,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 48,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "FW Sheat",
+     "legal_balls": 6
+    },
+    {
+     "over": 49,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 50,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "FW Sheat",
+     "legal_balls": 6
+    },
+    {
+     "over": 51,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 52,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "FW Sheat",
+     "legal_balls": 6
+    },
+    {
+     "over": 53,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CE McConchie",
+     "legal_balls": 6
+    },
+    {
+     "over": 54,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CB Paul",
+     "legal_balls": 6
+    },
+    {
+     "over": 55,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CE McConchie",
+     "legal_balls": 6
+    },
+    {
+     "over": 56,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "CB Paul",
+     "legal_balls": 6
+    },
+    {
+     "over": 57,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CE McConchie",
+     "legal_balls": 6
+    },
+    {
+     "over": 58,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 59,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "FW Sheat",
+     "legal_balls": 6
+    },
+    {
+     "over": 60,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 61,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "FW Sheat",
+     "legal_balls": 6
+    },
+    {
+     "over": 62,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 63,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "FW Sheat",
+     "legal_balls": 6
+    },
+    {
+     "over": 64,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 65,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Muller",
+     "legal_balls": 6
+    },
+    {
+     "over": 66,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 67,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Muller",
+     "legal_balls": 6
+    },
+    {
+     "over": 68,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CB Paul",
+     "legal_balls": 6
+    },
+    {
+     "over": 69,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Muller",
+     "legal_balls": 6
+    },
+    {
+     "over": 70,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CB Paul",
+     "legal_balls": 6
+    },
+    {
+     "over": 71,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CE McConchie",
+     "legal_balls": 6
+    },
+    {
+     "over": 72,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CB Paul",
+     "legal_balls": 6
+    },
+    {
+     "over": 73,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CE McConchie",
+     "legal_balls": 6
+    },
+    {
+     "over": 74,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CB Paul",
+     "legal_balls": 6
+    },
+    {
+     "over": 75,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CE McConchie",
+     "legal_balls": 6
+    },
+    {
+     "over": 76,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Muller",
+     "legal_balls": 6
+    },
+    {
+     "over": 77,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CE McConchie",
+     "legal_balls": 6
+    },
+    {
+     "over": 78,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Muller",
+     "legal_balls": 6
+    },
+    {
+     "over": 79,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CE McConchie",
+     "legal_balls": 6
+    },
+    {
+     "over": 80,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Muller",
+     "legal_balls": 6
+    },
+    {
+     "over": 81,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 82,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "FW Sheat",
+     "legal_balls": 6
+    },
+    {
+     "over": 83,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 84,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "FW Sheat",
+     "legal_balls": 6
+    },
+    {
+     "over": 85,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 86,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "FW Sheat",
+     "legal_balls": 6
+    },
+    {
+     "over": 87,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 88,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CB Paul",
+     "legal_balls": 6
+    },
+    {
+     "over": 89,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CE McConchie",
+     "legal_balls": 6
+    },
+    {
+     "over": 90,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CB Paul",
+     "legal_balls": 6
+    },
+    {
+     "over": 91,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CE McConchie",
+     "legal_balls": 6
+    },
+    {
+     "over": 92,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Muller",
+     "legal_balls": 6
+    },
+    {
+     "over": 93,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 94,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Muller",
+     "legal_balls": 6
+    },
+    {
+     "over": 95,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 96,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Muller",
+     "legal_balls": 6
+    },
+    {
+     "over": 97,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 98,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Muller",
+     "legal_balls": 6
+    },
+    {
+     "over": 99,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 100,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Muller",
+     "legal_balls": 6
+    },
+    {
+     "over": 101,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CE McConchie",
+     "legal_balls": 6
+    },
+    {
+     "over": 102,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 103,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CE McConchie",
+     "legal_balls": 6
+    },
+    {
+     "over": 104,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 105,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CE McConchie",
+     "legal_balls": 6
+    },
+    {
+     "over": 106,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 107,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "CE McConchie",
+     "legal_balls": 6
+    },
+    {
+     "over": 108,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 109,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CE McConchie",
+     "legal_balls": 6
+    },
+    {
+     "over": 110,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 111,
+     "runs": 20,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CE McConchie",
+     "legal_balls": 6
+    },
+    {
+     "over": 112,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 113,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CE McConchie",
+     "legal_balls": 6
+    },
+    {
+     "over": 114,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "FW Sheat",
+     "legal_balls": 6
+    },
+    {
+     "over": 115,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CE McConchie",
+     "legal_balls": 6
+    },
+    {
+     "over": 116,
+     "runs": 0,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "FW Sheat",
+     "legal_balls": 3
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "team": "Canterbury",
+   "batting_team": "Canterbury",
+   "bowling_team": "Otago Volts",
+   "super_over": false,
+   "total": 321,
+   "wickets": 5,
+   "overs": "67.0",
+   "run_rate": 4.79,
+   "target": null,
+   "extras": {
+    "legbyes": 2,
+    "wides": 1
+   },
+   "batting": [
+    {
+     "name": "RA Mariu",
+     "dismissal": "c LI Georgeson b MB Bacon",
+     "runs": 12,
+     "balls": 23,
+     "dots": 18,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 52.2
+    },
+    {
+     "name": "SJG Janett",
+     "dismissal": "c TJ Hart b MB Bacon",
+     "runs": 97,
+     "balls": 130,
+     "dots": 85,
+     "fours": 11,
+     "sixes": 2,
+     "strike_rate": 74.6
+    },
+    {
+     "name": "CE McConchie",
+     "dismissal": "c TC O'Connor b BNJ Lockrose",
+     "runs": 40,
+     "balls": 43,
+     "dots": 29,
+     "fours": 5,
+     "sixes": 1,
+     "strike_rate": 93.0
+    },
+    {
+     "name": "MWT Boyle",
+     "dismissal": "c BNJ Lockrose b TJ Hart",
+     "runs": 25,
+     "balls": 23,
+     "dots": 12,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 108.7
+    },
+    {
+     "name": "LJ Carter",
+     "dismissal": "c JD McKay b TK Parkes",
+     "runs": 85,
+     "balls": 107,
+     "dots": 55,
+     "fours": 8,
+     "sixes": 1,
+     "strike_rate": 79.4
+    },
+    {
+     "name": "MJ Hay",
+     "dismissal": "not out",
+     "runs": 42,
+     "balls": 60,
+     "dots": 27,
+     "fours": 1,
+     "sixes": 1,
+     "strike_rate": 70.0
+    },
+    {
+     "name": "CB Paul",
+     "dismissal": "not out",
+     "runs": 17,
+     "balls": 16,
+     "dots": 5,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 106.2
+    }
+   ],
+   "bowling": [
+    {
+     "name": "MB Bacon",
+     "overs": "16.0",
+     "maidens": 2,
+     "runs": 63,
+     "wickets": 2,
+     "economy": 3.94,
+     "dots": 69,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "TC O'Connor",
+     "overs": "7.0",
+     "maidens": 2,
+     "runs": 28,
+     "wickets": 0,
+     "economy": 4.0,
+     "dots": 31,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "LI Georgeson",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 0,
+     "economy": 7.0,
+     "dots": 8,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "BNJ Lockrose",
+     "overs": "25.0",
+     "maidens": 0,
+     "runs": 124,
+     "wickets": 1,
+     "economy": 4.96,
+     "dots": 74,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "TJ Hart",
+     "overs": "10.0",
+     "maidens": 0,
+     "runs": 52,
+     "wickets": 1,
+     "economy": 5.2,
+     "dots": 30,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "TK Parkes",
+     "overs": "7.0",
+     "maidens": 1,
+     "runs": 38,
+     "wickets": 1,
+     "economy": 5.43,
+     "dots": 19,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 12,
+     "player": "RA Mariu",
+     "over": "4.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 78,
+     "player": "CE McConchie",
+     "over": "18.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 121,
+     "player": "MWT Boyle",
+     "over": "25.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 214,
+     "player": "SJG Janett",
+     "over": "45.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 294,
+     "player": "LJ Carter",
+     "over": "61.6",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 12,
+     "balls": 30,
+     "batters": [
+      "RA Mariu",
+      "SJG Janett"
+     ],
+     "contributions": {
+      "RA Mariu": 12,
+      "SJG Janett": 0
+     },
+     "ended_by": "RA Mariu (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 66,
+     "balls": 83,
+     "batters": [
+      "SJG Janett",
+      "CE McConchie"
+     ],
+     "contributions": {
+      "SJG Janett": 26,
+      "CE McConchie": 40
+     },
+     "ended_by": "CE McConchie (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 43,
+     "balls": 41,
+     "batters": [
+      "MWT Boyle",
+      "SJG Janett"
+     ],
+     "contributions": {
+      "MWT Boyle": 25,
+      "SJG Janett": 18
+     },
+     "ended_by": "MWT Boyle (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 93,
+     "balls": 117,
+     "batters": [
+      "LJ Carter",
+      "SJG Janett"
+     ],
+     "contributions": {
+      "LJ Carter": 38,
+      "SJG Janett": 53
+     },
+     "ended_by": "SJG Janett (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 80,
+     "balls": 101,
+     "batters": [
+      "MJ Hay",
+      "LJ Carter"
+     ],
+     "contributions": {
+      "MJ Hay": 32,
+      "LJ Carter": 47
+     },
+     "ended_by": "LJ Carter (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 27,
+     "balls": 30,
+     "batters": [
+      "MJ Hay",
+      "CB Paul"
+     ],
+     "contributions": {
+      "MJ Hay": 10,
+      "CB Paul": 17
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TC O'Connor",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LI Georgeson",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LI Georgeson",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TK Parkes",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TK Parkes",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TK Parkes",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TK Parkes",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 41,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 42,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 43,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 44,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 45,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 46,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 47,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 48,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 49,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 50,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MB Bacon",
+     "legal_balls": 6
+    },
+    {
+     "over": 51,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 52,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 53,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 54,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 55,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 56,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 57,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 58,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 59,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 60,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Hart",
+     "legal_balls": 6
+    },
+    {
+     "over": 61,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 62,
+     "runs": 8,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "TK Parkes",
+     "legal_balls": 6
+    },
+    {
+     "over": 63,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 64,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TK Parkes",
+     "legal_balls": 6
+    },
+    {
+     "over": 65,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    },
+    {
+     "over": 66,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TK Parkes",
+     "legal_balls": 6
+    },
+    {
+     "over": 67,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BNJ Lockrose",
+     "legal_balls": 6
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "team": "Otago Volts",
+   "batting_team": "Otago Volts",
+   "bowling_team": "Canterbury",
+   "super_over": false,
+   "total": 227,
+   "wickets": 4,
+   "overs": "56.0",
+   "run_rate": 4.05,
+   "target": null,
+   "extras": {
+    "byes": 8,
+    "noballs": 4,
+    "wides": 2,
+    "legbyes": 1
+   },
+   "batting": [
+    {
+     "name": "JCT Boyle",
+     "dismissal": "c MJ Hay b MD Rae",
+     "runs": 10,
+     "balls": 23,
+     "dots": 18,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 43.5
+    },
+    {
+     "name": "JM Cumming",
+     "dismissal": "c MJ Hay b CE McConchie",
+     "runs": 90,
+     "balls": 107,
+     "dots": 68,
+     "fours": 12,
+     "sixes": 2,
+     "strike_rate": 84.1
+    },
+    {
+     "name": "TK Parkes",
+     "dismissal": "not out",
+     "runs": 88,
+     "balls": 147,
+     "dots": 100,
+     "fours": 8,
+     "sixes": 2,
+     "strike_rate": 59.9
+    },
+    {
+     "name": "BNJ Lockrose",
+     "dismissal": "b MD Rae",
+     "runs": 15,
+     "balls": 15,
+     "dots": 7,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "TC Jones",
+     "dismissal": "c MWT Boyle b MD Rae",
+     "runs": 0,
+     "balls": 2,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "MW Chu",
+     "dismissal": "not out",
+     "runs": 9,
+     "balls": 45,
+     "dots": 39,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 20.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "FW Sheat",
+     "overs": "8.0",
+     "maidens": 1,
+     "runs": 29,
+     "wickets": 0,
+     "economy": 3.62,
+     "dots": 36,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "AW McKenzie",
+     "overs": "13.0",
+     "maidens": 0,
+     "runs": 55,
+     "wickets": 0,
+     "economy": 4.23,
+     "dots": 51,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "MD Rae",
+     "overs": "10.0",
+     "maidens": 3,
+     "runs": 30,
+     "wickets": 3,
+     "economy": 3.0,
+     "dots": 47,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "CB Paul",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 0,
+     "economy": 6.5,
+     "dots": 17,
+     "wides": 0,
+     "noballs": 4
+    },
+    {
+     "name": "T Muller",
+     "overs": "7.0",
+     "maidens": 1,
+     "runs": 42,
+     "wickets": 0,
+     "economy": 6.0,
+     "dots": 23,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "CE McConchie",
+     "overs": "10.0",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 1,
+     "economy": 2.1,
+     "dots": 42,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "MWT Boyle",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "economy": 3.75,
+     "dots": 16,
+     "wides": 1,
+     "noballs": 0
+    }
+   ],
+   "phases": [],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 38,
+     "player": "JCT Boyle",
+     "over": "8.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 170,
+     "player": "JM Cumming",
+     "over": "37.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 197,
+     "player": "BNJ Lockrose",
+     "over": "42.3",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 4,
+     "score": 197,
+     "player": "TC Jones",
+     "over": "42.5",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 38,
+     "balls": 50,
+     "batters": [
+      "JCT Boyle",
+      "JM Cumming"
+     ],
+     "contributions": {
+      "JCT Boyle": 10,
+      "JM Cumming": 24
+     },
+     "ended_by": "JCT Boyle (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 132,
+     "balls": 175,
+     "batters": [
+      "TK Parkes",
+      "JM Cumming"
+     ],
+     "contributions": {
+      "TK Parkes": 57,
+      "JM Cumming": 66
+     },
+     "ended_by": "JM Cumming (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 27,
+     "balls": 30,
+     "batters": [
+      "BNJ Lockrose",
+      "TK Parkes"
+     ],
+     "contributions": {
+      "BNJ Lockrose": 15,
+      "TK Parkes": 11
+     },
+     "ended_by": "BNJ Lockrose (bowled)"
+    },
+    {
+     "wicket": 4,
+     "runs": 0,
+     "balls": 2,
+     "batters": [
+      "TC Jones",
+      "TK Parkes"
+     ],
+     "contributions": {
+      "TC Jones": 0,
+      "TK Parkes": 0
+     },
+     "ended_by": "TC Jones (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 30,
+     "balls": 79,
+     "batters": [
+      "MW Chu",
+      "TK Parkes"
+     ],
+     "contributions": {
+      "MW Chu": 9,
+      "TK Parkes": 20
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "FW Sheat",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "FW Sheat",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "FW Sheat",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "FW Sheat",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CB Paul",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Muller",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CB Paul",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Muller",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "FW Sheat",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Muller",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "FW Sheat",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Muller",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "FW Sheat",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Muller",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "FW Sheat",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CE McConchie",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CB Paul",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CE McConchie",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CB Paul",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CE McConchie",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Muller",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CE McConchie",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Muller",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "CE McConchie",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CE McConchie",
+     "legal_balls": 6
+    },
+    {
+     "over": 41,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 42,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CE McConchie",
+     "legal_balls": 6
+    },
+    {
+     "over": 43,
+     "runs": 7,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 44,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CE McConchie",
+     "legal_balls": 6
+    },
+    {
+     "over": 45,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 46,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CE McConchie",
+     "legal_balls": 6
+    },
+    {
+     "over": 47,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Rae",
+     "legal_balls": 6
+    },
+    {
+     "over": 48,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CE McConchie",
+     "legal_balls": 6
+    },
+    {
+     "over": 49,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 50,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MWT Boyle",
+     "legal_balls": 6
+    },
+    {
+     "over": 51,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 52,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MWT Boyle",
+     "legal_balls": 6
+    },
+    {
+     "over": 53,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 54,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MWT Boyle",
+     "legal_balls": 6
+    },
+    {
+     "over": 55,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AW McKenzie",
+     "legal_balls": 6
+    },
+    {
+     "over": 56,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MWT Boyle",
+     "legal_balls": 6
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "TK Parkes",
+    "runs": 181,
+    "balls": 295,
+    "strike_rate": 61.4
+   },
+   {
+    "name": "MJ Hay",
+    "runs": 100,
+    "balls": 153,
+    "strike_rate": 65.4
+   },
+   {
+    "name": "SJG Janett",
+    "runs": 97,
+    "balls": 130,
+    "strike_rate": 74.6
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "FW Sheat",
+    "figures": "4/53",
+    "overs": "20.3",
+    "economy": 2.59
+   },
+   {
+    "name": "MD Rae",
+    "figures": "3/30",
+    "overs": "10.0",
+    "economy": 3.0
+   },
+   {
+    "name": "LI Georgeson",
+    "figures": "3/61",
+    "overs": "22.0",
+    "economy": 2.77
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "Canterbury",
+   "type": "big_over",
+   "over": 85,
+   "detail": "Over 85 (TC O'Connor) went for 15 runs"
+  },
+  {
+   "innings": 1,
+   "team": "Canterbury",
+   "type": "big_over",
+   "over": 130,
+   "detail": "Over 130 (JT Todd) went for 14 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Otago Volts",
+   "type": "big_over",
+   "over": 2,
+   "detail": "Over 2 (AW McKenzie) went for 12 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Otago Volts",
+   "type": "big_over",
+   "over": 111,
+   "detail": "Over 111 (CE McConchie) went for 20 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Otago Volts",
+   "type": "wicket_burst",
+   "over": 116,
+   "detail": "2 wickets fell in over 116 (bowled by FW Sheat, 2 credited to FW Sheat)"
+  },
+  {
+   "innings": 4,
+   "team": "Otago Volts",
+   "type": "wicket_burst",
+   "over": 43,
+   "detail": "2 wickets fell in over 43 (bowled by MD Rae, 2 credited to MD Rae)"
+  }
+ ],
+ "checks": []
+}

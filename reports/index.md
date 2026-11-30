@@ -2,6 +2,127 @@
 
 | Date | Match | Format | Event | Result |
 |---|---|---|---|---|
+| 2026-11-25 | [Malaysia vs China](2026-11-25_malaysia-v-china_1562330.md) | T20 | Malaysia Women's T20I Tri-Series | Malaysia won by 11 runs |
+| 2026-11-25 | [Ireland vs Sri Lanka](2026-11-25_ireland-v-sri-lanka_1557572.md) | T20 | ICC Women's Emerging Nations Trophy | Sri Lanka won by 6 wickets |
+| 2026-11-25 | [Dubai Capitals vs Desert Vipers](2026-11-25_dubai-capitals-v-desert-vipers_1557448.md) | T20 | International League T20 | Dubai Capitals won by 45 runs |
+| 2026-11-25 | [Brisbane Heat vs Melbourne Renegades](2026-11-25_brisbane-heat-v-melbourne-renegades_1543976.md) | T20 | Women's Big Bash League | Melbourne Renegades won by 3 wickets |
+| 2026-11-24 | [Vidarbha vs Uttarakhand](2026-11-24_vidarbha-v-uttarakhand_1546768.md) | T20 | Syed Mushtaq Ali Trophy | Vidarbha won by 15 runs |
+| 2026-11-24 | [Tripura vs Maharashtra](2026-11-24_tripura-v-maharashtra_1546763.md) | T20 | Syed Mushtaq Ali Trophy | Maharashtra won by 5 wickets |
+| 2026-11-24 | [Services vs Meghalaya](2026-11-24_services-v-meghalaya_1546770.md) | T20 | Syed Mushtaq Ali Trophy | Meghalaya won by 2 wickets |
+| 2026-11-24 | [Saurashtra vs Punjab](2026-11-24_saurashtra-v-punjab_1546759.md) | T20 | Syed Mushtaq Ali Trophy | Punjab won by 7 wickets |
+| 2026-11-24 | [Rajasthan vs Karnataka](2026-11-24_rajasthan-v-karnataka_1546756.md) | T20 | Syed Mushtaq Ali Trophy | Karnataka won by 4 wickets |
+| 2026-11-24 | [Railways vs Jammu & Kashmir](2026-11-24_railways-v-jammu-kashmir_1546760.md) | T20 | Syed Mushtaq Ali Trophy | Jammu & Kashmir won by 4 wickets |
+| 2026-11-24 | [Puducherry vs Andhra](2026-11-24_puducherry-v-andhra_1546765.md) | T20 | Syed Mushtaq Ali Trophy | Andhra won by 3 wickets |
+| 2026-11-24 | [Mumbai vs Odisha](2026-11-24_mumbai-v-odisha_1546769.md) | T20 | Syed Mushtaq Ali Trophy | Mumbai won by 22 runs |
+| 2026-11-24 | [MI Emirates vs Gulf Giants](2026-11-24_mi-emirates-v-gulf-giants_1557447.md) | T20 | International League T20 | Gulf Giants won by 6 wickets |
+| 2026-11-24 | [Madhya Pradesh vs Himachal Pradesh](2026-11-24_madhya-pradesh-v-himachal-pradesh_1546764.md) | T20 | Syed Mushtaq Ali Trophy | Himachal Pradesh won by 9 wickets |
+| 2026-11-24 | [Jharkhand vs Baroda](2026-11-24_jharkhand-v-baroda_1546757.md) | T20 | Syed Mushtaq Ali Trophy | Baroda won by 5 wickets |
+| 2026-11-24 | [Indonesia vs China](2026-11-24_indonesia-v-china_1562329.md) | T20 | Malaysia Women's T20I Tri-Series | Indonesia won by 91 runs |
+| 2026-11-24 | [Haryana vs Bihar](2026-11-24_haryana-v-bihar_1546761.md) | T20 | Syed Mushtaq Ali Trophy | Haryana won by 24 runs |
+| 2026-11-24 | [Gujarat vs Hyderabad (India)](2026-11-24_gujarat-v-hyderabad-india_1546767.md) | T20 | Syed Mushtaq Ali Trophy | Hyderabad (India) won by 5 wickets |
+| 2026-11-24 | [Goa vs Chhattisgarh](2026-11-24_goa-v-chhattisgarh_1546766.md) | T20 | Syed Mushtaq Ali Trophy | Chhattisgarh won by 4 wickets |
+| 2026-11-24 | [Delhi vs Tamil Nadu](2026-11-24_delhi-v-tamil-nadu_1546758.md) | T20 | Syed Mushtaq Ali Trophy | Delhi won by 116 runs |
+| 2026-11-24 | [Chandigarh vs Mizoram](2026-11-24_chandigarh-v-mizoram_1546755.md) | T20 | Syed Mushtaq Ali Trophy | Chandigarh won by 58 runs |
+| 2026-11-24 | [Bengal vs Uttar Pradesh](2026-11-24_bengal-v-uttar-pradesh_1546754.md) | T20 | Syed Mushtaq Ali Trophy | Bengal won by 93 runs |
+| 2026-11-24 | [Australia vs England](2026-11-24_australia-v-england_1528707.md) | T20 | England tour of Australia | England won by 8 wickets |
+| 2026-11-24 | [Assam vs Keralam](2026-11-24_assam-v-keralam_1546762.md) | T20 | Syed Mushtaq Ali Trophy | Keralam won by 9 wickets |
+| 2026-11-23 | [Sri Lanka vs Pakistan](2026-11-23_sri-lanka-v-pakistan_1557569.md) | T20 | ICC Women's Emerging Nations Trophy | Sri Lanka won by 4 runs |
+| 2026-11-23 | [Sharjah Warriorz vs Desert Vipers](2026-11-23_sharjah-warriorz-v-desert-vipers_1557446.md) | T20 | International League T20 | Desert Vipers won by 6 wickets |
+| 2026-11-23 | [Scotland vs Zimbabwe](2026-11-23_scotland-v-zimbabwe_1557570.md) | T20 | ICC Women's Emerging Nations Trophy | Scotland won by 74 runs |
+| 2026-11-23 | [Malaysia vs Indonesia](2026-11-23_malaysia-v-indonesia_1562328.md) | T20 | Malaysia Women's T20I Tri-Series | Indonesia won by 6 wickets |
+| 2026-11-23 | [Ireland vs Netherlands](2026-11-23_ireland-v-netherlands_1557571.md) | T20 | ICC Women's Emerging Nations Trophy | Ireland won by 44 runs |
+| 2026-11-23 | [Bangladesh vs South Africa](2026-11-23_bangladesh-v-south-africa_1525663.md) | Test | Bangladesh tour of South Africa | South Africa won by 219 runs |
+| 2026-11-22 | [Zimbabwe vs Ireland](2026-11-22_zimbabwe-v-ireland_1557568.md) | T20 | ICC Women's Emerging Nations Trophy | Ireland won by 3 wickets |
+| 2026-11-22 | [Uttarakhand vs Hyderabad (India)](2026-11-22_uttarakhand-v-hyderabad-india_1546749.md) | T20 | Syed Mushtaq Ali Trophy | Hyderabad (India) won by 4 wickets |
+| 2026-11-22 | [Uttar Pradesh vs Jharkhand](2026-11-22_uttar-pradesh-v-jharkhand_1546738.md) | T20 | Syed Mushtaq Ali Trophy | Uttar Pradesh won by 12 runs |
+| 2026-11-22 | [United Arab Emirates vs Nepal](2026-11-22_united-arab-emirates-v-nepal_1562348.md) | ODI | Asia Cup Rising Stars (50 Overs) | Nepal won by 6 wickets |
+| 2026-11-22 | [Tamil Nadu vs Bihar](2026-11-22_tamil-nadu-v-bihar_1546742.md) | T20 | Syed Mushtaq Ali Trophy | Tamil Nadu won by 99 runs |
+| 2026-11-22 | [Scotland vs Pakistan](2026-11-22_scotland-v-pakistan_1557567.md) | T20 | ICC Women's Emerging Nations Trophy | Pakistan won by 9 wickets |
+| 2026-11-22 | [Rajasthan vs Mizoram](2026-11-22_rajasthan-v-mizoram_1546735.md) | T20 | Syed Mushtaq Ali Trophy | Rajasthan won by 67 runs |
+| 2026-11-22 | [Railways vs Saurashtra](2026-11-22_railways-v-saurashtra_1546739.md) | T20 | Syed Mushtaq Ali Trophy | Railways won by 29 runs |
+| 2026-11-22 | [Queensland vs New South Wales](2026-11-22_queensland-v-new-south-wales_1544876.md) | MDM | Sheffield Shield | Draw |
+| 2026-11-22 | [Punjab vs Jammu & Kashmir](2026-11-22_punjab-v-jammu-kashmir_1546741.md) | T20 | Syed Mushtaq Ali Trophy | Jammu & Kashmir won by 5 wickets |
+| 2026-11-22 | [Odisha vs Goa](2026-11-22_odisha-v-goa_1546750.md) | T20 | Syed Mushtaq Ali Trophy | Odisha won by 13 runs |
+| 2026-11-22 | [Netherlands vs Sri Lanka](2026-11-22_netherlands-v-sri-lanka_1557566.md) | T20 | ICC Women's Emerging Nations Trophy | Sri Lanka won by 9 wickets |
+| 2026-11-22 | [Melbourne Stars vs Melbourne Renegades](2026-11-22_melbourne-stars-v-melbourne-renegades_1543975.md) | T20 | Women's Big Bash League | No result |
+| 2026-11-22 | [Madhya Pradesh vs Maharashtra](2026-11-22_madhya-pradesh-v-maharashtra_1546745.md) | T20 | Syed Mushtaq Ali Trophy | Madhya Pradesh won by 5 runs |
+| 2026-11-22 | [Keralam vs Puducherry](2026-11-22_keralam-v-puducherry_1546744.md) | T20 | Syed Mushtaq Ali Trophy | Keralam won by 18 runs |
+| 2026-11-22 | [Karnataka vs Chandigarh](2026-11-22_karnataka-v-chandigarh_1546737.md) | T20 | Syed Mushtaq Ali Trophy | Chandigarh won by 7 wickets |
+| 2026-11-22 | [Himachal Pradesh vs Tripura](2026-11-22_himachal-pradesh-v-tripura_1546743.md) | T20 | Syed Mushtaq Ali Trophy | Himachal Pradesh won by 32 runs |
+| 2026-11-22 | [Gulf Giants vs Sharjah Warriorz](2026-11-22_gulf-giants-v-sharjah-warriorz_1557444.md) | T20 | International League T20 | Gulf Giants won by 7 runs |
+| 2026-11-22 | [Delhi vs Haryana](2026-11-22_delhi-v-haryana_1546740.md) | T20 | Syed Mushtaq Ali Trophy | Delhi won by 43 runs |
+| 2026-11-22 | [China vs Malaysia](2026-11-22_china-v-malaysia_1562327.md) | T20 | Malaysia Women's T20I Tri-Series | Malaysia won by 6 wickets |
+| 2026-11-22 | [Chhattisgarh vs Mumbai](2026-11-22_chhattisgarh-v-mumbai_1546748.md) | T20 | Syed Mushtaq Ali Trophy | Mumbai won by 9 wickets |
+| 2026-11-22 | [Bengal vs Baroda](2026-11-22_bengal-v-baroda_1546736.md) | T20 | Syed Mushtaq Ali Trophy | Baroda won by 4 wickets |
+| 2026-11-22 | [Assam vs Andhra](2026-11-22_assam-v-andhra_1546746.md) | T20 | Syed Mushtaq Ali Trophy | Andhra won by 8 wickets |
+| 2026-11-22 | [Adelaide Strikers vs Brisbane Heat](2026-11-22_adelaide-strikers-v-brisbane-heat_1543974.md) | T20 | Women's Big Bash League | Adelaide Strikers won by 37 runs |
+| 2026-11-22 | [Abu Dhabi Knight Riders vs Dubai Capitals](2026-11-22_abu-dhabi-knight-riders-v-dubai-capitals_1557445.md) | T20 | International League T20 | Abu Dhabi Knight Riders won by 55 runs |
+| 2026-11-21 | [Sydney Thunder vs Hobart Hurricanes](2026-11-21_sydney-thunder-v-hobart-hurricanes_1543972.md) | T20 | Women's Big Bash League | Hobart Hurricanes won by 8 wickets |
+| 2026-11-21 | [Perth Scorchers vs Sydney Sixers](2026-11-21_perth-scorchers-v-sydney-sixers_1543973.md) | T20 | Women's Big Bash League | Sydney Sixers won by 4 wickets (D/L) |
+| 2026-11-21 | [MI Emirates vs Desert Vipers](2026-11-21_mi-emirates-v-desert-vipers_1557443.md) | T20 | International League T20 | MI Emirates won by 52 runs |
+| 2026-11-21 | [Lumbini Lions vs Sudur Paschim Royals](2026-11-21_lumbini-lions-v-sudur-paschim-royals_1558613.md) | T20 | Nepal Premier League | Sudur Paschim Royals won by 10 wickets |
+| 2026-11-21 | [Indonesia vs China](2026-11-21_indonesia-v-china_1562326.md) | T20 | Malaysia Women's T20I Tri-Series | Indonesia won by 3 runs |
+| 2026-11-21 | [England vs Australia](2026-11-21_england-v-australia_1528706.md) | T20 | England tour of Australia | Australia won by 3 wickets |
+| 2026-11-20 | [Zimbabwe vs Sri Lanka](2026-11-20_zimbabwe-v-sri-lanka_1557564.md) | T20 | ICC Women's Emerging Nations Trophy | Sri Lanka won by 9 wickets |
+| 2026-11-20 | [Uttar Pradesh vs Chandigarh](2026-11-20_uttar-pradesh-v-chandigarh_1546716.md) | T20 | Syed Mushtaq Ali Trophy | Uttar Pradesh won by 30 runs |
+| 2026-11-20 | [Tripura vs Keralam](2026-11-20_tripura-v-keralam_1546726.md) | T20 | Syed Mushtaq Ali Trophy | Keralam won by 5 wickets |
+| 2026-11-20 | [Scotland vs Netherlands](2026-11-20_scotland-v-netherlands_1557563.md) | T20 | ICC Women's Emerging Nations Trophy | Netherlands won by 7 wickets |
+| 2026-11-20 | [Rajasthan vs Baroda](2026-11-20_rajasthan-v-baroda_1546719.md) | T20 | Syed Mushtaq Ali Trophy | Baroda won by 5 wickets |
+| 2026-11-20 | [Punjab vs Tamil Nadu](2026-11-20_punjab-v-tamil-nadu_1546720.md) | T20 | Syed Mushtaq Ali Trophy | Punjab won by 5 runs |
+| 2026-11-20 | [Puducherry vs Himachal Pradesh](2026-11-20_puducherry-v-himachal-pradesh_1546727.md) | T20 | Syed Mushtaq Ali Trophy | Himachal Pradesh won by 5 wickets |
+| 2026-11-20 | [Pakistan vs Ireland](2026-11-20_pakistan-v-ireland_1557565.md) | T20 | ICC Women's Emerging Nations Trophy | Ireland won by 9 wickets |
+| 2026-11-20 | [Nagaland vs Services](2026-11-20_nagaland-v-services_1546733.md) | T20 | Syed Mushtaq Ali Trophy | Services won by 6 wickets |
+| 2026-11-20 | [Melbourne Renegades vs Adelaide Strikers](2026-11-20_melbourne-renegades-v-adelaide-strikers_1543971.md) | T20 | Women's Big Bash League | Adelaide Strikers won by 5 wickets |
+| 2026-11-20 | [Meghalaya vs Arunachal Pradesh](2026-11-20_meghalaya-v-arunachal-pradesh_1546732.md) | T20 | Syed Mushtaq Ali Trophy | Meghalaya won by 35 runs |
+| 2026-11-20 | [Manipur vs Sikkim](2026-11-20_manipur-v-sikkim_1546734.md) | T20 | Syed Mushtaq Ali Trophy | Sikkim won by 9 runs (VJD) |
+| 2026-11-20 | [Malaysia vs Indonesia](2026-11-20_malaysia-v-indonesia_1562325.md) | T20 | Malaysia Women's T20I Tri-Series | Indonesia won by 7 wickets |
+| 2026-11-20 | [Karnataka vs Jharkhand](2026-11-20_karnataka-v-jharkhand_1546717.md) | T20 | Syed Mushtaq Ali Trophy | Jharkhand won by 7 wickets |
+| 2026-11-20 | [Jammu & Kashmir vs Bihar](2026-11-20_jammu-kashmir-v-bihar_1546721.md) | T20 | Syed Mushtaq Ali Trophy | Jammu & Kashmir won by 9 runs |
+| 2026-11-20 | [Haryana vs Railways](2026-11-20_haryana-v-railways_1546723.md) | T20 | Syed Mushtaq Ali Trophy | Haryana won by 66 runs |
+| 2026-11-20 | [Delhi vs Saurashtra](2026-11-20_delhi-v-saurashtra_1546722.md) | T20 | Syed Mushtaq Ali Trophy | Saurashtra won by 5 wickets |
+| 2026-11-20 | [Bengal vs Mizoram](2026-11-20_bengal-v-mizoram_1546718.md) | T20 | Syed Mushtaq Ali Trophy | Bengal won by 93 runs |
+| 2026-11-20 | [Assam vs Maharashtra](2026-11-20_assam-v-maharashtra_1546724.md) | T20 | Syed Mushtaq Ali Trophy | Maharashtra won by 5 wickets |
+| 2026-11-20 | [Andhra vs Madhya Pradesh](2026-11-20_andhra-v-madhya-pradesh_1546725.md) | T20 | Syed Mushtaq Ali Trophy | Andhra won by 70 runs |
+| 2026-11-19 | [Wellington Firebirds vs Central Stags](2026-11-19_wellington-firebirds-v-central-stags_1552534.md) | MDM | Plunket Shield | Central Stags won by 9 wickets |
+| 2026-11-19 | [Perth Scorchers vs Hobart Hurricanes](2026-11-19_perth-scorchers-v-hobart-hurricanes_1543969.md) | T20 | Women's Big Bash League | Perth Scorchers won by 28 runs |
+| 2026-11-19 | [New Zealand vs India](2026-11-19_new-zealand-v-india_1539442.md) | Test | India tour of New Zealand | Draw |
+| 2026-11-19 | [Chitwan Rhinos vs Sudur Paschim Royals](2026-11-19_chitwan-rhinos-v-sudur-paschim-royals_1558612.md) | T20 | Nepal Premier League | Sudur Paschim Royals won by 3 wickets |
+| 2026-11-19 | [Canterbury vs Otago Volts](2026-11-19_canterbury-v-otago-volts_1552535.md) | MDM | Plunket Shield | Draw |
+| 2026-11-19 | [Brisbane Heat vs Sydney Thunder](2026-11-19_brisbane-heat-v-sydney-thunder_1543970.md) | T20 | Women's Big Bash League | Sydney Thunder won by 6 wickets |
+| 2026-11-19 | [Auckland Aces vs Northern Districts](2026-11-19_auckland-aces-v-northern-districts_1552533.md) | MDM | Plunket Shield | Northern Districts won by 7 wickets |
+| 2026-11-18 | [Zimbabwe vs Netherlands](2026-11-18_zimbabwe-v-netherlands_1557561.md) | T20 | ICC Women's Emerging Nations Trophy | Zimbabwe won by 33 runs |
+| 2026-11-18 | [Uttarakhand vs Gujarat](2026-11-18_uttarakhand-v-gujarat_1546712.md) | T20 | Syed Mushtaq Ali Trophy | Uttarakhand won by 10 runs |
+| 2026-11-18 | [Uttar Pradesh vs Baroda](2026-11-18_uttar-pradesh-v-baroda_1546699.md) | T20 | Syed Mushtaq Ali Trophy | Baroda won by 8 wickets |
+| 2026-11-18 | [United Arab Emirates vs Papua New Guinea](2026-11-18_united-arab-emirates-v-papua-new-guinea_1557559.md) | T20 | ICC Women's Emerging Nations Trophy | United Arab Emirates won by 70 runs |
+| 2026-11-18 | [Tripura vs Madhya Pradesh](2026-11-18_tripura-v-madhya-pradesh_1546708.md) | T20 | Syed Mushtaq Ali Trophy | Madhya Pradesh won by 7 wickets |
+| 2026-11-18 | [Tamil Nadu vs Haryana](2026-11-18_tamil-nadu-v-haryana_1546703.md) | T20 | Syed Mushtaq Ali Trophy | Haryana won by 7 wickets |
+| 2026-11-18 | [Services vs Arunachal Pradesh](2026-11-18_services-v-arunachal-pradesh_1546714.md) | T20 | Syed Mushtaq Ali Trophy | Services won by 53 runs |
+| 2026-11-18 | [Saurashtra vs Jammu & Kashmir](2026-11-18_saurashtra-v-jammu-kashmir_1546704.md) | T20 | Syed Mushtaq Ali Trophy | Saurashtra won by 43 runs |
+| 2026-11-18 | [Railways vs Punjab](2026-11-18_railways-v-punjab_1546702.md) | T20 | Syed Mushtaq Ali Trophy | Punjab won by 8 wickets |
+| 2026-11-18 | [Puducherry vs Assam](2026-11-18_puducherry-v-assam_1546707.md) | T20 | Syed Mushtaq Ali Trophy | Puducherry won by 61 runs |
+| 2026-11-18 | [Nagaland vs Sikkim](2026-11-18_nagaland-v-sikkim_1546713.md) | T20 | Syed Mushtaq Ali Trophy | Nagaland won by 7 runs |
+| 2026-11-18 | [Mumbai vs Goa](2026-11-18_mumbai-v-goa_1546711.md) | T20 | Syed Mushtaq Ali Trophy | Mumbai won by 18 runs |
+| 2026-11-18 | [Mizoram vs Karnataka](2026-11-18_mizoram-v-karnataka_1546700.md) | T20 | Syed Mushtaq Ali Trophy | Karnataka won by 7 wickets |
+| 2026-11-18 | [Manipur vs Meghalaya](2026-11-18_manipur-v-meghalaya_1546715.md) | T20 | Syed Mushtaq Ali Trophy | Meghalaya won by 6 wickets |
+| 2026-11-18 | [Jharkhand vs Bengal](2026-11-18_jharkhand-v-bengal_1546697.md) | T20 | Syed Mushtaq Ali Trophy | Bengal won by 7 wickets |
+| 2026-11-18 | [Ireland vs Scotland](2026-11-18_ireland-v-scotland_1557560.md) | T20 | ICC Women's Emerging Nations Trophy | Scotland won by 8 wickets |
+| 2026-11-18 | [Hyderabad (India) vs Vidarbha](2026-11-18_hyderabad-india-v-vidarbha_1546710.md) | T20 | Syed Mushtaq Ali Trophy | Vidarbha won by 3 wickets |
+| 2026-11-18 | [Himachal Pradesh vs Maharashtra](2026-11-18_himachal-pradesh-v-maharashtra_1546706.md) | T20 | Syed Mushtaq Ali Trophy | Maharashtra won by 2 wickets |
+| 2026-11-18 | [England vs Australia](2026-11-18_england-v-australia_1528705.md) | ODI | England tour of Australia | England won by 97 runs |
+| 2026-11-18 | [Delhi vs Bihar](2026-11-18_delhi-v-bihar_1546701.md) | T20 | Syed Mushtaq Ali Trophy | Bihar won by 2 wickets |
+| 2026-11-18 | [Costa Rica vs Falkland Islands](2026-11-18_costa-rica-v-falkland-islands_1562234.md) | T20 | Costa Rica tour of Falkland Islands | Falkland Islands won by 7 wickets |
+| 2026-11-18 | [Costa Rica vs Falkland Islands](2026-11-18_costa-rica-v-falkland-islands_1562233.md) | T20 | Costa Rica tour of Falkland Islands | Costa Rica won by 10 runs |
+| 2026-11-18 | [Chitwan Rhinos vs Kathmandu Gorkhas](2026-11-18_chitwan-rhinos-v-kathmandu-gorkhas_1558611.md) | T20 | Nepal Premier League | Chitwan Rhinos won by 61 runs |
+| 2026-11-18 | [Chhattisgarh vs Odisha](2026-11-18_chhattisgarh-v-odisha_1546709.md) | T20 | Syed Mushtaq Ali Trophy | Chhattisgarh won by 51 runs |
+| 2026-11-18 | [Chandigarh vs Rajasthan](2026-11-18_chandigarh-v-rajasthan_1546698.md) | T20 | Syed Mushtaq Ali Trophy | Rajasthan won by 7 wickets |
+| 2026-11-18 | [Bangladesh vs Thailand](2026-11-18_bangladesh-v-thailand_1557562.md) | T20 | ICC Women's Emerging Nations Trophy | Bangladesh won by 3 runs |
+| 2026-11-18 | [Andhra vs Keralam](2026-11-18_andhra-v-keralam_1546705.md) | T20 | Syed Mushtaq Ali Trophy | Andhra won by 29 runs |
+| 2026-11-17 | [Sudur Paschim Royals vs Lumbini Lions](2026-11-17_sudur-paschim-royals-v-lumbini-lions_1558610.md) | T20 | Nepal Premier League | Lumbini Lions won by 6 wickets |
+| 2026-11-17 | [Sri Lanka vs Pakistan](2026-11-17_sri-lanka-v-pakistan_1550712.md) | Test | Sri Lanka tour of Pakistan | Pakistan won by 8 wickets |
+| 2026-11-17 | [Costa Rica vs Falkland Islands](2026-11-17_costa-rica-v-falkland-islands_1562231.md) | T20 | Costa Rica tour of Falkland Islands | Falkland Islands won by 6 wickets |
+| 2026-11-17 | [Adelaide Strikers vs Sydney Sixers](2026-11-17_adelaide-strikers-v-sydney-sixers_1543968.md) | T20 | Women's Big Bash League | Sydney Sixers won by 9 wickets |
+| 2026-11-16 | [South Australia vs New South Wales](2026-11-16_south-australia-v-new-south-wales_1544855.md) | ODM | One-Day Cup (Australia) | South Australia won by 172 runs (D/L) |
+| 2026-11-15 | [Bangladesh vs South Africa](2026-11-15_bangladesh-v-south-africa_1525662.md) | Test | Bangladesh tour of South Africa | South Africa won by 9 wickets |
 | 2026-11-03 | [Pokhara Avengers vs Lumbini Lions](2026-11-03_pokhara-avengers-v-lumbini-lions_1558594.md) | T20 | Nepal Premier League | Lumbini Lions won by 8 wickets |
 | 2026-11-03 | [Biratnagar Kings vs Janakpur Bolts](2026-11-03_biratnagar-kings-v-janakpur-bolts_1558593.md) | T20 | Nepal Premier League | Biratnagar Kings won by 2 runs |
 | 2026-11-02 | [Perth Scorchers vs Melbourne Stars](2026-11-02_perth-scorchers-v-melbourne-stars_1543951.md) | T20 | Women's Big Bash League | Perth Scorchers won by 15 runs |

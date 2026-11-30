@@ -1,0 +1,1182 @@
+{
+ "match": {
+  "teams": [
+   "South Australia",
+   "New South Wales"
+  ],
+  "dates": [
+   "2026-11-16"
+  ],
+  "venue": "Cricket Central, Sydney",
+  "city": "Sydney",
+  "event": "One-Day Cup (Australia)",
+  "match_number": 14,
+  "match_type": "ODM",
+  "overs": 50,
+  "toss": {
+   "decision": "field",
+   "winner": "New South Wales"
+  },
+  "player_of_match": [
+   "J Fraser-McGurk"
+  ],
+  "result": "South Australia won by 172 runs (D/L)"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "South Australia",
+   "batting_team": "South Australia",
+   "bowling_team": "New South Wales",
+   "super_over": false,
+   "total": 236,
+   "wickets": 3,
+   "overs": "32.2",
+   "run_rate": 7.3,
+   "target": null,
+   "extras": {
+    "wides": 8
+   },
+   "batting": [
+    {
+     "name": "MW Harvey",
+     "dismissal": "b T Sangha",
+     "runs": 58,
+     "balls": 49,
+     "dots": 21,
+     "fours": 8,
+     "sixes": 1,
+     "strike_rate": 118.4
+    },
+    {
+     "name": "J Fraser-McGurk",
+     "dismissal": "c BJ Dwarshuis b JD Davies",
+     "runs": 56,
+     "balls": 20,
+     "dots": 8,
+     "fours": 3,
+     "sixes": 7,
+     "strike_rate": 280.0
+    },
+    {
+     "name": "J Weatherald",
+     "dismissal": "c JR Philippe b BA Jackson",
+     "runs": 34,
+     "balls": 44,
+     "dots": 21,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 77.3
+    },
+    {
+     "name": "NA McSweeney",
+     "dismissal": "not out",
+     "runs": 47,
+     "balls": 55,
+     "dots": 25,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 85.5
+    },
+    {
+     "name": "M Gilkes",
+     "dismissal": "not out",
+     "runs": 33,
+     "balls": 26,
+     "dots": 8,
+     "fours": 3,
+     "sixes": 1,
+     "strike_rate": 126.9
+    }
+   ],
+   "bowling": [
+    {
+     "name": "BJ Dwarshuis",
+     "overs": "5.2",
+     "maidens": 0,
+     "runs": 47,
+     "wickets": 0,
+     "economy": 8.81,
+     "dots": 15,
+     "wides": 3,
+     "noballs": 0
+    },
+    {
+     "name": "BA Jackson",
+     "overs": "6.0",
+     "maidens": 0,
+     "runs": 53,
+     "wickets": 1,
+     "economy": 8.83,
+     "dots": 17,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "JD Davies",
+     "overs": "5.0",
+     "maidens": 0,
+     "runs": 47,
+     "wickets": 1,
+     "economy": 9.4,
+     "dots": 12,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "O Davies",
+     "overs": "5.0",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 0,
+     "economy": 5.2,
+     "dots": 10,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "SA Abbott",
+     "overs": "5.0",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 0,
+     "economy": 4.8,
+     "dots": 16,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "T Sangha",
+     "overs": "6.0",
+     "maidens": 0,
+     "runs": 39,
+     "wickets": 1,
+     "economy": 6.5,
+     "dots": 13,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-10",
+     "overs_bowled": "10.0",
+     "runs": 103,
+     "wickets": 1,
+     "run_rate": 10.3
+    },
+    {
+     "phase": "Middle",
+     "overs": "11-40",
+     "overs_bowled": "22.2",
+     "runs": 133,
+     "wickets": 2,
+     "run_rate": 5.96
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 83,
+     "player": "J Fraser-McGurk",
+     "over": "6.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 149,
+     "player": "MW Harvey",
+     "over": "17.3",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 3,
+     "score": 165,
+     "player": "J Weatherald",
+     "over": "20.3",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 83,
+     "balls": 42,
+     "batters": [
+      "MW Harvey",
+      "J Fraser-McGurk"
+     ],
+     "contributions": {
+      "MW Harvey": 25,
+      "J Fraser-McGurk": 56
+     },
+     "ended_by": "J Fraser-McGurk (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 66,
+     "balls": 63,
+     "batters": [
+      "MW Harvey",
+      "J Weatherald"
+     ],
+     "contributions": {
+      "MW Harvey": 33,
+      "J Weatherald": 29
+     },
+     "ended_by": "MW Harvey (bowled)"
+    },
+    {
+     "wicket": 3,
+     "runs": 16,
+     "balls": 18,
+     "batters": [
+      "NA McSweeney",
+      "J Weatherald"
+     ],
+     "contributions": {
+      "NA McSweeney": 11,
+      "J Weatherald": 5
+     },
+     "ended_by": "J Weatherald (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 71,
+     "balls": 71,
+     "batters": [
+      "M Gilkes",
+      "NA McSweeney"
+     ],
+     "contributions": {
+      "M Gilkes": 33,
+      "NA McSweeney": 36
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BJ Dwarshuis",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BA Jackson",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 18,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BJ Dwarshuis",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 17,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BA Jackson",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BJ Dwarshuis",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BA Jackson",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 14,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "JD Davies",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "O Davies",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "O Davies",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "O Davies",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JD Davies",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BJ Dwarshuis",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JD Davies",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BA Jackson",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 10,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "T Sangha",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BA Jackson",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Sangha",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "BA Jackson",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Sangha",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Sangha",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JD Davies",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "O Davies",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 13,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JD Davies",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "O Davies",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Sangha",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BJ Dwarshuis",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Sangha",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BJ Dwarshuis",
+     "legal_balls": 2
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "New South Wales",
+   "batting_team": "New South Wales",
+   "bowling_team": "South Australia",
+   "super_over": false,
+   "total": 108,
+   "wickets": 10,
+   "overs": "15.4",
+   "run_rate": 6.89,
+   "target": 281,
+   "extras": {
+    "wides": 2,
+    "legbyes": 1
+   },
+   "batting": [
+    {
+     "name": "O Davies",
+     "dismissal": "c M Gilkes b WA Agar",
+     "runs": 19,
+     "balls": 19,
+     "dots": 10,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "JR Philippe",
+     "dismissal": "c M Gilkes b WA Agar",
+     "runs": 8,
+     "balls": 4,
+     "dots": 2,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 200.0
+    },
+    {
+     "name": "S Konstas",
+     "dismissal": "c NA McSweeney b HTRY Thornton",
+     "runs": 6,
+     "balls": 7,
+     "dots": 3,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 85.7
+    },
+    {
+     "name": "L Shaw",
+     "dismissal": "c M Gilkes b H Schiller",
+     "runs": 8,
+     "balls": 15,
+     "dots": 8,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 53.3
+    },
+    {
+     "name": "NJ Maddinson",
+     "dismissal": "c BAD Manenti b HTRY Thornton",
+     "runs": 6,
+     "balls": 7,
+     "dots": 4,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 85.7
+    },
+    {
+     "name": "JD Davies",
+     "dismissal": "c M Gilkes b J Wadia",
+     "runs": 0,
+     "balls": 2,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "R Kingsell",
+     "dismissal": "c M Gilkes b HTRY Thornton",
+     "runs": 37,
+     "balls": 17,
+     "dots": 5,
+     "fours": 3,
+     "sixes": 3,
+     "strike_rate": 217.6
+    },
+    {
+     "name": "BJ Dwarshuis",
+     "dismissal": "c J Weatherald b H Schiller",
+     "runs": 4,
+     "balls": 2,
+     "dots": 1,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 200.0
+    },
+    {
+     "name": "SA Abbott",
+     "dismissal": "b J Wadia",
+     "runs": 12,
+     "balls": 13,
+     "dots": 6,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 92.3
+    },
+    {
+     "name": "T Sangha",
+     "dismissal": "not out",
+     "runs": 5,
+     "balls": 6,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 83.3
+    },
+    {
+     "name": "BA Jackson",
+     "dismissal": "b HTRY Thornton",
+     "runs": 0,
+     "balls": 2,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "WA Agar",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 2,
+     "economy": 4.0,
+     "dots": 15,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "HTRY Thornton",
+     "overs": "5.4",
+     "maidens": 0,
+     "runs": 40,
+     "wickets": 4,
+     "economy": 7.06,
+     "dots": 15,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "J Wadia",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 2,
+     "economy": 8.33,
+     "dots": 6,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "H Schiller",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 10,
+     "wickets": 2,
+     "economy": 5.0,
+     "dots": 8,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "BAD Manenti",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 0,
+     "economy": 16.0,
+     "dots": 1,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-10",
+     "overs_bowled": "10.0",
+     "runs": 53,
+     "wickets": 7,
+     "run_rate": 5.3
+    },
+    {
+     "phase": "Middle",
+     "overs": "11-40",
+     "overs_bowled": "5.4",
+     "runs": 55,
+     "wickets": 3,
+     "run_rate": 9.71
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 9,
+     "player": "JR Philippe",
+     "over": "0.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 24,
+     "player": "S Konstas",
+     "over": "3.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 36,
+     "player": "O Davies",
+     "over": "6.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 46,
+     "player": "NJ Maddinson",
+     "over": "7.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 47,
+     "player": "JD Davies",
+     "over": "8.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 49,
+     "player": "L Shaw",
+     "over": "9.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 53,
+     "player": "BJ Dwarshuis",
+     "over": "9.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 8,
+     "score": 99,
+     "player": "R Kingsell",
+     "over": "13.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 9,
+     "score": 105,
+     "player": "SA Abbott",
+     "over": "14.5",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 10,
+     "score": 108,
+     "player": "BA Jackson",
+     "over": "15.4",
+     "kind": "bowled"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 9,
+     "balls": 6,
+     "batters": [
+      "O Davies",
+      "JR Philippe"
+     ],
+     "contributions": {
+      "O Davies": 1,
+      "JR Philippe": 8
+     },
+     "ended_by": "JR Philippe (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 15,
+     "balls": 16,
+     "batters": [
+      "O Davies",
+      "S Konstas"
+     ],
+     "contributions": {
+      "O Davies": 9,
+      "S Konstas": 6
+     },
+     "ended_by": "S Konstas (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 12,
+     "balls": 16,
+     "batters": [
+      "L Shaw",
+      "O Davies"
+     ],
+     "contributions": {
+      "L Shaw": 3,
+      "O Davies": 9
+     },
+     "ended_by": "O Davies (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 10,
+     "balls": 10,
+     "batters": [
+      "NJ Maddinson",
+      "L Shaw"
+     ],
+     "contributions": {
+      "NJ Maddinson": 6,
+      "L Shaw": 3
+     },
+     "ended_by": "NJ Maddinson (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 1,
+     "balls": 3,
+     "batters": [
+      "L Shaw",
+      "JD Davies"
+     ],
+     "contributions": {
+      "L Shaw": 1,
+      "JD Davies": 0
+     },
+     "ended_by": "JD Davies (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 2,
+     "balls": 5,
+     "batters": [
+      "R Kingsell",
+      "L Shaw"
+     ],
+     "contributions": {
+      "R Kingsell": 1,
+      "L Shaw": 1
+     },
+     "ended_by": "L Shaw (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 4,
+     "balls": 2,
+     "batters": [
+      "BJ Dwarshuis",
+      "R Kingsell"
+     ],
+     "contributions": {
+      "BJ Dwarshuis": 4,
+      "R Kingsell": 0
+     },
+     "ended_by": "BJ Dwarshuis (caught)"
+    },
+    {
+     "wicket": 8,
+     "runs": 46,
+     "balls": 25,
+     "batters": [
+      "SA Abbott",
+      "R Kingsell"
+     ],
+     "contributions": {
+      "SA Abbott": 8,
+      "R Kingsell": 36
+     },
+     "ended_by": "R Kingsell (caught)"
+    },
+    {
+     "wicket": 9,
+     "runs": 6,
+     "balls": 6,
+     "batters": [
+      "T Sangha",
+      "SA Abbott"
+     ],
+     "contributions": {
+      "T Sangha": 2,
+      "SA Abbott": 4
+     },
+     "ended_by": "SA Abbott (bowled)"
+    },
+    {
+     "wicket": 10,
+     "runs": 3,
+     "balls": 5,
+     "batters": [
+      "BA Jackson",
+      "T Sangha"
+     ],
+     "contributions": {
+      "BA Jackson": 0,
+      "T Sangha": 3
+     },
+     "ended_by": "BA Jackson (bowled)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 9,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "WA Agar",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HTRY Thornton",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "WA Agar",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "HTRY Thornton",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "WA Agar",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HTRY Thornton",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "WA Agar",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 8,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "HTRY Thornton",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "J Wadia",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 4,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "H Schiller",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 17,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BAD Manenti",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 17,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Wadia",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "H Schiller",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "HTRY Thornton",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "J Wadia",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "HTRY Thornton",
+     "legal_balls": 4
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "MW Harvey",
+    "runs": 58,
+    "balls": 49,
+    "strike_rate": 118.4
+   },
+   {
+    "name": "J Fraser-McGurk",
+    "runs": 56,
+    "balls": 20,
+    "strike_rate": 280.0
+   },
+   {
+    "name": "NA McSweeney",
+    "runs": 47,
+    "balls": 55,
+    "strike_rate": 85.5
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "HTRY Thornton",
+    "figures": "4/40",
+    "overs": "5.4",
+    "economy": 7.06
+   },
+   {
+    "name": "H Schiller",
+    "figures": "2/10",
+    "overs": "2.0",
+    "economy": 5.0
+   },
+   {
+    "name": "WA Agar",
+    "figures": "2/16",
+    "overs": "4.0",
+    "economy": 4.0
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "South Australia",
+   "type": "big_over",
+   "over": 3,
+   "detail": "Over 3 (BJ Dwarshuis) went for 18 runs"
+  },
+  {
+   "innings": 1,
+   "team": "South Australia",
+   "type": "big_over",
+   "over": 4,
+   "detail": "Over 4 (BA Jackson) went for 17 runs"
+  },
+  {
+   "innings": 2,
+   "team": "New South Wales",
+   "type": "required_rate",
+   "over": 6,
+   "detail": "After 6 overs: 35 scored, needed 246 from 26 overs (RRR 9.46)"
+  },
+  {
+   "innings": 2,
+   "team": "New South Wales",
+   "type": "collapse",
+   "over": 7,
+   "detail": "3 wickets fell between overs 7 and 9"
+  },
+  {
+   "innings": 2,
+   "team": "New South Wales",
+   "type": "wicket_burst",
+   "over": 10,
+   "detail": "2 wickets fell in over 10 (bowled by H Schiller, 2 credited to H Schiller)"
+  },
+  {
+   "innings": 2,
+   "team": "New South Wales",
+   "type": "required_rate",
+   "over": 10,
+   "detail": "After 10 overs: 53 scored, needed 228 from 22 overs (RRR 10.36)"
+  },
+  {
+   "innings": 2,
+   "team": "New South Wales",
+   "type": "big_over",
+   "over": 11,
+   "detail": "Over 11 (BAD Manenti) went for 17 runs"
+  },
+  {
+   "innings": 2,
+   "team": "New South Wales",
+   "type": "big_over",
+   "over": 12,
+   "detail": "Over 12 (J Wadia) went for 17 runs"
+  },
+  {
+   "innings": 2,
+   "team": "New South Wales",
+   "type": "required_rate",
+   "over": 15,
+   "detail": "After 15 overs: 105 scored, needed 176 from 17 overs (RRR 10.35)"
+  }
+ ],
+ "checks": []
+}

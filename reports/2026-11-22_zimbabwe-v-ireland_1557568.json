@@ -1,0 +1,1217 @@
+{
+ "match": {
+  "teams": [
+   "Zimbabwe",
+   "Ireland"
+  ],
+  "dates": [
+   "2026-11-22"
+  ],
+  "venue": "Seven Districts Sports Club, Ajman",
+  "city": "Ajman",
+  "event": "ICC Women's Emerging Nations Trophy",
+  "match_number": 6,
+  "match_type": "T20",
+  "overs": 20,
+  "toss": {
+   "decision": "bat",
+   "winner": "Zimbabwe"
+  },
+  "player_of_match": [
+   "A Hunter"
+  ],
+  "result": "Ireland won by 3 wickets"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "Zimbabwe",
+   "batting_team": "Zimbabwe",
+   "bowling_team": "Ireland",
+   "super_over": false,
+   "total": 120,
+   "wickets": 9,
+   "overs": "20.0",
+   "run_rate": 6.0,
+   "target": null,
+   "extras": {
+    "wides": 4,
+    "byes": 2,
+    "legbyes": 2
+   },
+   "batting": [
+    {
+     "name": "M Mupachikwa",
+     "dismissal": "c GH Lewis b AK Maguire",
+     "runs": 17,
+     "balls": 23,
+     "dots": 10,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 73.9
+    },
+    {
+     "name": "N Gwanzura",
+     "dismissal": "b KJ McCartney",
+     "runs": 38,
+     "balls": 30,
+     "dots": 12,
+     "fours": 4,
+     "sixes": 1,
+     "strike_rate": 126.7
+    },
+    {
+     "name": "CS Mugeri-Tiripano",
+     "dismissal": "c & b KJ McCartney",
+     "runs": 13,
+     "balls": 20,
+     "dots": 10,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 65.0
+    },
+    {
+     "name": "B Biza",
+     "dismissal": "c & b C Murray",
+     "runs": 2,
+     "balls": 6,
+     "dots": 4,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 33.3
+    },
+    {
+     "name": "J Nkomo",
+     "dismissal": "lbw b G Dempsey",
+     "runs": 6,
+     "balls": 8,
+     "dots": 5,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 75.0
+    },
+    {
+     "name": "CT Dhururu",
+     "dismissal": "st A Hunter b C Murray",
+     "runs": 1,
+     "balls": 4,
+     "dots": 3,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 25.0
+    },
+    {
+     "name": "C Mutasa",
+     "dismissal": "c GH Lewis b KJ McCartney",
+     "runs": 2,
+     "balls": 2,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "M Mavunga",
+     "dismissal": "run out (A Hunter, L Little)",
+     "runs": 22,
+     "balls": 15,
+     "dots": 4,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 146.7
+    },
+    {
+     "name": "N Sibanda",
+     "dismissal": "run out (A Hunter, GH Lewis)",
+     "runs": 11,
+     "balls": 12,
+     "dots": 3,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 91.7
+    },
+    {
+     "name": "T Makusha",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 0,
+     "dots": 0,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": null
+    }
+   ],
+   "bowling": [
+    {
+     "name": "G Dempsey",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 1,
+     "economy": 6.25,
+     "dots": 6,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "AK Maguire",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 1,
+     "economy": 4.5,
+     "dots": 13,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "KJ McCartney",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 3,
+     "economy": 6.75,
+     "dots": 12,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "L Little",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 31,
+     "wickets": 0,
+     "economy": 7.75,
+     "dots": 8,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "C Murray",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 2,
+     "economy": 3.75,
+     "dots": 13,
+     "wides": 1,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 45,
+     "wickets": 0,
+     "run_rate": 7.5
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 40,
+     "wickets": 6,
+     "run_rate": 4.44
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "5.0",
+     "runs": 35,
+     "wickets": 3,
+     "run_rate": 7.0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 56,
+     "player": "M Mupachikwa",
+     "over": "7.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 61,
+     "player": "N Gwanzura",
+     "over": "9.2",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 3,
+     "score": 64,
+     "player": "B Biza",
+     "over": "10.5",
+     "kind": "caught and bowled"
+    },
+    {
+     "wicket": 4,
+     "score": 79,
+     "player": "J Nkomo",
+     "over": "13.6",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 5,
+     "score": 83,
+     "player": "CS Mugeri-Tiripano",
+     "over": "14.4",
+     "kind": "caught and bowled"
+    },
+    {
+     "wicket": 6,
+     "score": 85,
+     "player": "C Mutasa",
+     "over": "14.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 86,
+     "player": "CT Dhururu",
+     "over": "15.3",
+     "kind": "stumped"
+    },
+    {
+     "wicket": 8,
+     "score": 119,
+     "player": "M Mavunga",
+     "over": "19.5",
+     "kind": "run out"
+    },
+    {
+     "wicket": 9,
+     "score": 120,
+     "player": "N Sibanda",
+     "over": "19.6",
+     "kind": "run out"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 56,
+     "balls": 47,
+     "batters": [
+      "M Mupachikwa",
+      "N Gwanzura"
+     ],
+     "contributions": {
+      "M Mupachikwa": 17,
+      "N Gwanzura": 34
+     },
+     "ended_by": "M Mupachikwa (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 5,
+     "balls": 9,
+     "batters": [
+      "CS Mugeri-Tiripano",
+      "N Gwanzura"
+     ],
+     "contributions": {
+      "CS Mugeri-Tiripano": 1,
+      "N Gwanzura": 4
+     },
+     "ended_by": "N Gwanzura (bowled)"
+    },
+    {
+     "wicket": 3,
+     "runs": 3,
+     "balls": 9,
+     "batters": [
+      "B Biza",
+      "CS Mugeri-Tiripano"
+     ],
+     "contributions": {
+      "B Biza": 2,
+      "CS Mugeri-Tiripano": 1
+     },
+     "ended_by": "B Biza (caught and bowled)"
+    },
+    {
+     "wicket": 4,
+     "runs": 15,
+     "balls": 19,
+     "batters": [
+      "J Nkomo",
+      "CS Mugeri-Tiripano"
+     ],
+     "contributions": {
+      "J Nkomo": 6,
+      "CS Mugeri-Tiripano": 8
+     },
+     "ended_by": "J Nkomo (lbw)"
+    },
+    {
+     "wicket": 5,
+     "runs": 4,
+     "balls": 4,
+     "batters": [
+      "CS Mugeri-Tiripano",
+      "CT Dhururu"
+     ],
+     "contributions": {
+      "CS Mugeri-Tiripano": 3,
+      "CT Dhururu": 1
+     },
+     "ended_by": "CS Mugeri-Tiripano (caught and bowled)"
+    },
+    {
+     "wicket": 6,
+     "runs": 2,
+     "balls": 2,
+     "batters": [
+      "C Mutasa",
+      "CT Dhururu"
+     ],
+     "contributions": {
+      "C Mutasa": 2,
+      "CT Dhururu": 0
+     },
+     "ended_by": "C Mutasa (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 1,
+     "balls": 3,
+     "batters": [
+      "CT Dhururu",
+      "M Mavunga"
+     ],
+     "contributions": {
+      "CT Dhururu": 0,
+      "M Mavunga": 0
+     },
+     "ended_by": "CT Dhururu (stumped)"
+    },
+    {
+     "wicket": 8,
+     "runs": 33,
+     "balls": 26,
+     "batters": [
+      "N Sibanda",
+      "M Mavunga"
+     ],
+     "contributions": {
+      "N Sibanda": 10,
+      "M Mavunga": 22
+     },
+     "ended_by": "M Mavunga (run out)"
+    },
+    {
+     "wicket": 9,
+     "runs": 1,
+     "balls": 1,
+     "batters": [
+      "N Sibanda",
+      "T Makusha"
+     ],
+     "contributions": {
+      "N Sibanda": 1,
+      "T Makusha": 0
+     },
+     "ended_by": "N Sibanda (run out)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Dempsey",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AK Maguire",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Dempsey",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 15,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KJ McCartney",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "L Little",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AK Maguire",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "L Little",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "AK Maguire",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "C Murray",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "KJ McCartney",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "C Murray",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KJ McCartney",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "C Murray",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "G Dempsey",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 6,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "KJ McCartney",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "C Murray",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "L Little",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AK Maguire",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Dempsey",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 11,
+     "wickets": 2,
+     "bowler_wickets": 0,
+     "bowler": "L Little",
+     "legal_balls": 6
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "Ireland",
+   "batting_team": "Ireland",
+   "bowling_team": "Zimbabwe",
+   "super_over": false,
+   "total": 121,
+   "wickets": 7,
+   "overs": "19.4",
+   "run_rate": 6.15,
+   "target": 121,
+   "extras": {
+    "wides": 6
+   },
+   "batting": [
+    {
+     "name": "A Hunter",
+     "dismissal": "b N Gwanzura",
+     "runs": 52,
+     "balls": 47,
+     "dots": 17,
+     "fours": 6,
+     "sixes": 0,
+     "strike_rate": 110.6
+    },
+    {
+     "name": "GH Lewis",
+     "dismissal": "c N Gwanzura b C Mutasa",
+     "runs": 1,
+     "balls": 7,
+     "dots": 6,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 14.3
+    },
+    {
+     "name": "L Maritz",
+     "dismissal": "c B Biza b T Makusha",
+     "runs": 5,
+     "balls": 10,
+     "dots": 8,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 50.0
+    },
+    {
+     "name": "L Little",
+     "dismissal": "c N Gwanzura b M Mavunga",
+     "runs": 33,
+     "balls": 30,
+     "dots": 12,
+     "fours": 4,
+     "sixes": 0,
+     "strike_rate": 110.0
+    },
+    {
+     "name": "AA Harrison",
+     "dismissal": "c O Chare b B Biza",
+     "runs": 4,
+     "balls": 5,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 80.0
+    },
+    {
+     "name": "L Delany",
+     "dismissal": "lbw b N Gwanzura",
+     "runs": 0,
+     "balls": 2,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "A Dalzell",
+     "dismissal": "not out",
+     "runs": 11,
+     "balls": 8,
+     "dots": 1,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 137.5
+    },
+    {
+     "name": "G Dempsey",
+     "dismissal": "b N Gwanzura",
+     "runs": 4,
+     "balls": 4,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "C Murray",
+     "dismissal": "not out",
+     "runs": 5,
+     "balls": 5,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 100.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "N Sibanda",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 0,
+     "economy": 5.75,
+     "dots": 10,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "C Mutasa",
+     "overs": "3.4",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 1,
+     "economy": 4.36,
+     "dots": 12,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "M Mavunga",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 1,
+     "economy": 5.33,
+     "dots": 9,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "T Makusha",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 1,
+     "economy": 6.0,
+     "dots": 10,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "O Chare",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 0,
+     "economy": 7.0,
+     "dots": 1,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "B Biza",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 1,
+     "economy": 8.33,
+     "dots": 4,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "N Gwanzura",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 3,
+     "economy": 8.0,
+     "dots": 4,
+     "wides": 1,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 24,
+     "wickets": 2,
+     "run_rate": 4.0
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 63,
+     "wickets": 1,
+     "run_rate": 7.0
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "4.4",
+     "runs": 34,
+     "wickets": 4,
+     "run_rate": 7.29
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 8,
+     "player": "GH Lewis",
+     "over": "1.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 22,
+     "player": "L Maritz",
+     "over": "5.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 80,
+     "player": "L Little",
+     "over": "14.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 95,
+     "player": "AA Harrison",
+     "over": "15.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 96,
+     "player": "L Delany",
+     "over": "16.3",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 6,
+     "score": 102,
+     "player": "A Hunter",
+     "over": "16.6",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 7,
+     "score": 108,
+     "player": "G Dempsey",
+     "over": "18.1",
+     "kind": "bowled"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 8,
+     "balls": 12,
+     "batters": [
+      "A Hunter",
+      "GH Lewis"
+     ],
+     "contributions": {
+      "A Hunter": 5,
+      "GH Lewis": 1
+     },
+     "ended_by": "GH Lewis (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 14,
+     "balls": 21,
+     "batters": [
+      "A Hunter",
+      "L Maritz"
+     ],
+     "contributions": {
+      "A Hunter": 9,
+      "L Maritz": 5
+     },
+     "ended_by": "L Maritz (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 58,
+     "balls": 53,
+     "batters": [
+      "L Little",
+      "A Hunter"
+     ],
+     "contributions": {
+      "L Little": 33,
+      "A Hunter": 22
+     },
+     "ended_by": "L Little (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 15,
+     "balls": 10,
+     "batters": [
+      "AA Harrison",
+      "A Hunter"
+     ],
+     "contributions": {
+      "AA Harrison": 4,
+      "A Hunter": 11
+     },
+     "ended_by": "AA Harrison (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 1,
+     "balls": 3,
+     "batters": [
+      "A Hunter",
+      "L Delany"
+     ],
+     "contributions": {
+      "A Hunter": 1,
+      "L Delany": 0
+     },
+     "ended_by": "L Delany (lbw)"
+    },
+    {
+     "wicket": 6,
+     "runs": 6,
+     "balls": 3,
+     "batters": [
+      "A Dalzell",
+      "A Hunter"
+     ],
+     "contributions": {
+      "A Dalzell": 1,
+      "A Hunter": 4
+     },
+     "ended_by": "A Hunter (bowled)"
+    },
+    {
+     "wicket": 7,
+     "runs": 6,
+     "balls": 7,
+     "batters": [
+      "A Dalzell",
+      "G Dempsey"
+     ],
+     "contributions": {
+      "A Dalzell": 2,
+      "G Dempsey": 4
+     },
+     "ended_by": "G Dempsey (bowled)"
+    },
+    {
+     "wicket": 8,
+     "runs": 13,
+     "balls": 9,
+     "batters": [
+      "C Murray",
+      "A Dalzell"
+     ],
+     "contributions": {
+      "C Murray": 5,
+      "A Dalzell": 8
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "N Sibanda",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "C Mutasa",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "N Sibanda",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "C Mutasa",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Mavunga",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "T Makusha",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Mavunga",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Makusha",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "O Chare",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Makusha",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "N Sibanda",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "B Biza",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "N Sibanda",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "B Biza",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "M Mavunga",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 8,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "B Biza",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 7,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "N Gwanzura",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "C Mutasa",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 9,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "N Gwanzura",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "C Mutasa",
+     "legal_balls": 4
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "A Hunter",
+    "runs": 52,
+    "balls": 47,
+    "strike_rate": 110.6
+   },
+   {
+    "name": "N Gwanzura",
+    "runs": 38,
+    "balls": 30,
+    "strike_rate": 126.7
+   },
+   {
+    "name": "L Little",
+    "runs": 33,
+    "balls": 30,
+    "strike_rate": 110.0
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "N Gwanzura",
+    "figures": "3/16",
+    "overs": "2.0",
+    "economy": 8.0
+   },
+   {
+    "name": "KJ McCartney",
+    "figures": "3/27",
+    "overs": "4.0",
+    "economy": 6.75
+   },
+   {
+    "name": "C Murray",
+    "figures": "2/15",
+    "overs": "4.0",
+    "economy": 3.75
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "Zimbabwe",
+   "type": "big_over",
+   "over": 4,
+   "detail": "Over 4 (KJ McCartney) went for 15 runs"
+  },
+  {
+   "innings": 1,
+   "team": "Zimbabwe",
+   "type": "wicket_burst",
+   "over": 15,
+   "detail": "2 wickets fell in over 15 (bowled by KJ McCartney, 2 credited to KJ McCartney)"
+  },
+  {
+   "innings": 1,
+   "team": "Zimbabwe",
+   "type": "wicket_burst",
+   "over": 20,
+   "detail": "2 wickets fell in over 20 (bowled by L Little)"
+  },
+  {
+   "innings": 2,
+   "team": "Ireland",
+   "type": "required_rate",
+   "over": 6,
+   "detail": "After 6 overs: 24 scored, needed 97 from 14 overs (RRR 6.93)"
+  },
+  {
+   "innings": 2,
+   "team": "Ireland",
+   "type": "required_rate",
+   "over": 10,
+   "detail": "After 10 overs: 50 scored, needed 71 from 10 overs (RRR 7.1)"
+  },
+  {
+   "innings": 2,
+   "team": "Ireland",
+   "type": "required_rate",
+   "over": 15,
+   "detail": "After 15 overs: 87 scored, needed 34 from 5 overs (RRR 6.8)"
+  },
+  {
+   "innings": 2,
+   "team": "Ireland",
+   "type": "wicket_burst",
+   "over": 17,
+   "detail": "2 wickets fell in over 17 (bowled by N Gwanzura, 2 credited to N Gwanzura)"
+  }
+ ],
+ "checks": []
+}

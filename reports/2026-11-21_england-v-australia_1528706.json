@@ -1,0 +1,1225 @@
+{
+ "match": {
+  "teams": [
+   "England",
+   "Australia"
+  ],
+  "dates": [
+   "2026-11-21"
+  ],
+  "venue": "Melbourne Cricket Ground",
+  "city": "Melbourne",
+  "event": "England tour of Australia",
+  "match_number": 1,
+  "match_type": "T20",
+  "overs": 20,
+  "toss": {
+   "decision": "field",
+   "winner": "Australia"
+  },
+  "player_of_match": [
+   "Nikhil Chaudhary"
+  ],
+  "result": "Australia won by 3 wickets"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "England",
+   "batting_team": "England",
+   "bowling_team": "Australia",
+   "super_over": false,
+   "total": 187,
+   "wickets": 9,
+   "overs": "20.0",
+   "run_rate": 9.35,
+   "target": null,
+   "extras": {
+    "legbyes": 1,
+    "wides": 1,
+    "byes": 1
+   },
+   "batting": [
+    {
+     "name": "PD Salt",
+     "dismissal": "c MR Marsh b JD Davies",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "AHT Donald",
+     "dismissal": "c MR Marsh b J Edwards",
+     "runs": 10,
+     "balls": 7,
+     "dots": 3,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 142.9
+    },
+    {
+     "name": "HC Brook",
+     "dismissal": "c SB Harper b Nikhil Chaudhary",
+     "runs": 65,
+     "balls": 28,
+     "dots": 6,
+     "fours": 4,
+     "sixes": 6,
+     "strike_rate": 232.1
+    },
+    {
+     "name": "T Banton",
+     "dismissal": "c L Shaw b BJ Dwarshuis",
+     "runs": 39,
+     "balls": 22,
+     "dots": 5,
+     "fours": 5,
+     "sixes": 1,
+     "strike_rate": 177.3
+    },
+    {
+     "name": "SM Curran",
+     "dismissal": "c L Shaw b Nikhil Chaudhary",
+     "runs": 21,
+     "balls": 20,
+     "dots": 6,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 105.0
+    },
+    {
+     "name": "WG Jacks",
+     "dismissal": "lbw b A Zampa",
+     "runs": 3,
+     "balls": 3,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "JM Cox",
+     "dismissal": "c JD Davies b RP Meredith",
+     "runs": 27,
+     "balls": 20,
+     "dots": 6,
+     "fours": 4,
+     "sixes": 0,
+     "strike_rate": 135.0
+    },
+    {
+     "name": "LA Dawson",
+     "dismissal": "run out (SB Harper, TH David)",
+     "runs": 17,
+     "balls": 14,
+     "dots": 2,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 121.4
+    },
+    {
+     "name": "J Overton",
+     "dismissal": "b J Edwards",
+     "runs": 2,
+     "balls": 4,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 50.0
+    },
+    {
+     "name": "AU Rashid",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "JD Davies",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 1,
+     "economy": 7.33,
+     "dots": 4,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "RP Meredith",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 49,
+     "wickets": 1,
+     "economy": 12.25,
+     "dots": 6,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "J Edwards",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 2,
+     "economy": 9.0,
+     "dots": 8,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "BJ Dwarshuis",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 1,
+     "economy": 11.5,
+     "dots": 1,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "A Zampa",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 1,
+     "economy": 10.75,
+     "dots": 4,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Nikhil Chaudhary",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 2,
+     "economy": 5.25,
+     "dots": 10,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 74,
+     "wickets": 2,
+     "run_rate": 12.33
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 76,
+     "wickets": 3,
+     "run_rate": 8.44
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "5.0",
+     "runs": 37,
+     "wickets": 4,
+     "run_rate": 7.4
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 0,
+     "player": "PD Salt",
+     "over": "0.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 13,
+     "player": "AHT Donald",
+     "over": "2.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 110,
+     "player": "HC Brook",
+     "over": "8.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 117,
+     "player": "T Banton",
+     "over": "9.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 123,
+     "player": "WG Jacks",
+     "over": "11.1",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 6,
+     "score": 150,
+     "player": "SM Curran",
+     "over": "15.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 180,
+     "player": "JM Cox",
+     "over": "18.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 8,
+     "score": 185,
+     "player": "J Overton",
+     "over": "19.4",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 9,
+     "score": 187,
+     "player": "LA Dawson",
+     "over": "19.6",
+     "kind": "run out"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 0,
+     "balls": 1,
+     "batters": [
+      "PD Salt",
+      "AHT Donald"
+     ],
+     "contributions": {
+      "PD Salt": 0,
+      "AHT Donald": 0
+     },
+     "ended_by": "PD Salt (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 13,
+     "balls": 12,
+     "batters": [
+      "HC Brook",
+      "AHT Donald"
+     ],
+     "contributions": {
+      "HC Brook": 3,
+      "AHT Donald": 10
+     },
+     "ended_by": "AHT Donald (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 97,
+     "balls": 41,
+     "batters": [
+      "T Banton",
+      "HC Brook"
+     ],
+     "contributions": {
+      "T Banton": 34,
+      "HC Brook": 62
+     },
+     "ended_by": "HC Brook (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 7,
+     "balls": 5,
+     "batters": [
+      "T Banton",
+      "SM Curran"
+     ],
+     "contributions": {
+      "T Banton": 5,
+      "SM Curran": 1
+     },
+     "ended_by": "T Banton (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 6,
+     "balls": 8,
+     "batters": [
+      "WG Jacks",
+      "SM Curran"
+     ],
+     "contributions": {
+      "WG Jacks": 3,
+      "SM Curran": 3
+     },
+     "ended_by": "WG Jacks (lbw)"
+    },
+    {
+     "wicket": 6,
+     "runs": 27,
+     "balls": 24,
+     "batters": [
+      "JM Cox",
+      "SM Curran"
+     ],
+     "contributions": {
+      "JM Cox": 10,
+      "SM Curran": 17
+     },
+     "ended_by": "SM Curran (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 30,
+     "balls": 21,
+     "batters": [
+      "LA Dawson",
+      "JM Cox"
+     ],
+     "contributions": {
+      "LA Dawson": 13,
+      "JM Cox": 17
+     },
+     "ended_by": "JM Cox (caught)"
+    },
+    {
+     "wicket": 8,
+     "runs": 5,
+     "balls": 6,
+     "batters": [
+      "J Overton",
+      "LA Dawson"
+     ],
+     "contributions": {
+      "J Overton": 2,
+      "LA Dawson": 3
+     },
+     "ended_by": "J Overton (bowled)"
+    },
+    {
+     "wicket": 9,
+     "runs": 2,
+     "balls": 2,
+     "batters": [
+      "AU Rashid",
+      "LA Dawson"
+     ],
+     "contributions": {
+      "AU Rashid": 0,
+      "LA Dawson": 1
+     },
+     "ended_by": "LA Dawson (run out)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "JD Davies",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RP Meredith",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "J Edwards",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 24,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RP Meredith",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 14,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BJ Dwarshuis",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 18,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Edwards",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JD Davies",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 20,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Zampa",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 6,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Nikhil Chaudhary",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 9,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "BJ Dwarshuis",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Nikhil Chaudhary",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "A Zampa",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Nikhil Chaudhary",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Zampa",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RP Meredith",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Nikhil Chaudhary",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JD Davies",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Zampa",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 6,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "RP Meredith",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 6,
+     "wickets": 2,
+     "bowler_wickets": 1,
+     "bowler": "J Edwards",
+     "legal_balls": 6
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "Australia",
+   "batting_team": "Australia",
+   "bowling_team": "England",
+   "super_over": false,
+   "total": 191,
+   "wickets": 7,
+   "overs": "19.5",
+   "run_rate": 9.63,
+   "target": 188,
+   "extras": {
+    "wides": 2,
+    "legbyes": 1
+   },
+   "batting": [
+    {
+     "name": "MR Marsh",
+     "dismissal": "c LA Dawson b SM Curran",
+     "runs": 37,
+     "balls": 32,
+     "dots": 12,
+     "fours": 3,
+     "sixes": 1,
+     "strike_rate": 115.6
+    },
+    {
+     "name": "J Fraser-McGurk",
+     "dismissal": "b LA Dawson",
+     "runs": 1,
+     "balls": 3,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 33.3
+    },
+    {
+     "name": "SB Harper",
+     "dismissal": "c WG Jacks b HT Crocombe",
+     "runs": 32,
+     "balls": 15,
+     "dots": 6,
+     "fours": 3,
+     "sixes": 2,
+     "strike_rate": 213.3
+    },
+    {
+     "name": "Nikhil Chaudhary",
+     "dismissal": "c AHT Donald b J Overton",
+     "runs": 66,
+     "balls": 38,
+     "dots": 7,
+     "fours": 6,
+     "sixes": 2,
+     "strike_rate": 173.7
+    },
+    {
+     "name": "TH David",
+     "dismissal": "c J Overton b AU Rashid",
+     "runs": 20,
+     "balls": 13,
+     "dots": 2,
+     "fours": 1,
+     "sixes": 1,
+     "strike_rate": 153.8
+    },
+    {
+     "name": "L Shaw",
+     "dismissal": "c AU Rashid b WG Jacks",
+     "runs": 5,
+     "balls": 3,
+     "dots": 1,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 166.7
+    },
+    {
+     "name": "JD Davies",
+     "dismissal": "c AHT Donald b WG Jacks",
+     "runs": 1,
+     "balls": 2,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 50.0
+    },
+    {
+     "name": "J Edwards",
+     "dismissal": "not out",
+     "runs": 25,
+     "balls": 11,
+     "dots": 2,
+     "fours": 1,
+     "sixes": 2,
+     "strike_rate": 227.3
+    },
+    {
+     "name": "BJ Dwarshuis",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 2,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 50.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "LA Dawson",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 1,
+     "economy": 7.5,
+     "dots": 8,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "HT Crocombe",
+     "overs": "2.2",
+     "maidens": 0,
+     "runs": 20,
+     "wickets": 1,
+     "economy": 8.57,
+     "dots": 7,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "J Overton",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 44,
+     "wickets": 1,
+     "economy": 14.67,
+     "dots": 3,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "SM Curran",
+     "overs": "3.5",
+     "maidens": 0,
+     "runs": 37,
+     "wickets": 1,
+     "economy": 9.65,
+     "dots": 8,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "WG Jacks",
+     "overs": "2.4",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 2,
+     "economy": 10.88,
+     "dots": 4,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "AU Rashid",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 1,
+     "economy": 7.5,
+     "dots": 4,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 53,
+     "wickets": 2,
+     "run_rate": 8.83
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 83,
+     "wickets": 1,
+     "run_rate": 9.22
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "4.5",
+     "runs": 55,
+     "wickets": 4,
+     "run_rate": 11.38
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 3,
+     "player": "J Fraser-McGurk",
+     "over": "0.6",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 2,
+     "score": 53,
+     "player": "SB Harper",
+     "over": "5.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 95,
+     "player": "MR Marsh",
+     "over": "10.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 143,
+     "player": "TH David",
+     "over": "15.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 148,
+     "player": "L Shaw",
+     "over": "16.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 156,
+     "player": "JD Davies",
+     "over": "16.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 168,
+     "player": "Nikhil Chaudhary",
+     "over": "17.6",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 3,
+     "balls": 6,
+     "batters": [
+      "MR Marsh",
+      "J Fraser-McGurk"
+     ],
+     "contributions": {
+      "MR Marsh": 2,
+      "J Fraser-McGurk": 1
+     },
+     "ended_by": "J Fraser-McGurk (bowled)"
+    },
+    {
+     "wicket": 2,
+     "runs": 50,
+     "balls": 30,
+     "batters": [
+      "MR Marsh",
+      "SB Harper"
+     ],
+     "contributions": {
+      "MR Marsh": 16,
+      "SB Harper": 32
+     },
+     "ended_by": "SB Harper (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 42,
+     "balls": 30,
+     "batters": [
+      "MR Marsh",
+      "Nikhil Chaudhary"
+     ],
+     "contributions": {
+      "MR Marsh": 19,
+      "Nikhil Chaudhary": 23
+     },
+     "ended_by": "MR Marsh (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 48,
+     "balls": 29,
+     "batters": [
+      "Nikhil Chaudhary",
+      "TH David"
+     ],
+     "contributions": {
+      "Nikhil Chaudhary": 27,
+      "TH David": 20
+     },
+     "ended_by": "TH David (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 5,
+     "balls": 3,
+     "batters": [
+      "L Shaw",
+      "Nikhil Chaudhary"
+     ],
+     "contributions": {
+      "L Shaw": 5,
+      "Nikhil Chaudhary": 0
+     },
+     "ended_by": "L Shaw (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 8,
+     "balls": 4,
+     "batters": [
+      "JD Davies",
+      "Nikhil Chaudhary"
+     ],
+     "contributions": {
+      "JD Davies": 1,
+      "Nikhil Chaudhary": 7
+     },
+     "ended_by": "JD Davies (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 12,
+     "balls": 6,
+     "batters": [
+      "Nikhil Chaudhary",
+      "J Edwards"
+     ],
+     "contributions": {
+      "Nikhil Chaudhary": 9,
+      "J Edwards": 3
+     },
+     "ended_by": "Nikhil Chaudhary (caught)"
+    },
+    {
+     "wicket": 8,
+     "runs": 23,
+     "balls": 11,
+     "batters": [
+      "J Edwards",
+      "BJ Dwarshuis"
+     ],
+     "contributions": {
+      "J Edwards": 22,
+      "BJ Dwarshuis": 1
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "LA Dawson",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HT Crocombe",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LA Dawson",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 21,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Overton",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SM Curran",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 11,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "HT Crocombe",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "WG Jacks",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AU Rashid",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LA Dawson",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AU Rashid",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 9,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "SM Curran",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AU Rashid",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Overton",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LA Dawson",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SM Curran",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 8,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "AU Rashid",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 12,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "WG Jacks",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 12,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "J Overton",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HT Crocombe",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 14,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SM Curran",
+     "legal_balls": 5
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "Nikhil Chaudhary",
+    "runs": 66,
+    "balls": 38,
+    "strike_rate": 173.7
+   },
+   {
+    "name": "HC Brook",
+    "runs": 65,
+    "balls": 28,
+    "strike_rate": 232.1
+   },
+   {
+    "name": "T Banton",
+    "runs": 39,
+    "balls": 22,
+    "strike_rate": 177.3
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "Nikhil Chaudhary",
+    "figures": "2/21",
+    "overs": "4.0",
+    "economy": 5.25
+   },
+   {
+    "name": "J Edwards",
+    "figures": "2/27",
+    "overs": "3.0",
+    "economy": 9.0
+   },
+   {
+    "name": "WG Jacks",
+    "figures": "2/29",
+    "overs": "2.4",
+    "economy": 10.88
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "England",
+   "type": "big_over",
+   "over": 4,
+   "detail": "Over 4 (RP Meredith) went for 24 runs"
+  },
+  {
+   "innings": 1,
+   "team": "England",
+   "type": "big_over",
+   "over": 8,
+   "detail": "Over 8 (A Zampa) went for 20 runs"
+  },
+  {
+   "innings": 1,
+   "team": "England",
+   "type": "wicket_burst",
+   "over": 20,
+   "detail": "2 wickets fell in over 20 (bowled by J Edwards, 1 credited to J Edwards)"
+  },
+  {
+   "innings": 2,
+   "team": "Australia",
+   "type": "big_over",
+   "over": 4,
+   "detail": "Over 4 (J Overton) went for 21 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Australia",
+   "type": "required_rate",
+   "over": 6,
+   "detail": "After 6 overs: 53 scored, needed 135 from 14 overs (RRR 9.64)"
+  },
+  {
+   "innings": 2,
+   "team": "Australia",
+   "type": "required_rate",
+   "over": 10,
+   "detail": "After 10 overs: 86 scored, needed 102 from 10 overs (RRR 10.2)"
+  },
+  {
+   "innings": 2,
+   "team": "Australia",
+   "type": "required_rate",
+   "over": 15,
+   "detail": "After 15 overs: 136 scored, needed 52 from 5 overs (RRR 10.4)"
+  },
+  {
+   "innings": 2,
+   "team": "Australia",
+   "type": "wicket_burst",
+   "over": 17,
+   "detail": "2 wickets fell in over 17 (bowled by WG Jacks, 2 credited to WG Jacks)"
+  }
+ ],
+ "checks": []
+}

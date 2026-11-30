@@ -1,0 +1,1323 @@
+{
+ "match": {
+  "teams": [
+   "United Arab Emirates",
+   "Nepal"
+  ],
+  "dates": [
+   "2026-11-22"
+  ],
+  "venue": "University of Doha for Science and Technology",
+  "city": "Doha",
+  "event": "Asia Cup Rising Stars (50 Overs)",
+  "match_number": 7,
+  "match_type": "ODI",
+  "overs": 50,
+  "toss": {
+   "decision": "field",
+   "winner": "Nepal"
+  },
+  "player_of_match": [
+   "S Lamichhane"
+  ],
+  "result": "Nepal won by 6 wickets"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "United Arab Emirates",
+   "batting_team": "United Arab Emirates",
+   "bowling_team": "Nepal",
+   "super_over": false,
+   "total": 121,
+   "wickets": 10,
+   "overs": "39.5",
+   "run_rate": 3.04,
+   "target": null,
+   "extras": {
+    "wides": 7
+   },
+   "batting": [
+    {
+     "name": "A Sharma",
+     "dismissal": "c Lokesh Bam b Rashid Khan",
+     "runs": 8,
+     "balls": 7,
+     "dots": 5,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 114.3
+    },
+    {
+     "name": "Ansh Tandon",
+     "dismissal": "run out (Rashid Khan)",
+     "runs": 1,
+     "balls": 1,
+     "dots": 0,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "Harpreet Singh",
+     "dismissal": "c Arjun Kumal b S Lamichhane",
+     "runs": 32,
+     "balls": 48,
+     "dots": 29,
+     "fours": 4,
+     "sixes": 0,
+     "strike_rate": 66.7
+    },
+    {
+     "name": "Muhammad Shahdad",
+     "dismissal": "c NK Yadav b K Bhurtel",
+     "runs": 40,
+     "balls": 70,
+     "dots": 46,
+     "fours": 5,
+     "sixes": 0,
+     "strike_rate": 57.1
+    },
+    {
+     "name": "Aftab Alam",
+     "dismissal": "c D Khanal b S Lamichhane",
+     "runs": 4,
+     "balls": 19,
+     "dots": 15,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 21.1
+    },
+    {
+     "name": "Basil Hameed",
+     "dismissal": "c LN Rajbanshi b K Bhurtel",
+     "runs": 2,
+     "balls": 19,
+     "dots": 17,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 10.5
+    },
+    {
+     "name": "Ethan D'Souza",
+     "dismissal": "c Lokesh Bam b S Lamichhane",
+     "runs": 6,
+     "balls": 8,
+     "dots": 7,
+     "fours": 0,
+     "sixes": 1,
+     "strike_rate": 75.0
+    },
+    {
+     "name": "Noorullah Ayobi",
+     "dismissal": "c Rashid Khan b K Bhurtel",
+     "runs": 12,
+     "balls": 24,
+     "dots": 18,
+     "fours": 0,
+     "sixes": 1,
+     "strike_rate": 50.0
+    },
+    {
+     "name": "U Suri",
+     "dismissal": "c Arjun Kumal b LN Rajbanshi",
+     "runs": 8,
+     "balls": 24,
+     "dots": 17,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 33.3
+    },
+    {
+     "name": "Ibrar Ahmad",
+     "dismissal": "b NK Yadav",
+     "runs": 1,
+     "balls": 13,
+     "dots": 12,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 7.7
+    },
+    {
+     "name": "Muhammad Mohsin",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 6,
+     "dots": 6,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "NK Yadav",
+     "overs": "4.5",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 1,
+     "economy": 5.79,
+     "dots": 20,
+     "wides": 4,
+     "noballs": 0
+    },
+    {
+     "name": "Rashid Khan",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 1,
+     "economy": 3.25,
+     "dots": 19,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "LN Rajbanshi",
+     "overs": "8.0",
+     "maidens": 1,
+     "runs": 27,
+     "wickets": 1,
+     "economy": 3.38,
+     "dots": 31,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "P Sarraf",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "economy": 3.75,
+     "dots": 15,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "S Lamichhane",
+     "overs": "10.0",
+     "maidens": 3,
+     "runs": 11,
+     "wickets": 3,
+     "economy": 1.1,
+     "dots": 49,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Basir Ahamad",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "economy": 3.0,
+     "dots": 16,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "K Bhurtel",
+     "overs": "5.0",
+     "maidens": 2,
+     "runs": 15,
+     "wickets": 3,
+     "economy": 3.0,
+     "dots": 22,
+     "wides": 1,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-10",
+     "overs_bowled": "10.0",
+     "runs": 47,
+     "wickets": 2,
+     "run_rate": 4.7
+    },
+    {
+     "phase": "Middle",
+     "overs": "11-40",
+     "overs_bowled": "29.5",
+     "runs": 74,
+     "wickets": 8,
+     "run_rate": 2.48
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 11,
+     "player": "A Sharma",
+     "over": "1.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 11,
+     "player": "Ansh Tandon",
+     "over": "1.5",
+     "kind": "run out"
+    },
+    {
+     "wicket": 3,
+     "score": 74,
+     "player": "Harpreet Singh",
+     "over": "16.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 84,
+     "player": "Aftab Alam",
+     "over": "22.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 92,
+     "player": "Basil Hameed",
+     "over": "26.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 99,
+     "player": "Muhammad Shahdad",
+     "over": "28.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 99,
+     "player": "Ethan D'Souza",
+     "over": "29.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 8,
+     "score": 119,
+     "player": "Noorullah Ayobi",
+     "over": "35.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 9,
+     "score": 121,
+     "player": "U Suri",
+     "over": "36.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 10,
+     "score": 121,
+     "player": "Ibrar Ahmad",
+     "over": "39.5",
+     "kind": "bowled"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 11,
+     "balls": 8,
+     "batters": [
+      "A Sharma",
+      "Ansh Tandon"
+     ],
+     "contributions": {
+      "A Sharma": 8,
+      "Ansh Tandon": 1
+     },
+     "ended_by": "A Sharma (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 0,
+     "balls": 3,
+     "batters": [
+      "Harpreet Singh",
+      "Ansh Tandon"
+     ],
+     "contributions": {
+      "Harpreet Singh": 0,
+      "Ansh Tandon": 0
+     },
+     "ended_by": "Ansh Tandon (run out)"
+    },
+    {
+     "wicket": 3,
+     "runs": 63,
+     "balls": 89,
+     "batters": [
+      "Harpreet Singh",
+      "Muhammad Shahdad"
+     ],
+     "contributions": {
+      "Harpreet Singh": 32,
+      "Muhammad Shahdad": 27
+     },
+     "ended_by": "Harpreet Singh (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 10,
+     "balls": 34,
+     "batters": [
+      "Aftab Alam",
+      "Muhammad Shahdad"
+     ],
+     "contributions": {
+      "Aftab Alam": 4,
+      "Muhammad Shahdad": 6
+     },
+     "ended_by": "Aftab Alam (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 8,
+     "balls": 27,
+     "batters": [
+      "Basil Hameed",
+      "Muhammad Shahdad"
+     ],
+     "contributions": {
+      "Basil Hameed": 2,
+      "Muhammad Shahdad": 6
+     },
+     "ended_by": "Basil Hameed (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 7,
+     "balls": 9,
+     "batters": [
+      "Ethan D'Souza",
+      "Muhammad Shahdad"
+     ],
+     "contributions": {
+      "Ethan D'Souza": 6,
+      "Muhammad Shahdad": 1
+     },
+     "ended_by": "Muhammad Shahdad (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 0,
+     "balls": 6,
+     "batters": [
+      "Noorullah Ayobi",
+      "Ethan D'Souza"
+     ],
+     "contributions": {
+      "Noorullah Ayobi": 0,
+      "Ethan D'Souza": 0
+     },
+     "ended_by": "Ethan D'Souza (caught)"
+    },
+    {
+     "wicket": 8,
+     "runs": 20,
+     "balls": 40,
+     "batters": [
+      "U Suri",
+      "Noorullah Ayobi"
+     ],
+     "contributions": {
+      "U Suri": 7,
+      "Noorullah Ayobi": 12
+     },
+     "ended_by": "Noorullah Ayobi (caught)"
+    },
+    {
+     "wicket": 9,
+     "runs": 2,
+     "balls": 6,
+     "batters": [
+      "U Suri",
+      "Ibrar Ahmad"
+     ],
+     "contributions": {
+      "U Suri": 1,
+      "Ibrar Ahmad": 1
+     },
+     "ended_by": "U Suri (caught)"
+    },
+    {
+     "wicket": 10,
+     "runs": 0,
+     "balls": 17,
+     "batters": [
+      "Ibrar Ahmad",
+      "Muhammad Mohsin"
+     ],
+     "contributions": {
+      "Ibrar Ahmad": 0,
+      "Muhammad Mohsin": 0
+     },
+     "ended_by": "Ibrar Ahmad (bowled)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NK Yadav",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 2,
+     "wickets": 2,
+     "bowler_wickets": 1,
+     "bowler": "Rashid Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NK Yadav",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Rashid Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NK Yadav",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Rashid Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LN Rajbanshi",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Rashid Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LN Rajbanshi",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NK Yadav",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LN Rajbanshi",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "P Sarraf",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LN Rajbanshi",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "P Sarraf",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Lamichhane",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "P Sarraf",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "S Lamichhane",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "P Sarraf",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Lamichhane",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Basir Ahamad",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Lamichhane",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Basir Ahamad",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "S Lamichhane",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Basir Ahamad",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Lamichhane",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LN Rajbanshi",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "K Bhurtel",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LN Rajbanshi",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "K Bhurtel",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "S Lamichhane",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "K Bhurtel",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Lamichhane",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "K Bhurtel",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Lamichhane",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Basir Ahamad",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "K Bhurtel",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "LN Rajbanshi",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Lamichhane",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LN Rajbanshi",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "NK Yadav",
+     "legal_balls": 5
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "Nepal",
+   "batting_team": "Nepal",
+   "bowling_team": "United Arab Emirates",
+   "super_over": false,
+   "total": 123,
+   "wickets": 4,
+   "overs": "22.0",
+   "run_rate": 5.59,
+   "target": 122,
+   "extras": {
+    "noballs": 2,
+    "wides": 3,
+    "legbyes": 2
+   },
+   "batting": [
+    {
+     "name": "Arjun Kumal",
+     "dismissal": "c Aftab Alam b Muhammad Mohsin",
+     "runs": 5,
+     "balls": 10,
+     "dots": 8,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 50.0
+    },
+    {
+     "name": "K Bhurtel",
+     "dismissal": "c Ethan D'Souza b Ansh Tandon",
+     "runs": 57,
+     "balls": 56,
+     "dots": 25,
+     "fours": 6,
+     "sixes": 1,
+     "strike_rate": 101.8
+    },
+    {
+     "name": "D Khanal",
+     "dismissal": "c Aftab Alam b Muhammad Mohsin",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "Mayan Yadav",
+     "dismissal": "c Noorullah Ayobi b U Suri",
+     "runs": 27,
+     "balls": 28,
+     "dots": 19,
+     "fours": 4,
+     "sixes": 1,
+     "strike_rate": 96.4
+    },
+    {
+     "name": "Basir Ahamad",
+     "dismissal": "not out",
+     "runs": 18,
+     "balls": 31,
+     "dots": 17,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 58.1
+    },
+    {
+     "name": "P Sarraf",
+     "dismissal": "not out",
+     "runs": 9,
+     "balls": 8,
+     "dots": 5,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 112.5
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Ibrar Ahmad",
+     "overs": "5.0",
+     "maidens": 0,
+     "runs": 33,
+     "wickets": 0,
+     "economy": 6.6,
+     "dots": 20,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Muhammad Mohsin",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 2,
+     "economy": 7.0,
+     "dots": 15,
+     "wides": 2,
+     "noballs": 2
+    },
+    {
+     "name": "Noorullah Ayobi",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 5,
+     "wickets": 0,
+     "economy": 5.0,
+     "dots": 3,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "U Suri",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 1,
+     "economy": 4.5,
+     "dots": 11,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Muhammad Shahdad",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "economy": 4.5,
+     "dots": 5,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Basil Hameed",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 0,
+     "economy": 4.75,
+     "dots": 12,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Ansh Tandon",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 1,
+     "economy": 4.5,
+     "dots": 7,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-10",
+     "overs_bowled": "10.0",
+     "runs": 66,
+     "wickets": 2,
+     "run_rate": 6.6
+    },
+    {
+     "phase": "Middle",
+     "overs": "11-40",
+     "overs_bowled": "12.0",
+     "runs": 57,
+     "wickets": 2,
+     "run_rate": 4.75
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 8,
+     "player": "Arjun Kumal",
+     "over": "1.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 8,
+     "player": "D Khanal",
+     "over": "1.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 69,
+     "player": "Mayan Yadav",
+     "over": "10.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 112,
+     "player": "K Bhurtel",
+     "over": "20.2",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 8,
+     "balls": 11,
+     "batters": [
+      "Arjun Kumal",
+      "K Bhurtel"
+     ],
+     "contributions": {
+      "Arjun Kumal": 5,
+      "K Bhurtel": 2
+     },
+     "ended_by": "Arjun Kumal (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 0,
+     "balls": 1,
+     "batters": [
+      "D Khanal",
+      "K Bhurtel"
+     ],
+     "contributions": {
+      "D Khanal": 0,
+      "K Bhurtel": 0
+     },
+     "ended_by": "D Khanal (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 61,
+     "balls": 52,
+     "batters": [
+      "K Bhurtel",
+      "Mayan Yadav"
+     ],
+     "contributions": {
+      "K Bhurtel": 30,
+      "Mayan Yadav": 27
+     },
+     "ended_by": "Mayan Yadav (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 43,
+     "balls": 58,
+     "batters": [
+      "Basir Ahamad",
+      "K Bhurtel"
+     ],
+     "contributions": {
+      "Basir Ahamad": 16,
+      "K Bhurtel": 25
+     },
+     "ended_by": "K Bhurtel (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 11,
+     "balls": 10,
+     "batters": [
+      "P Sarraf",
+      "Basir Ahamad"
+     ],
+     "contributions": {
+      "P Sarraf": 9,
+      "Basir Ahamad": 2
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ibrar Ahmad",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 6,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "Muhammad Mohsin",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ibrar Ahmad",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Muhammad Mohsin",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ibrar Ahmad",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Muhammad Mohsin",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ibrar Ahmad",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Muhammad Mohsin",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ibrar Ahmad",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Noorullah Ayobi",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "U Suri",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Muhammad Shahdad",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "U Suri",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Muhammad Shahdad",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "U Suri",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Basil Hameed",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "U Suri",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Basil Hameed",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ansh Tandon",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Basil Hameed",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Ansh Tandon",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Basil Hameed",
+     "legal_balls": 6
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "K Bhurtel",
+    "runs": 57,
+    "balls": 56,
+    "strike_rate": 101.8
+   },
+   {
+    "name": "Muhammad Shahdad",
+    "runs": 40,
+    "balls": 70,
+    "strike_rate": 57.1
+   },
+   {
+    "name": "Harpreet Singh",
+    "runs": 32,
+    "balls": 48,
+    "strike_rate": 66.7
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "S Lamichhane",
+    "figures": "3/11",
+    "overs": "10.0",
+    "economy": 1.1
+   },
+   {
+    "name": "K Bhurtel",
+    "figures": "3/15",
+    "overs": "5.0",
+    "economy": 3.0
+   },
+   {
+    "name": "Muhammad Mohsin",
+    "figures": "2/28",
+    "overs": "4.0",
+    "economy": 7.0
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "United Arab Emirates",
+   "type": "wicket_burst",
+   "over": 2,
+   "detail": "2 wickets fell in over 2 (bowled by Rashid Khan, 1 credited to Rashid Khan)"
+  },
+  {
+   "innings": 2,
+   "team": "Nepal",
+   "type": "wicket_burst",
+   "over": 2,
+   "detail": "2 wickets fell in over 2 (bowled by Muhammad Mohsin, 2 credited to Muhammad Mohsin)"
+  },
+  {
+   "innings": 2,
+   "team": "Nepal",
+   "type": "required_rate",
+   "over": 6,
+   "detail": "After 6 overs: 39 scored, needed 83 from 44 overs (RRR 1.89)"
+  },
+  {
+   "innings": 2,
+   "team": "Nepal",
+   "type": "required_rate",
+   "over": 10,
+   "detail": "After 10 overs: 66 scored, needed 56 from 40 overs (RRR 1.4)"
+  },
+  {
+   "innings": 2,
+   "team": "Nepal",
+   "type": "required_rate",
+   "over": 15,
+   "detail": "After 15 overs: 87 scored, needed 35 from 35 overs (RRR 1.0)"
+  }
+ ],
+ "checks": []
+}

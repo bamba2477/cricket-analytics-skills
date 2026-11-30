@@ -1,0 +1,1830 @@
+{
+ "match": {
+  "teams": [
+   "England",
+   "Australia"
+  ],
+  "dates": [
+   "2026-11-18"
+  ],
+  "venue": "Bellerive Oval, Hobart",
+  "city": "Hobart",
+  "event": "England tour of Australia",
+  "match_number": 3,
+  "match_type": "ODI",
+  "overs": 50,
+  "toss": {
+   "decision": "bat",
+   "winner": "England"
+  },
+  "player_of_match": [
+   "BM Duckett"
+  ],
+  "result": "England won by 97 runs"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "England",
+   "batting_team": "England",
+   "bowling_team": "Australia",
+   "super_over": false,
+   "total": 328,
+   "wickets": 10,
+   "overs": "48.3",
+   "run_rate": 6.76,
+   "target": null,
+   "extras": {
+    "legbyes": 3,
+    "wides": 7,
+    "noballs": 1,
+    "byes": 1
+   },
+   "batting": [
+    {
+     "name": "T Banton",
+     "dismissal": "c MR Marsh b J Edwards",
+     "runs": 44,
+     "balls": 35,
+     "dots": 20,
+     "fours": 9,
+     "sixes": 0,
+     "strike_rate": 125.7
+    },
+    {
+     "name": "BM Duckett",
+     "dismissal": "c JP Inglis b MT Renshaw",
+     "runs": 133,
+     "balls": 115,
+     "dots": 49,
+     "fours": 15,
+     "sixes": 3,
+     "strike_rate": 115.7
+    },
+    {
+     "name": "JE Root",
+     "dismissal": "b MT Renshaw",
+     "runs": 12,
+     "balls": 15,
+     "dots": 9,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 80.0
+    },
+    {
+     "name": "HC Brook",
+     "dismissal": "c M Beardman b C Connolly",
+     "runs": 17,
+     "balls": 23,
+     "dots": 12,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 73.9
+    },
+    {
+     "name": "JM Cox",
+     "dismissal": "st JP Inglis b MT Renshaw",
+     "runs": 12,
+     "balls": 23,
+     "dots": 11,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 52.2
+    },
+    {
+     "name": "JC Archer",
+     "dismissal": "c J Edwards b TM Head",
+     "runs": 7,
+     "balls": 7,
+     "dots": 3,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "WG Jacks",
+     "dismissal": "c M Beardman b J Edwards",
+     "runs": 59,
+     "balls": 48,
+     "dots": 13,
+     "fours": 4,
+     "sixes": 1,
+     "strike_rate": 122.9
+    },
+    {
+     "name": "SM Curran",
+     "dismissal": "c L Scott b J Edwards",
+     "runs": 19,
+     "balls": 16,
+     "dots": 4,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 118.8
+    },
+    {
+     "name": "AAP Atkinson",
+     "dismissal": "b XC Bartlett",
+     "runs": 10,
+     "balls": 6,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 1,
+     "strike_rate": 166.7
+    },
+    {
+     "name": "LA Dawson",
+     "dismissal": "c C Green b J Edwards",
+     "runs": 3,
+     "balls": 3,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "S Baker",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "XC Bartlett",
+     "overs": "7.0",
+     "maidens": 0,
+     "runs": 66,
+     "wickets": 1,
+     "economy": 9.43,
+     "dots": 17,
+     "wides": 3,
+     "noballs": 0
+    },
+    {
+     "name": "SH Johnson",
+     "overs": "6.0",
+     "maidens": 0,
+     "runs": 45,
+     "wickets": 0,
+     "economy": 7.5,
+     "dots": 18,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "M Beardman",
+     "overs": "8.0",
+     "maidens": 0,
+     "runs": 54,
+     "wickets": 0,
+     "economy": 6.75,
+     "dots": 21,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "J Edwards",
+     "overs": "5.3",
+     "maidens": 0,
+     "runs": 31,
+     "wickets": 4,
+     "economy": 5.64,
+     "dots": 15,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "MT Renshaw",
+     "overs": "10.0",
+     "maidens": 0,
+     "runs": 51,
+     "wickets": 3,
+     "economy": 5.1,
+     "dots": 25,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "C Connolly",
+     "overs": "8.0",
+     "maidens": 0,
+     "runs": 44,
+     "wickets": 1,
+     "economy": 5.5,
+     "dots": 21,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "TM Head",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 33,
+     "wickets": 1,
+     "economy": 8.25,
+     "dots": 7,
+     "wides": 0,
+     "noballs": 1
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-10",
+     "overs_bowled": "10.0",
+     "runs": 79,
+     "wickets": 1,
+     "run_rate": 7.9
+    },
+    {
+     "phase": "Middle",
+     "overs": "11-40",
+     "overs_bowled": "30.0",
+     "runs": 179,
+     "wickets": 5,
+     "run_rate": 5.97
+    },
+    {
+     "phase": "Death",
+     "overs": "41-50",
+     "overs_bowled": "8.3",
+     "runs": 70,
+     "wickets": 4,
+     "run_rate": 8.24
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 74,
+     "player": "T Banton",
+     "over": "8.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 112,
+     "player": "JE Root",
+     "over": "14.4",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 3,
+     "score": 146,
+     "player": "HC Brook",
+     "over": "22.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 172,
+     "player": "JM Cox",
+     "over": "28.6",
+     "kind": "stumped"
+    },
+    {
+     "wicket": 5,
+     "score": 195,
+     "player": "JC Archer",
+     "over": "32.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 251,
+     "player": "BM Duckett",
+     "over": "38.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 292,
+     "player": "SM Curran",
+     "over": "44.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 8,
+     "score": 307,
+     "player": "AAP Atkinson",
+     "over": "45.6",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 9,
+     "score": 312,
+     "player": "LA Dawson",
+     "over": "46.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 10,
+     "score": 328,
+     "player": "WG Jacks",
+     "over": "48.3",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 74,
+     "balls": 52,
+     "batters": [
+      "T Banton",
+      "BM Duckett"
+     ],
+     "contributions": {
+      "T Banton": 44,
+      "BM Duckett": 25
+     },
+     "ended_by": "T Banton (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 38,
+     "balls": 36,
+     "batters": [
+      "JE Root",
+      "BM Duckett"
+     ],
+     "contributions": {
+      "JE Root": 12,
+      "BM Duckett": 26
+     },
+     "ended_by": "JE Root (bowled)"
+    },
+    {
+     "wicket": 3,
+     "runs": 34,
+     "balls": 46,
+     "batters": [
+      "HC Brook",
+      "BM Duckett"
+     ],
+     "contributions": {
+      "HC Brook": 17,
+      "BM Duckett": 17
+     },
+     "ended_by": "HC Brook (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 26,
+     "balls": 40,
+     "batters": [
+      "JM Cox",
+      "BM Duckett"
+     ],
+     "contributions": {
+      "JM Cox": 12,
+      "BM Duckett": 14
+     },
+     "ended_by": "JM Cox (stumped)"
+    },
+    {
+     "wicket": 5,
+     "runs": 23,
+     "balls": 19,
+     "batters": [
+      "BM Duckett",
+      "JC Archer"
+     ],
+     "contributions": {
+      "BM Duckett": 15,
+      "JC Archer": 7
+     },
+     "ended_by": "JC Archer (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 56,
+     "balls": 41,
+     "batters": [
+      "WG Jacks",
+      "BM Duckett"
+     ],
+     "contributions": {
+      "WG Jacks": 19,
+      "BM Duckett": 36
+     },
+     "ended_by": "BM Duckett (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 41,
+     "balls": 34,
+     "batters": [
+      "WG Jacks",
+      "SM Curran"
+     ],
+     "contributions": {
+      "WG Jacks": 20,
+      "SM Curran": 19
+     },
+     "ended_by": "SM Curran (caught)"
+    },
+    {
+     "wicket": 8,
+     "runs": 15,
+     "balls": 8,
+     "batters": [
+      "AAP Atkinson",
+      "WG Jacks"
+     ],
+     "contributions": {
+      "AAP Atkinson": 10,
+      "WG Jacks": 3
+     },
+     "ended_by": "AAP Atkinson (bowled)"
+    },
+    {
+     "wicket": 9,
+     "runs": 5,
+     "balls": 5,
+     "batters": [
+      "WG Jacks",
+      "LA Dawson"
+     ],
+     "contributions": {
+      "WG Jacks": 2,
+      "LA Dawson": 3
+     },
+     "ended_by": "LA Dawson (caught)"
+    },
+    {
+     "wicket": 10,
+     "runs": 16,
+     "balls": 10,
+     "batters": [
+      "S Baker",
+      "WG Jacks"
+     ],
+     "contributions": {
+      "S Baker": 0,
+      "WG Jacks": 15
+     },
+     "ended_by": "WG Jacks (caught)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "XC Bartlett",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SH Johnson",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "XC Bartlett",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SH Johnson",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "XC Bartlett",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 17,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SH Johnson",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Beardman",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 15,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "XC Bartlett",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "J Edwards",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Beardman",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Edwards",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Beardman",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MT Renshaw",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "C Connolly",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "MT Renshaw",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Beardman",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MT Renshaw",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Beardman",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MT Renshaw",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SH Johnson",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MT Renshaw",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SH Johnson",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "C Connolly",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SH Johnson",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "C Connolly",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TM Head",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MT Renshaw",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "C Connolly",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "MT Renshaw",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "C Connolly",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MT Renshaw",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "C Connolly",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "TM Head",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "C Connolly",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TM Head",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Beardman",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 17,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TM Head",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Beardman",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 12,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "MT Renshaw",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Beardman",
+     "legal_balls": 6
+    },
+    {
+     "over": 41,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MT Renshaw",
+     "legal_balls": 6
+    },
+    {
+     "over": 42,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "C Connolly",
+     "legal_balls": 6
+    },
+    {
+     "over": 43,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Edwards",
+     "legal_balls": 6
+    },
+    {
+     "over": 44,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "XC Bartlett",
+     "legal_balls": 6
+    },
+    {
+     "over": 45,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "J Edwards",
+     "legal_balls": 6
+    },
+    {
+     "over": 46,
+     "runs": 12,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "XC Bartlett",
+     "legal_balls": 6
+    },
+    {
+     "over": 47,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "J Edwards",
+     "legal_balls": 6
+    },
+    {
+     "over": 48,
+     "runs": 14,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "XC Bartlett",
+     "legal_balls": 6
+    },
+    {
+     "over": 49,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "J Edwards",
+     "legal_balls": 3
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "Australia",
+   "batting_team": "Australia",
+   "bowling_team": "England",
+   "super_over": false,
+   "total": 231,
+   "wickets": 10,
+   "overs": "46.5",
+   "run_rate": 4.93,
+   "target": 329,
+   "extras": {
+    "wides": 8
+   },
+   "batting": [
+    {
+     "name": "MR Marsh",
+     "dismissal": "c HC Brook b S Baker",
+     "runs": 1,
+     "balls": 5,
+     "dots": 4,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 20.0
+    },
+    {
+     "name": "TM Head",
+     "dismissal": "c JE Root b AAP Atkinson",
+     "runs": 4,
+     "balls": 3,
+     "dots": 2,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 133.3
+    },
+    {
+     "name": "MT Renshaw",
+     "dismissal": "c & b LA Dawson",
+     "runs": 55,
+     "balls": 70,
+     "dots": 37,
+     "fours": 6,
+     "sixes": 0,
+     "strike_rate": 78.6
+    },
+    {
+     "name": "JP Inglis",
+     "dismissal": "c JM Cox b S Baker",
+     "runs": 14,
+     "balls": 18,
+     "dots": 12,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 77.8
+    },
+    {
+     "name": "AT Carey",
+     "dismissal": "run out (BM Duckett, JM Cox)",
+     "runs": 37,
+     "balls": 53,
+     "dots": 26,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 69.8
+    },
+    {
+     "name": "C Green",
+     "dismissal": "retired hurt",
+     "runs": 3,
+     "balls": 11,
+     "dots": 8,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 27.3
+    },
+    {
+     "name": "C Connolly",
+     "dismissal": "b LA Dawson",
+     "runs": 29,
+     "balls": 25,
+     "dots": 9,
+     "fours": 2,
+     "sixes": 1,
+     "strike_rate": 116.0
+    },
+    {
+     "name": "J Edwards",
+     "dismissal": "c AAP Atkinson b LA Dawson",
+     "runs": 31,
+     "balls": 36,
+     "dots": 14,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 86.1
+    },
+    {
+     "name": "OJ Peake",
+     "dismissal": "c LA Dawson b S Baker",
+     "runs": 5,
+     "balls": 6,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 83.3
+    },
+    {
+     "name": "XC Bartlett",
+     "dismissal": "c HC Brook b S Baker",
+     "runs": 16,
+     "balls": 8,
+     "dots": 3,
+     "fours": 2,
+     "sixes": 1,
+     "strike_rate": 200.0
+    },
+    {
+     "name": "SH Johnson",
+     "dismissal": "c BM Duckett b HC Brook",
+     "runs": 15,
+     "balls": 17,
+     "dots": 8,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 88.2
+    },
+    {
+     "name": "M Beardman",
+     "dismissal": "not out",
+     "runs": 13,
+     "balls": 29,
+     "dots": 20,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 44.8
+    }
+   ],
+   "bowling": [
+    {
+     "name": "AAP Atkinson",
+     "overs": "10.0",
+     "maidens": 0,
+     "runs": 44,
+     "wickets": 1,
+     "economy": 4.4,
+     "dots": 37,
+     "wides": 3,
+     "noballs": 0
+    },
+    {
+     "name": "S Baker",
+     "overs": "10.0",
+     "maidens": 1,
+     "runs": 45,
+     "wickets": 4,
+     "economy": 4.5,
+     "dots": 39,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "WG Jacks",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 0,
+     "economy": 4.25,
+     "dots": 12,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "JC Archer",
+     "overs": "7.0",
+     "maidens": 0,
+     "runs": 41,
+     "wickets": 0,
+     "economy": 5.86,
+     "dots": 16,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "SM Curran",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "economy": 7.5,
+     "dots": 3,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "JE Root",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 20,
+     "wickets": 0,
+     "economy": 6.67,
+     "dots": 3,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "LA Dawson",
+     "overs": "10.0",
+     "maidens": 0,
+     "runs": 42,
+     "wickets": 3,
+     "economy": 4.2,
+     "dots": 32,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "HC Brook",
+     "overs": "0.5",
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 1,
+     "economy": 8.4,
+     "dots": 2,
+     "wides": 1,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-10",
+     "overs_bowled": "10.0",
+     "runs": 47,
+     "wickets": 3,
+     "run_rate": 4.7
+    },
+    {
+     "phase": "Middle",
+     "overs": "11-40",
+     "overs_bowled": "30.0",
+     "runs": 157,
+     "wickets": 6,
+     "run_rate": 5.23
+    },
+    {
+     "phase": "Death",
+     "overs": "41-50",
+     "overs_bowled": "6.5",
+     "runs": 27,
+     "wickets": 1,
+     "run_rate": 3.95
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 5,
+     "player": "TM Head",
+     "over": "0.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 5,
+     "player": "MR Marsh",
+     "over": "1.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 34,
+     "player": "JP Inglis",
+     "over": "7.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 108,
+     "player": "MT Renshaw",
+     "over": "23.2",
+     "kind": "caught and bowled"
+    },
+    {
+     "wicket": 5,
+     "score": 115,
+     "player": "AT Carey",
+     "over": "26.1",
+     "kind": "run out"
+    },
+    {
+     "wicket": 6,
+     "score": 162,
+     "player": "C Connolly",
+     "over": "33.6",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 7,
+     "score": 179,
+     "player": "OJ Peake",
+     "over": "36.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 8,
+     "score": 199,
+     "player": "XC Bartlett",
+     "over": "38.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 9,
+     "score": 203,
+     "player": "J Edwards",
+     "over": "39.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 10,
+     "score": 231,
+     "player": "SH Johnson",
+     "over": "46.5",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 5,
+     "balls": 4,
+     "batters": [
+      "MR Marsh",
+      "TM Head"
+     ],
+     "contributions": {
+      "MR Marsh": 1,
+      "TM Head": 4
+     },
+     "ended_by": "TM Head (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 0,
+     "balls": 6,
+     "batters": [
+      "MT Renshaw",
+      "MR Marsh"
+     ],
+     "contributions": {
+      "MT Renshaw": 0,
+      "MR Marsh": 0
+     },
+     "ended_by": "MR Marsh (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 29,
+     "balls": 35,
+     "batters": [
+      "JP Inglis",
+      "MT Renshaw"
+     ],
+     "contributions": {
+      "JP Inglis": 14,
+      "MT Renshaw": 14
+     },
+     "ended_by": "JP Inglis (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 74,
+     "balls": 95,
+     "batters": [
+      "AT Carey",
+      "MT Renshaw"
+     ],
+     "contributions": {
+      "AT Carey": 32,
+      "MT Renshaw": 41
+     },
+     "ended_by": "MT Renshaw (caught and bowled)"
+    },
+    {
+     "wicket": 5,
+     "runs": 7,
+     "balls": 17,
+     "batters": [
+      "C Green",
+      "AT Carey"
+     ],
+     "contributions": {
+      "C Green": 2,
+      "AT Carey": 5
+     },
+     "ended_by": "AT Carey (run out)"
+    },
+    {
+     "wicket": 6,
+     "runs": 4,
+     "balls": 5,
+     "batters": [
+      "C Connolly",
+      "C Green"
+     ],
+     "contributions": {
+      "C Connolly": 2,
+      "C Green": 1
+     },
+     "ended_by": "C Green (retired hurt)"
+    },
+    {
+     "wicket": 7,
+     "runs": 43,
+     "balls": 42,
+     "batters": [
+      "C Connolly",
+      "J Edwards"
+     ],
+     "contributions": {
+      "C Connolly": 27,
+      "J Edwards": 15
+     },
+     "ended_by": "C Connolly (bowled)"
+    },
+    {
+     "wicket": 8,
+     "runs": 17,
+     "balls": 16,
+     "batters": [
+      "J Edwards",
+      "OJ Peake"
+     ],
+     "contributions": {
+      "J Edwards": 12,
+      "OJ Peake": 5
+     },
+     "ended_by": "OJ Peake (caught)"
+    },
+    {
+     "wicket": 9,
+     "runs": 20,
+     "balls": 13,
+     "batters": [
+      "XC Bartlett",
+      "J Edwards"
+     ],
+     "contributions": {
+      "XC Bartlett": 16,
+      "J Edwards": 4
+     },
+     "ended_by": "XC Bartlett (caught)"
+    },
+    {
+     "wicket": 10,
+     "runs": 4,
+     "balls": 3,
+     "batters": [
+      "SH Johnson",
+      "J Edwards"
+     ],
+     "contributions": {
+      "SH Johnson": 4,
+      "J Edwards": 0
+     },
+     "ended_by": "J Edwards (caught)"
+    },
+    {
+     "wicket": 11,
+     "runs": 28,
+     "balls": 45,
+     "batters": [
+      "M Beardman",
+      "SH Johnson"
+     ],
+     "contributions": {
+      "M Beardman": 13,
+      "SH Johnson": 11
+     },
+     "ended_by": "SH Johnson (caught)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "AAP Atkinson",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "S Baker",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AAP Atkinson",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Baker",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AAP Atkinson",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Baker",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AAP Atkinson",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "S Baker",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AAP Atkinson",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Baker",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "WG Jacks",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JC Archer",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "WG Jacks",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JC Archer",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "WG Jacks",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JC Archer",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SM Curran",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JC Archer",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SM Curran",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JC Archer",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JE Root",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JC Archer",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AAP Atkinson",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "LA Dawson",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AAP Atkinson",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LA Dawson",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 0,
+     "bowler": "AAP Atkinson",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LA Dawson",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JE Root",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LA Dawson",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 16,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JC Archer",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LA Dawson",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "WG Jacks",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "LA Dawson",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JE Root",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LA Dawson",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 8,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "S Baker",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LA Dawson",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 10,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "S Baker",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "LA Dawson",
+     "legal_balls": 6
+    },
+    {
+     "over": 41,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Baker",
+     "legal_balls": 6
+    },
+    {
+     "over": 42,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LA Dawson",
+     "legal_balls": 6
+    },
+    {
+     "over": 43,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Baker",
+     "legal_balls": 6
+    },
+    {
+     "over": 44,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AAP Atkinson",
+     "legal_balls": 6
+    },
+    {
+     "over": 45,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Baker",
+     "legal_balls": 6
+    },
+    {
+     "over": 46,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AAP Atkinson",
+     "legal_balls": 6
+    },
+    {
+     "over": 47,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "HC Brook",
+     "legal_balls": 5
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "BM Duckett",
+    "runs": 133,
+    "balls": 115,
+    "strike_rate": 115.7
+   },
+   {
+    "name": "WG Jacks",
+    "runs": 59,
+    "balls": 48,
+    "strike_rate": 122.9
+   },
+   {
+    "name": "MT Renshaw",
+    "runs": 55,
+    "balls": 70,
+    "strike_rate": 78.6
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "J Edwards",
+    "figures": "4/31",
+    "overs": "5.3",
+    "economy": 5.64
+   },
+   {
+    "name": "S Baker",
+    "figures": "4/45",
+    "overs": "10.0",
+    "economy": 4.5
+   },
+   {
+    "name": "LA Dawson",
+    "figures": "3/42",
+    "overs": "10.0",
+    "economy": 4.2
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "England",
+   "type": "big_over",
+   "over": 6,
+   "detail": "Over 6 (SH Johnson) went for 17 runs"
+  },
+  {
+   "innings": 1,
+   "team": "England",
+   "type": "big_over",
+   "over": 37,
+   "detail": "Over 37 (TM Head) went for 17 runs"
+  },
+  {
+   "innings": 1,
+   "team": "England",
+   "type": "collapse",
+   "over": 45,
+   "detail": "3 wickets fell between overs 45 and 47"
+  },
+  {
+   "innings": 2,
+   "team": "Australia",
+   "type": "required_rate",
+   "over": 6,
+   "detail": "After 6 overs: 27 scored, needed 302 from 44 overs (RRR 6.86)"
+  },
+  {
+   "innings": 2,
+   "team": "Australia",
+   "type": "required_rate",
+   "over": 10,
+   "detail": "After 10 overs: 47 scored, needed 282 from 40 overs (RRR 7.05)"
+  },
+  {
+   "innings": 2,
+   "team": "Australia",
+   "type": "required_rate",
+   "over": 15,
+   "detail": "After 15 overs: 71 scored, needed 258 from 35 overs (RRR 7.37)"
+  },
+  {
+   "innings": 2,
+   "team": "Australia",
+   "type": "big_over",
+   "over": 31,
+   "detail": "Over 31 (JC Archer) went for 16 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Australia",
+   "type": "required_rate",
+   "over": 40,
+   "detail": "After 40 overs: 204 scored, needed 125 from 10 overs (RRR 12.5)"
+  }
+ ],
+ "checks": []
+}

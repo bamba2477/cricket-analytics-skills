@@ -1,0 +1,730 @@
+{
+ "match": {
+  "teams": [
+   "Melbourne Stars",
+   "Melbourne Renegades"
+  ],
+  "dates": [
+   "2026-11-22"
+  ],
+  "venue": "Junction Oval, Melbourne",
+  "city": "Melbourne",
+  "event": "Women's Big Bash League",
+  "match_number": 32,
+  "match_type": "T20",
+  "overs": 20,
+  "toss": {
+   "decision": "bat",
+   "winner": "Melbourne Stars"
+  },
+  "player_of_match": [],
+  "result": "No result"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "Melbourne Stars",
+   "batting_team": "Melbourne Stars",
+   "bowling_team": "Melbourne Renegades",
+   "super_over": false,
+   "total": 159,
+   "wickets": 7,
+   "overs": "20.0",
+   "run_rate": 7.95,
+   "target": null,
+   "extras": {
+    "wides": 7,
+    "legbyes": 1,
+    "noballs": 1
+   },
+   "batting": [
+    {
+     "name": "MM Lanning",
+     "dismissal": "c G Wareham b HK Matthews",
+     "runs": 44,
+     "balls": 29,
+     "dots": 11,
+     "fours": 8,
+     "sixes": 0,
+     "strike_rate": 151.7
+    },
+    {
+     "name": "AE Jones",
+     "dismissal": "c T Flintoff b TJ Vlaeminck",
+     "runs": 57,
+     "balls": 43,
+     "dots": 16,
+     "fours": 8,
+     "sixes": 0,
+     "strike_rate": 132.6
+    },
+    {
+     "name": "NE Stalenberg",
+     "dismissal": "c C Webb b G Wareham",
+     "runs": 24,
+     "balls": 25,
+     "dots": 8,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 96.0
+    },
+    {
+     "name": "DR Gibson",
+     "dismissal": "run out (T Flintoff, CL Tryon)",
+     "runs": 5,
+     "balls": 3,
+     "dots": 1,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 166.7
+    },
+    {
+     "name": "C Leeson",
+     "dismissal": "c G Wareham b TJ Vlaeminck",
+     "runs": 6,
+     "balls": 6,
+     "dots": 3,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "G Prestwidge",
+     "dismissal": "st N Faltum b HK Matthews",
+     "runs": 10,
+     "balls": 9,
+     "dots": 5,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 111.1
+    },
+    {
+     "name": "R McKenna",
+     "dismissal": "st N Faltum b G Wareham",
+     "runs": 3,
+     "balls": 5,
+     "dots": 3,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 60.0
+    },
+    {
+     "name": "Z Samuel",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "dots": 0,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 100.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "TJ Vlaeminck",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 45,
+     "wickets": 2,
+     "economy": 11.25,
+     "dots": 12,
+     "wides": 7,
+     "noballs": 1
+    },
+    {
+     "name": "S Molineux",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 0,
+     "economy": 4.75,
+     "dots": 12,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "G Wareham",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 2,
+     "economy": 6.0,
+     "dots": 9,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "MH Illingworth",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "economy": 15.0,
+     "dots": 1,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "CL Tryon",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 35,
+     "wickets": 0,
+     "economy": 8.75,
+     "dots": 4,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "HK Matthews",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 20,
+     "wickets": 2,
+     "economy": 6.67,
+     "dots": 8,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 57,
+     "wickets": 0,
+     "run_rate": 9.5
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 71,
+     "wickets": 3,
+     "run_rate": 7.89
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "5.0",
+     "runs": 31,
+     "wickets": 4,
+     "run_rate": 6.2
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 80,
+     "player": "MM Lanning",
+     "over": "8.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 112,
+     "player": "AE Jones",
+     "over": "13.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 128,
+     "player": "DR Gibson",
+     "over": "14.6",
+     "kind": "run out"
+    },
+    {
+     "wicket": 4,
+     "score": 137,
+     "player": "C Leeson",
+     "over": "16.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 151,
+     "player": "G Prestwidge",
+     "over": "18.1",
+     "kind": "stumped"
+    },
+    {
+     "wicket": 6,
+     "score": 158,
+     "player": "R McKenna",
+     "over": "19.4",
+     "kind": "stumped"
+    },
+    {
+     "wicket": 7,
+     "score": 159,
+     "player": "NE Stalenberg",
+     "over": "19.6",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 80,
+     "balls": 53,
+     "batters": [
+      "MM Lanning",
+      "AE Jones"
+     ],
+     "contributions": {
+      "MM Lanning": 44,
+      "AE Jones": 33
+     },
+     "ended_by": "MM Lanning (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 32,
+     "balls": 29,
+     "batters": [
+      "NE Stalenberg",
+      "AE Jones"
+     ],
+     "contributions": {
+      "NE Stalenberg": 7,
+      "AE Jones": 24
+     },
+     "ended_by": "AE Jones (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 16,
+     "balls": 8,
+     "batters": [
+      "DR Gibson",
+      "NE Stalenberg"
+     ],
+     "contributions": {
+      "DR Gibson": 5,
+      "NE Stalenberg": 10
+     },
+     "ended_by": "DR Gibson (run out)"
+    },
+    {
+     "wicket": 4,
+     "runs": 9,
+     "balls": 7,
+     "batters": [
+      "C Leeson",
+      "NE Stalenberg"
+     ],
+     "contributions": {
+      "C Leeson": 6,
+      "NE Stalenberg": 1
+     },
+     "ended_by": "C Leeson (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 14,
+     "balls": 12,
+     "batters": [
+      "G Prestwidge",
+      "NE Stalenberg"
+     ],
+     "contributions": {
+      "G Prestwidge": 10,
+      "NE Stalenberg": 2
+     },
+     "ended_by": "G Prestwidge (stumped)"
+    },
+    {
+     "wicket": 6,
+     "runs": 7,
+     "balls": 9,
+     "batters": [
+      "R McKenna",
+      "NE Stalenberg"
+     ],
+     "contributions": {
+      "R McKenna": 3,
+      "NE Stalenberg": 4
+     },
+     "ended_by": "R McKenna (stumped)"
+    },
+    {
+     "wicket": 7,
+     "runs": 1,
+     "balls": 2,
+     "batters": [
+      "Z Samuel",
+      "NE Stalenberg"
+     ],
+     "contributions": {
+      "Z Samuel": 1,
+      "NE Stalenberg": 0
+     },
+     "ended_by": "NE Stalenberg (caught)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Vlaeminck",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Molineux",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 21,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Vlaeminck",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Wareham",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 15,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MH Illingworth",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Molineux",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Wareham",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CL Tryon",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 10,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "HK Matthews",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CL Tryon",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Wareham",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 14,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CL Tryon",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HK Matthews",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 6,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "TJ Vlaeminck",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 11,
+     "wickets": 1,
+     "bowler_wickets": 0,
+     "bowler": "CL Tryon",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Molineux",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 10,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "TJ Vlaeminck",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Molineux",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "HK Matthews",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 6,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "G Wareham",
+     "legal_balls": 6
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "Melbourne Renegades",
+   "batting_team": "Melbourne Renegades",
+   "bowling_team": "Melbourne Stars",
+   "super_over": false,
+   "total": 28,
+   "wickets": 0,
+   "overs": "3.0",
+   "run_rate": 9.33,
+   "target": 160,
+   "extras": {
+    "wides": 6
+   },
+   "batting": [
+    {
+     "name": "T Flintoff",
+     "dismissal": "not out",
+     "runs": 14,
+     "balls": 9,
+     "dots": 4,
+     "fours": 1,
+     "sixes": 1,
+     "strike_rate": 155.6
+    },
+    {
+     "name": "HK Matthews",
+     "dismissal": "not out",
+     "runs": 8,
+     "balls": 9,
+     "dots": 4,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 88.9
+    }
+   ],
+   "bowling": [
+    {
+     "name": "S Day",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "economy": 12.0,
+     "dots": 2,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "R McKenna",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 0,
+     "economy": 4.0,
+     "dots": 4,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "CE Dean",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "economy": 12.0,
+     "dots": 2,
+     "wides": 5,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "3.0",
+     "runs": 28,
+     "wickets": 0,
+     "run_rate": 9.33
+    }
+   ],
+   "fall_of_wickets": [],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 28,
+     "balls": 18,
+     "batters": [
+      "T Flintoff",
+      "HK Matthews"
+     ],
+     "contributions": {
+      "T Flintoff": 14,
+      "HK Matthews": 8
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Day",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "R McKenna",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CE Dean",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "R McKenna",
+     "legal_balls": 0
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "AE Jones",
+    "runs": 57,
+    "balls": 43,
+    "strike_rate": 132.6
+   },
+   {
+    "name": "MM Lanning",
+    "runs": 44,
+    "balls": 29,
+    "strike_rate": 151.7
+   },
+   {
+    "name": "NE Stalenberg",
+    "runs": 24,
+    "balls": 25,
+    "strike_rate": 96.0
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "HK Matthews",
+    "figures": "2/20",
+    "overs": "3.0",
+    "economy": 6.67
+   },
+   {
+    "name": "G Wareham",
+    "figures": "2/24",
+    "overs": "4.0",
+    "economy": 6.0
+   },
+   {
+    "name": "TJ Vlaeminck",
+    "figures": "2/45",
+    "overs": "4.0",
+    "economy": 11.25
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "Melbourne Stars",
+   "type": "big_over",
+   "over": 3,
+   "detail": "Over 3 (TJ Vlaeminck) went for 21 runs"
+  },
+  {
+   "innings": 1,
+   "team": "Melbourne Stars",
+   "type": "big_over",
+   "over": 5,
+   "detail": "Over 5 (MH Illingworth) went for 15 runs"
+  },
+  {
+   "innings": 1,
+   "team": "Melbourne Stars",
+   "type": "wicket_burst",
+   "over": 20,
+   "detail": "2 wickets fell in over 20 (bowled by G Wareham, 2 credited to G Wareham)"
+  }
+ ],
+ "checks": []
+}

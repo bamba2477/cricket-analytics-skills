@@ -1,0 +1,935 @@
+{
+ "match": {
+  "teams": [
+   "Sydney Thunder",
+   "Hobart Hurricanes"
+  ],
+  "dates": [
+   "2026-11-21"
+  ],
+  "venue": "Bellerive Oval, Hobart",
+  "city": "Hobart",
+  "event": "Women's Big Bash League",
+  "match_number": 29,
+  "match_type": "T20",
+  "overs": 20,
+  "toss": {
+   "decision": "field",
+   "winner": "Hobart Hurricanes"
+  },
+  "player_of_match": [
+   "LCN Smith"
+  ],
+  "result": "Hobart Hurricanes won by 8 wickets"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "Sydney Thunder",
+   "batting_team": "Sydney Thunder",
+   "bowling_team": "Hobart Hurricanes",
+   "super_over": false,
+   "total": 150,
+   "wickets": 5,
+   "overs": "20.0",
+   "run_rate": 7.5,
+   "target": null,
+   "extras": {
+    "wides": 6,
+    "legbyes": 2
+   },
+   "batting": [
+    {
+     "name": "G Voll",
+     "dismissal": "b H Graham",
+     "runs": 9,
+     "balls": 14,
+     "dots": 7,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 64.3
+    },
+    {
+     "name": "P Litchfield",
+     "dismissal": "c & b LCN Smith",
+     "runs": 26,
+     "balls": 20,
+     "dots": 12,
+     "fours": 4,
+     "sixes": 1,
+     "strike_rate": 130.0
+    },
+    {
+     "name": "A Learoyd",
+     "dismissal": "c M Strano b LG Smith",
+     "runs": 18,
+     "balls": 18,
+     "dots": 7,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "HC Knight",
+     "dismissal": "lbw b LCN Smith",
+     "runs": 18,
+     "balls": 17,
+     "dots": 7,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 105.9
+    },
+    {
+     "name": "N de Klerk",
+     "dismissal": "not out",
+     "runs": 36,
+     "balls": 26,
+     "dots": 5,
+     "fours": 4,
+     "sixes": 0,
+     "strike_rate": 138.5
+    },
+    {
+     "name": "T Wilson",
+     "dismissal": "c NJ Carey b LCN Smith",
+     "runs": 29,
+     "balls": 21,
+     "dots": 5,
+     "fours": 4,
+     "sixes": 0,
+     "strike_rate": 138.1
+    },
+    {
+     "name": "L Harris",
+     "dismissal": "not out",
+     "runs": 6,
+     "balls": 4,
+     "dots": 1,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 150.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "M Strano",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 0,
+     "economy": 8.0,
+     "dots": 6,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "NJ Carey",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 0,
+     "economy": 6.5,
+     "dots": 10,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "CA Henry",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "economy": 12.0,
+     "dots": 3,
+     "wides": 3,
+     "noballs": 0
+    },
+    {
+     "name": "H Graham",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 1,
+     "economy": 7.5,
+     "dots": 5,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "LG Smith",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 1,
+     "economy": 8.33,
+     "dots": 9,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "H Silver-holmes",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "economy": 6.0,
+     "dots": 6,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "LCN Smith",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 3,
+     "economy": 6.33,
+     "dots": 5,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 42,
+     "wickets": 1,
+     "run_rate": 7.0
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 57,
+     "wickets": 3,
+     "run_rate": 6.33
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "5.0",
+     "runs": 51,
+     "wickets": 1,
+     "run_rate": 10.2
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 26,
+     "player": "G Voll",
+     "over": "3.6",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 2,
+     "score": 43,
+     "player": "P Litchfield",
+     "over": "6.3",
+     "kind": "caught and bowled"
+    },
+    {
+     "wicket": 3,
+     "score": 73,
+     "player": "A Learoyd",
+     "over": "10.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 82,
+     "player": "HC Knight",
+     "over": "12.1",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 5,
+     "score": 138,
+     "player": "T Wilson",
+     "over": "18.4",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 26,
+     "balls": 24,
+     "batters": [
+      "G Voll",
+      "P Litchfield"
+     ],
+     "contributions": {
+      "G Voll": 9,
+      "P Litchfield": 14
+     },
+     "ended_by": "G Voll (bowled)"
+    },
+    {
+     "wicket": 2,
+     "runs": 17,
+     "balls": 15,
+     "batters": [
+      "P Litchfield",
+      "A Learoyd"
+     ],
+     "contributions": {
+      "P Litchfield": 12,
+      "A Learoyd": 2
+     },
+     "ended_by": "P Litchfield (caught and bowled)"
+    },
+    {
+     "wicket": 3,
+     "runs": 30,
+     "balls": 26,
+     "batters": [
+      "HC Knight",
+      "A Learoyd"
+     ],
+     "contributions": {
+      "HC Knight": 13,
+      "A Learoyd": 16
+     },
+     "ended_by": "A Learoyd (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 9,
+     "balls": 8,
+     "batters": [
+      "N de Klerk",
+      "HC Knight"
+     ],
+     "contributions": {
+      "N de Klerk": 4,
+      "HC Knight": 5
+     },
+     "ended_by": "HC Knight (lbw)"
+    },
+    {
+     "wicket": 5,
+     "runs": 56,
+     "balls": 39,
+     "batters": [
+      "T Wilson",
+      "N de Klerk"
+     ],
+     "contributions": {
+      "T Wilson": 29,
+      "N de Klerk": 27
+     },
+     "ended_by": "T Wilson (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 12,
+     "balls": 8,
+     "batters": [
+      "L Harris",
+      "N de Klerk"
+     ],
+     "contributions": {
+      "L Harris": 6,
+      "N de Klerk": 5
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Strano",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NJ Carey",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CA Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "H Graham",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "H Silver-holmes",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "LCN Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "H Graham",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Strano",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NJ Carey",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 9,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "LG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "H Silver-holmes",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "LCN Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Strano",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "H Graham",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NJ Carey",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 16,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "H Graham",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 11,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "LCN Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NJ Carey",
+     "legal_balls": 6
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "Hobart Hurricanes",
+   "batting_team": "Hobart Hurricanes",
+   "bowling_team": "Sydney Thunder",
+   "super_over": false,
+   "total": 151,
+   "wickets": 2,
+   "overs": "15.1",
+   "run_rate": 9.96,
+   "target": 151,
+   "extras": {
+    "wides": 8,
+    "noballs": 1,
+    "legbyes": 1
+   },
+   "batting": [
+    {
+     "name": "L Lee",
+     "dismissal": "c JL Barsby b SL Bates",
+     "runs": 42,
+     "balls": 22,
+     "dots": 10,
+     "fours": 3,
+     "sixes": 4,
+     "strike_rate": 190.9
+    },
+    {
+     "name": "KM Pelle",
+     "dismissal": "c HC Knight b JL Barsby",
+     "runs": 18,
+     "balls": 18,
+     "dots": 8,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "R Trenaman",
+     "dismissal": "not out",
+     "runs": 55,
+     "balls": 33,
+     "dots": 12,
+     "fours": 11,
+     "sixes": 0,
+     "strike_rate": 166.7
+    },
+    {
+     "name": "NJ Carey",
+     "dismissal": "not out",
+     "runs": 26,
+     "balls": 19,
+     "dots": 4,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 136.8
+    }
+   ],
+   "bowling": [
+    {
+     "name": "G Voll",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 10,
+     "wickets": 0,
+     "economy": 5.0,
+     "dots": 5,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "LK Bell",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 35,
+     "wickets": 0,
+     "economy": 11.67,
+     "dots": 6,
+     "wides": 3,
+     "noballs": 0
+    },
+    {
+     "name": "SL Bates",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 46,
+     "wickets": 1,
+     "economy": 15.33,
+     "dots": 7,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "NM Hancock",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 20,
+     "wickets": 0,
+     "economy": 10.0,
+     "dots": 5,
+     "wides": 0,
+     "noballs": 1
+    },
+    {
+     "name": "N de Klerk",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "economy": 7.5,
+     "dots": 3,
+     "wides": 3,
+     "noballs": 0
+    },
+    {
+     "name": "JL Barsby",
+     "overs": "3.1",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 1,
+     "economy": 7.58,
+     "dots": 8,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 64,
+     "wickets": 1,
+     "run_rate": 10.67
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 83,
+     "wickets": 1,
+     "run_rate": 9.22
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "0.1",
+     "runs": 4,
+     "wickets": 0,
+     "run_rate": 24.0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 64,
+     "player": "L Lee",
+     "over": "5.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 71,
+     "player": "KM Pelle",
+     "over": "7.2",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 64,
+     "balls": 36,
+     "batters": [
+      "L Lee",
+      "KM Pelle"
+     ],
+     "contributions": {
+      "L Lee": 42,
+      "KM Pelle": 16
+     },
+     "ended_by": "L Lee (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 7,
+     "balls": 8,
+     "batters": [
+      "KM Pelle",
+      "R Trenaman"
+     ],
+     "contributions": {
+      "KM Pelle": 2,
+      "R Trenaman": 5
+     },
+     "ended_by": "KM Pelle (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 80,
+     "balls": 47,
+     "batters": [
+      "NJ Carey",
+      "R Trenaman"
+     ],
+     "contributions": {
+      "NJ Carey": 26,
+      "R Trenaman": 50
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Voll",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 14,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LK Bell",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 13,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SL Bates",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Hancock",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "N de Klerk",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 16,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "SL Bates",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LK Bell",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "JL Barsby",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Hancock",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JL Barsby",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "N de Klerk",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 15,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JL Barsby",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Voll",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 14,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LK Bell",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 18,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SL Bates",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JL Barsby",
+     "legal_balls": 1
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "R Trenaman",
+    "runs": 55,
+    "balls": 33,
+    "strike_rate": 166.7
+   },
+   {
+    "name": "L Lee",
+    "runs": 42,
+    "balls": 22,
+    "strike_rate": 190.9
+   },
+   {
+    "name": "N de Klerk",
+    "runs": 36,
+    "balls": 26,
+    "strike_rate": 138.5
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "LCN Smith",
+    "figures": "3/19",
+    "overs": "3.0",
+    "economy": 6.33
+   },
+   {
+    "name": "JL Barsby",
+    "figures": "1/24",
+    "overs": "3.1",
+    "economy": 7.58
+   },
+   {
+    "name": "LG Smith",
+    "figures": "1/25",
+    "overs": "3.0",
+    "economy": 8.33
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "Sydney Thunder",
+   "type": "big_over",
+   "over": 18,
+   "detail": "Over 18 (H Graham) went for 16 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Hobart Hurricanes",
+   "type": "big_over",
+   "over": 6,
+   "detail": "Over 6 (SL Bates) went for 16 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Hobart Hurricanes",
+   "type": "required_rate",
+   "over": 6,
+   "detail": "After 6 overs: 64 scored, needed 87 from 14 overs (RRR 6.21)"
+  },
+  {
+   "innings": 2,
+   "team": "Hobart Hurricanes",
+   "type": "required_rate",
+   "over": 10,
+   "detail": "After 10 overs: 86 scored, needed 65 from 10 overs (RRR 6.5)"
+  },
+  {
+   "innings": 2,
+   "team": "Hobart Hurricanes",
+   "type": "big_over",
+   "over": 15,
+   "detail": "Over 15 (SL Bates) went for 18 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Hobart Hurricanes",
+   "type": "required_rate",
+   "over": 15,
+   "detail": "After 15 overs: 147 scored, needed 4 from 5 overs (RRR 0.8)"
+  }
+ ],
+ "checks": []
+}

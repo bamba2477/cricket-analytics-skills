@@ -1,0 +1,1167 @@
+{
+ "match": {
+  "teams": [
+   "Manipur",
+   "Sikkim"
+  ],
+  "dates": [
+   "2026-11-20"
+  ],
+  "venue": "Nagaland Cricket Stadium, Sovima",
+  "city": "Dimapur",
+  "event": "Syed Mushtaq Ali Trophy",
+  "match_number": null,
+  "match_type": "T20",
+  "overs": 20,
+  "toss": {
+   "decision": "bat",
+   "winner": "Manipur"
+  },
+  "player_of_match": [
+   "Palzor Tamang"
+  ],
+  "result": "Sikkim won by 9 runs (VJD)"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "Manipur",
+   "batting_team": "Manipur",
+   "bowling_team": "Sikkim",
+   "super_over": false,
+   "total": 142,
+   "wickets": 10,
+   "overs": "20.0",
+   "run_rate": 7.1,
+   "target": null,
+   "extras": {
+    "legbyes": 1,
+    "byes": 2,
+    "wides": 6
+   },
+   "batting": [
+    {
+     "name": "Karnajit Yumnam",
+     "dismissal": "c Amit Rajera b Lee Yong Lepcha",
+     "runs": 9,
+     "balls": 10,
+     "dots": 4,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 90.0
+    },
+    {
+     "name": "U Khwairakpam",
+     "dismissal": "run out (Satyajeet Bachhav)",
+     "runs": 35,
+     "balls": 36,
+     "dots": 15,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 97.2
+    },
+    {
+     "name": "Langlonyamba Meitan Keishangbam",
+     "dismissal": "c Lee Yong Lepcha b Abishek Kumar",
+     "runs": 6,
+     "balls": 9,
+     "dots": 3,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 66.7
+    },
+    {
+     "name": "PJ Singh",
+     "dismissal": "c Kranthi Kumar b Ankur Malik",
+     "runs": 44,
+     "balls": 19,
+     "dots": 4,
+     "fours": 2,
+     "sixes": 4,
+     "strike_rate": 231.6
+    },
+    {
+     "name": "P Prafullomani",
+     "dismissal": "run out (RM Limboo)",
+     "runs": 20,
+     "balls": 25,
+     "dots": 9,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 80.0
+    },
+    {
+     "name": "BM Chingakham",
+     "dismissal": "c Ashish Thapa b Palzor Tamang",
+     "runs": 0,
+     "balls": 4,
+     "dots": 4,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "Aqeel Ahamed",
+     "dismissal": "c Amit Rajera b Palzor Tamang",
+     "runs": 7,
+     "balls": 3,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 1,
+     "strike_rate": 233.3
+    },
+    {
+     "name": "R Kangujam",
+     "dismissal": "c Ankur Malik b Palzor Tamang",
+     "runs": 5,
+     "balls": 5,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "Syed Hussain",
+     "dismissal": "c Ankur Malik b Palzor Tamang",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "L Kishan Singha",
+     "dismissal": "not out",
+     "runs": 6,
+     "balls": 6,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "Sultan Karim",
+     "dismissal": "run out (Satyajeet Bachhav)",
+     "runs": 1,
+     "balls": 2,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 50.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Palzor Tamang",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 4,
+     "economy": 6.25,
+     "dots": 10,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Kranthi Kumar",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 0,
+     "economy": 6.0,
+     "dots": 13,
+     "wides": 4,
+     "noballs": 0
+    },
+    {
+     "name": "Abishek Kumar",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 1,
+     "economy": 9.67,
+     "dots": 4,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "Lee Yong Lepcha",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 1,
+     "economy": 5.5,
+     "dots": 3,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Satyajeet Bachhav",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 0,
+     "economy": 7.5,
+     "dots": 7,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Gurinder Singh",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "economy": 12.0,
+     "dots": 1,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "Ankur Malik",
+     "overs": "2.0",
+     "maidens": 1,
+     "runs": 8,
+     "wickets": 1,
+     "economy": 4.0,
+     "dots": 7,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 38,
+     "wickets": 1,
+     "run_rate": 6.33
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 76,
+     "wickets": 2,
+     "run_rate": 8.44
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "5.0",
+     "runs": 28,
+     "wickets": 7,
+     "run_rate": 5.6
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 36,
+     "player": "Karnajit Yumnam",
+     "over": "5.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 57,
+     "player": "U Khwairakpam",
+     "over": "8.6",
+     "kind": "run out"
+    },
+    {
+     "wicket": 3,
+     "score": 57,
+     "player": "Langlonyamba Meitan Keishangbam",
+     "over": "9.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 115,
+     "player": "PJ Singh",
+     "over": "15.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 116,
+     "player": "BM Chingakham",
+     "over": "16.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 124,
+     "player": "Aqeel Ahamed",
+     "over": "16.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 134,
+     "player": "P Prafullomani",
+     "over": "18.1",
+     "kind": "run out"
+    },
+    {
+     "wicket": 8,
+     "score": 135,
+     "player": "Syed Hussain",
+     "over": "18.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 9,
+     "score": 136,
+     "player": "R Kangujam",
+     "over": "18.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 10,
+     "score": 142,
+     "player": "Sultan Karim",
+     "over": "19.6",
+     "kind": "run out"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 36,
+     "balls": 33,
+     "batters": [
+      "Karnajit Yumnam",
+      "U Khwairakpam"
+     ],
+     "contributions": {
+      "Karnajit Yumnam": 9,
+      "U Khwairakpam": 20
+     },
+     "ended_by": "Karnajit Yumnam (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 21,
+     "balls": 21,
+     "batters": [
+      "Langlonyamba Meitan Keishangbam",
+      "U Khwairakpam"
+     ],
+     "contributions": {
+      "Langlonyamba Meitan Keishangbam": 6,
+      "U Khwairakpam": 15
+     },
+     "ended_by": "U Khwairakpam (run out)"
+    },
+    {
+     "wicket": 3,
+     "runs": 0,
+     "balls": 1,
+     "batters": [
+      "Langlonyamba Meitan Keishangbam",
+      "PJ Singh"
+     ],
+     "contributions": {
+      "Langlonyamba Meitan Keishangbam": 0,
+      "PJ Singh": 0
+     },
+     "ended_by": "Langlonyamba Meitan Keishangbam (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 58,
+     "balls": 38,
+     "batters": [
+      "P Prafullomani",
+      "PJ Singh"
+     ],
+     "contributions": {
+      "P Prafullomani": 12,
+      "PJ Singh": 44
+     },
+     "ended_by": "PJ Singh (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 1,
+     "balls": 5,
+     "batters": [
+      "BM Chingakham",
+      "P Prafullomani"
+     ],
+     "contributions": {
+      "BM Chingakham": 0,
+      "P Prafullomani": 1
+     },
+     "ended_by": "BM Chingakham (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 8,
+     "balls": 4,
+     "batters": [
+      "Aqeel Ahamed",
+      "P Prafullomani"
+     ],
+     "contributions": {
+      "Aqeel Ahamed": 7,
+      "P Prafullomani": 1
+     },
+     "ended_by": "Aqeel Ahamed (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 10,
+     "balls": 7,
+     "batters": [
+      "P Prafullomani",
+      "R Kangujam"
+     ],
+     "contributions": {
+      "P Prafullomani": 6,
+      "R Kangujam": 4
+     },
+     "ended_by": "P Prafullomani (run out)"
+    },
+    {
+     "wicket": 8,
+     "runs": 1,
+     "balls": 2,
+     "batters": [
+      "R Kangujam",
+      "Syed Hussain"
+     ],
+     "contributions": {
+      "R Kangujam": 1,
+      "Syed Hussain": 0
+     },
+     "ended_by": "Syed Hussain (caught)"
+    },
+    {
+     "wicket": 9,
+     "runs": 1,
+     "balls": 3,
+     "batters": [
+      "L Kishan Singha",
+      "R Kangujam"
+     ],
+     "contributions": {
+      "L Kishan Singha": 1,
+      "R Kangujam": 0
+     },
+     "ended_by": "R Kangujam (caught)"
+    },
+    {
+     "wicket": 10,
+     "runs": 6,
+     "balls": 6,
+     "batters": [
+      "L Kishan Singha",
+      "Sultan Karim"
+     ],
+     "contributions": {
+      "L Kishan Singha": 5,
+      "Sultan Karim": 1
+     },
+     "ended_by": "Sultan Karim (run out)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Palzor Tamang",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Kranthi Kumar",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Palzor Tamang",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Kranthi Kumar",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Abishek Kumar",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Lee Yong Lepcha",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Satyajeet Bachhav",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Lee Yong Lepcha",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 6,
+     "wickets": 1,
+     "bowler_wickets": 0,
+     "bowler": "Satyajeet Bachhav",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 8,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Abishek Kumar",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Satyajeet Bachhav",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Abishek Kumar",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurinder Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Kranthi Kumar",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Satyajeet Bachhav",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Ankur Malik",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 9,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "Palzor Tamang",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ankur Malik",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 4,
+     "wickets": 3,
+     "bowler_wickets": 2,
+     "bowler": "Palzor Tamang",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 6,
+     "wickets": 1,
+     "bowler_wickets": 0,
+     "bowler": "Kranthi Kumar",
+     "legal_balls": 6
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "Sikkim",
+   "batting_team": "Sikkim",
+   "bowling_team": "Manipur",
+   "super_over": false,
+   "total": 120,
+   "wickets": 5,
+   "overs": "17.0",
+   "run_rate": 7.06,
+   "target": 112,
+   "extras": {
+    "wides": 6,
+    "legbyes": 2
+   },
+   "batting": [
+    {
+     "name": "Amit Rajera",
+     "dismissal": "b L Kishan Singha",
+     "runs": 24,
+     "balls": 21,
+     "dots": 8,
+     "fours": 2,
+     "sixes": 1,
+     "strike_rate": 114.3
+    },
+    {
+     "name": "P Palawat",
+     "dismissal": "c L Kishan Singha b Aqeel Ahamed",
+     "runs": 11,
+     "balls": 11,
+     "dots": 5,
+     "fours": 0,
+     "sixes": 1,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "Ashish Thapa",
+     "dismissal": "c Syed Hussain b BM Chingakham",
+     "runs": 0,
+     "balls": 3,
+     "dots": 3,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "Gurinder Singh",
+     "dismissal": "c YC Nganba b L Kishan Singha",
+     "runs": 22,
+     "balls": 21,
+     "dots": 7,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 104.8
+    },
+    {
+     "name": "Kranthi Kumar",
+     "dismissal": "not out",
+     "runs": 46,
+     "balls": 30,
+     "dots": 6,
+     "fours": 5,
+     "sixes": 1,
+     "strike_rate": 153.3
+    },
+    {
+     "name": "Satyajeet Bachhav",
+     "dismissal": "c & b Sultan Karim",
+     "runs": 3,
+     "balls": 4,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 75.0
+    },
+    {
+     "name": "RM Limboo",
+     "dismissal": "not out",
+     "runs": 6,
+     "balls": 12,
+     "dots": 6,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 50.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "PJ Singh",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 0,
+     "economy": 12.0,
+     "dots": 4,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Aqeel Ahamed",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 1,
+     "economy": 6.0,
+     "dots": 9,
+     "wides": 6,
+     "noballs": 0
+    },
+    {
+     "name": "BM Chingakham",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 1,
+     "economy": 3.5,
+     "dots": 5,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "L Kishan Singha",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 2,
+     "economy": 4.75,
+     "dots": 8,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "R Kangujam",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 0,
+     "economy": 8.0,
+     "dots": 7,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Sultan Karim",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 1,
+     "economy": 9.0,
+     "dots": 3,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 44,
+     "wickets": 2,
+     "run_rate": 7.33
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 55,
+     "wickets": 3,
+     "run_rate": 6.11
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "2.0",
+     "runs": 21,
+     "wickets": 0,
+     "run_rate": 10.5
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 35,
+     "player": "P Palawat",
+     "over": "3.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 36,
+     "player": "Ashish Thapa",
+     "over": "4.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 49,
+     "player": "Amit Rajera",
+     "over": "7.1",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 4,
+     "score": 80,
+     "player": "Gurinder Singh",
+     "over": "11.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 91,
+     "player": "Satyajeet Bachhav",
+     "over": "12.4",
+     "kind": "caught and bowled"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 35,
+     "balls": 22,
+     "batters": [
+      "Amit Rajera",
+      "P Palawat"
+     ],
+     "contributions": {
+      "Amit Rajera": 19,
+      "P Palawat": 11
+     },
+     "ended_by": "P Palawat (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 1,
+     "balls": 4,
+     "batters": [
+      "Ashish Thapa",
+      "Amit Rajera"
+     ],
+     "contributions": {
+      "Ashish Thapa": 0,
+      "Amit Rajera": 1
+     },
+     "ended_by": "Ashish Thapa (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 13,
+     "balls": 17,
+     "batters": [
+      "Gurinder Singh",
+      "Amit Rajera"
+     ],
+     "contributions": {
+      "Gurinder Singh": 8,
+      "Amit Rajera": 4
+     },
+     "ended_by": "Amit Rajera (bowled)"
+    },
+    {
+     "wicket": 4,
+     "runs": 31,
+     "balls": 25,
+     "batters": [
+      "Kranthi Kumar",
+      "Gurinder Singh"
+     ],
+     "contributions": {
+      "Kranthi Kumar": 16,
+      "Gurinder Singh": 14
+     },
+     "ended_by": "Gurinder Singh (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 11,
+     "balls": 8,
+     "batters": [
+      "Satyajeet Bachhav",
+      "Kranthi Kumar"
+     ],
+     "contributions": {
+      "Satyajeet Bachhav": 3,
+      "Kranthi Kumar": 8
+     },
+     "ended_by": "Satyajeet Bachhav (caught and bowled)"
+    },
+    {
+     "wicket": 6,
+     "runs": 29,
+     "balls": 26,
+     "batters": [
+      "RM Limboo",
+      "Kranthi Kumar"
+     ],
+     "contributions": {
+      "RM Limboo": 6,
+      "Kranthi Kumar": 22
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "PJ Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aqeel Ahamed",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 18,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "PJ Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Aqeel Ahamed",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "BM Chingakham",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aqeel Ahamed",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BM Chingakham",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "L Kishan Singha",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "R Kangujam",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "L Kishan Singha",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "R Kangujam",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "L Kishan Singha",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 9,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Sultan Karim",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "L Kishan Singha",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "R Kangujam",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Sultan Karim",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "R Kangujam",
+     "legal_balls": 6
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "Kranthi Kumar",
+    "runs": 46,
+    "balls": 30,
+    "strike_rate": 153.3
+   },
+   {
+    "name": "PJ Singh",
+    "runs": 44,
+    "balls": 19,
+    "strike_rate": 231.6
+   },
+   {
+    "name": "U Khwairakpam",
+    "runs": 35,
+    "balls": 36,
+    "strike_rate": 97.2
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "Palzor Tamang",
+    "figures": "4/25",
+    "overs": "4.0",
+    "economy": 6.25
+   },
+   {
+    "name": "L Kishan Singha",
+    "figures": "2/19",
+    "overs": "4.0",
+    "economy": 4.75
+   },
+   {
+    "name": "BM Chingakham",
+    "figures": "1/7",
+    "overs": "2.0",
+    "economy": 3.5
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "Manipur",
+   "type": "wicket_burst",
+   "over": 17,
+   "detail": "2 wickets fell in over 17 (bowled by Palzor Tamang, 2 credited to Palzor Tamang)"
+  },
+  {
+   "innings": 1,
+   "team": "Manipur",
+   "type": "wicket_burst",
+   "over": 19,
+   "detail": "3 wickets fell in over 19 (bowled by Palzor Tamang, 2 credited to Palzor Tamang)"
+  },
+  {
+   "innings": 2,
+   "team": "Sikkim",
+   "type": "big_over",
+   "over": 3,
+   "detail": "Over 3 (PJ Singh) went for 18 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Sikkim",
+   "type": "required_rate",
+   "over": 6,
+   "detail": "After 6 overs: 44 scored, needed 68 from 11 overs (RRR 6.18)"
+  },
+  {
+   "innings": 2,
+   "team": "Sikkim",
+   "type": "required_rate",
+   "over": 10,
+   "detail": "After 10 overs: 68 scored, needed 44 from 7 overs (RRR 6.29)"
+  },
+  {
+   "innings": 2,
+   "team": "Sikkim",
+   "type": "required_rate",
+   "over": 15,
+   "detail": "After 15 overs: 99 scored, needed 13 from 2 overs (RRR 6.5)"
+  }
+ ],
+ "checks": []
+}
