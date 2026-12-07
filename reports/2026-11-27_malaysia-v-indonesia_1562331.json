@@ -1,0 +1,809 @@
+{
+ "match": {
+  "teams": [
+   "Malaysia",
+   "Indonesia"
+  ],
+  "dates": [
+   "2026-11-27"
+  ],
+  "venue": "Bayuemas Oval, Kuala Lumpur",
+  "city": "Kuala Lumpur",
+  "event": "Malaysia Women's T20I Tri-Series",
+  "match_number": null,
+  "match_type": "T20",
+  "overs": 20,
+  "toss": {
+   "decision": "field",
+   "winner": "Indonesia"
+  },
+  "player_of_match": [
+   "NLKWR Dewi"
+  ],
+  "result": "Indonesia won by 8 wickets"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "Malaysia",
+   "batting_team": "Malaysia",
+   "bowling_team": "Indonesia",
+   "super_over": false,
+   "total": 67,
+   "wickets": 6,
+   "overs": "13.0",
+   "run_rate": 5.15,
+   "target": null,
+   "extras": {
+    "wides": 3,
+    "legbyes": 1
+   },
+   "batting": [
+    {
+     "name": "Ainna Hamizah Hashim",
+     "dismissal": "lbw b NK Ariani",
+     "runs": 5,
+     "balls": 9,
+     "dots": 5,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 55.6
+    },
+    {
+     "name": "WA Duraisingam",
+     "dismissal": "b AEE Yaung",
+     "runs": 0,
+     "balls": 2,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "Mahirah Izzati Ismail",
+     "dismissal": "lbw b DAL Paramitha",
+     "runs": 0,
+     "balls": 2,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "Mas Elysa",
+     "dismissal": "run out (D Wulandari)",
+     "runs": 17,
+     "balls": 11,
+     "dots": 3,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 154.5
+    },
+    {
+     "name": "Nurin Imanina",
+     "dismissal": "b NK Ariani",
+     "runs": 18,
+     "balls": 28,
+     "dots": 15,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 64.3
+    },
+    {
+     "name": "Nur Arianna Natsya",
+     "dismissal": "b NLKWR Dewi",
+     "runs": 8,
+     "balls": 13,
+     "dots": 5,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 61.5
+    },
+    {
+     "name": "Nur Dania Syuhada",
+     "dismissal": "not out",
+     "runs": 7,
+     "balls": 7,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "Suabika Manivannan",
+     "dismissal": "not out",
+     "runs": 8,
+     "balls": 6,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 133.3
+    }
+   ],
+   "bowling": [
+    {
+     "name": "AEE Yaung",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 10,
+     "wickets": 1,
+     "economy": 3.33,
+     "dots": 9,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "DAL Paramitha",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 1,
+     "economy": 6.5,
+     "dots": 4,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "NK Ariani",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 2,
+     "economy": 4.33,
+     "dots": 9,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "SAN Maypriani",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 0,
+     "economy": 5.33,
+     "dots": 9,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "NLKWR Dewi",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 1,
+     "economy": 7.0,
+     "dots": 3,
+     "wides": 1,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 31,
+     "wickets": 3,
+     "run_rate": 5.17
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "7.0",
+     "runs": 36,
+     "wickets": 3,
+     "run_rate": 5.14
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 2,
+     "player": "WA Duraisingam",
+     "over": "0.5",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 2,
+     "score": 5,
+     "player": "Mahirah Izzati Ismail",
+     "over": "1.4",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 3,
+     "score": 7,
+     "player": "Ainna Hamizah Hashim",
+     "over": "2.2",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 4,
+     "score": 37,
+     "player": "Mas Elysa",
+     "over": "6.5",
+     "kind": "run out"
+    },
+    {
+     "wicket": 5,
+     "score": 50,
+     "player": "Nurin Imanina",
+     "over": "10.2",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 6,
+     "score": 52,
+     "player": "Nur Arianna Natsya",
+     "over": "11.1",
+     "kind": "bowled"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 2,
+     "balls": 5,
+     "batters": [
+      "Ainna Hamizah Hashim",
+      "WA Duraisingam"
+     ],
+     "contributions": {
+      "Ainna Hamizah Hashim": 1,
+      "WA Duraisingam": 0
+     },
+     "ended_by": "WA Duraisingam (bowled)"
+    },
+    {
+     "wicket": 2,
+     "runs": 3,
+     "balls": 5,
+     "batters": [
+      "Mahirah Izzati Ismail",
+      "Ainna Hamizah Hashim"
+     ],
+     "contributions": {
+      "Mahirah Izzati Ismail": 0,
+      "Ainna Hamizah Hashim": 3
+     },
+     "ended_by": "Mahirah Izzati Ismail (lbw)"
+    },
+    {
+     "wicket": 3,
+     "runs": 2,
+     "balls": 4,
+     "batters": [
+      "Mas Elysa",
+      "Ainna Hamizah Hashim"
+     ],
+     "contributions": {
+      "Mas Elysa": 1,
+      "Ainna Hamizah Hashim": 1
+     },
+     "ended_by": "Ainna Hamizah Hashim (lbw)"
+    },
+    {
+     "wicket": 4,
+     "runs": 30,
+     "balls": 27,
+     "batters": [
+      "Nurin Imanina",
+      "Mas Elysa"
+     ],
+     "contributions": {
+      "Nurin Imanina": 12,
+      "Mas Elysa": 16
+     },
+     "ended_by": "Mas Elysa (run out)"
+    },
+    {
+     "wicket": 5,
+     "runs": 13,
+     "balls": 21,
+     "batters": [
+      "Nur Arianna Natsya",
+      "Nurin Imanina"
+     ],
+     "contributions": {
+      "Nur Arianna Natsya": 7,
+      "Nurin Imanina": 6
+     },
+     "ended_by": "Nurin Imanina (bowled)"
+    },
+    {
+     "wicket": 6,
+     "runs": 2,
+     "balls": 5,
+     "batters": [
+      "Nur Dania Syuhada",
+      "Nur Arianna Natsya"
+     ],
+     "contributions": {
+      "Nur Dania Syuhada": 1,
+      "Nur Arianna Natsya": 1
+     },
+     "ended_by": "Nur Arianna Natsya (bowled)"
+    },
+    {
+     "wicket": 7,
+     "runs": 15,
+     "balls": 11,
+     "batters": [
+      "Suabika Manivannan",
+      "Nur Dania Syuhada"
+     ],
+     "contributions": {
+      "Suabika Manivannan": 8,
+      "Nur Dania Syuhada": 6
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "AEE Yaung",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "DAL Paramitha",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "NK Ariani",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "DAL Paramitha",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SAN Maypriani",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NLKWR Dewi",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 6,
+     "wickets": 1,
+     "bowler_wickets": 0,
+     "bowler": "SAN Maypriani",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AEE Yaung",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SAN Maypriani",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AEE Yaung",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "NK Ariani",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 6,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "NLKWR Dewi",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NK Ariani",
+     "legal_balls": 6
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "Indonesia",
+   "batting_team": "Indonesia",
+   "bowling_team": "Malaysia",
+   "super_over": false,
+   "total": 68,
+   "wickets": 2,
+   "overs": "10.3",
+   "run_rate": 6.48,
+   "target": 68,
+   "extras": {
+    "wides": 1
+   },
+   "batting": [
+    {
+     "name": "M Corazon",
+     "dismissal": "b Suabika Manivannan",
+     "runs": 9,
+     "balls": 10,
+     "dots": 5,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 90.0
+    },
+    {
+     "name": "RD Pangestuti",
+     "dismissal": "c Mas Elysa b Aisya Eleesa",
+     "runs": 16,
+     "balls": 21,
+     "dots": 7,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 76.2
+    },
+    {
+     "name": "NLKWR Dewi",
+     "dismissal": "not out",
+     "runs": 40,
+     "balls": 26,
+     "dots": 4,
+     "fours": 4,
+     "sixes": 0,
+     "strike_rate": 153.8
+    },
+    {
+     "name": "NPAN Sakarini",
+     "dismissal": "not out",
+     "runs": 2,
+     "balls": 6,
+     "dots": 4,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 33.3
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Ainna Hamizah Hashim",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 5,
+     "wickets": 0,
+     "economy": 5.0,
+     "dots": 3,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Nur Dania Syuhada",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "economy": 5.0,
+     "dots": 8,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Suabika Manivannan",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 20,
+     "wickets": 1,
+     "economy": 10.0,
+     "dots": 3,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Nurin Imanina",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 0,
+     "economy": 5.5,
+     "dots": 2,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "Aina Umaira",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 0,
+     "economy": 4.0,
+     "dots": 2,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Aisya Eleesa",
+     "overs": "1.3",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 1,
+     "economy": 8.67,
+     "dots": 2,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 43,
+     "wickets": 1,
+     "run_rate": 7.17
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "4.3",
+     "runs": 25,
+     "wickets": 1,
+     "run_rate": 5.56
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 16,
+     "player": "M Corazon",
+     "over": "2.6",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 2,
+     "score": 52,
+     "player": "RD Pangestuti",
+     "over": "8.1",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 16,
+     "balls": 18,
+     "batters": [
+      "M Corazon",
+      "RD Pangestuti"
+     ],
+     "contributions": {
+      "M Corazon": 9,
+      "RD Pangestuti": 7
+     },
+     "ended_by": "M Corazon (bowled)"
+    },
+    {
+     "wicket": 2,
+     "runs": 36,
+     "balls": 31,
+     "batters": [
+      "RD Pangestuti",
+      "NLKWR Dewi"
+     ],
+     "contributions": {
+      "RD Pangestuti": 9,
+      "NLKWR Dewi": 26
+     },
+     "ended_by": "RD Pangestuti (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 16,
+     "balls": 14,
+     "batters": [
+      "NPAN Sakarini",
+      "NLKWR Dewi"
+     ],
+     "contributions": {
+      "NPAN Sakarini": 2,
+      "NLKWR Dewi": 14
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ainna Hamizah Hashim",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Nur Dania Syuhada",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Suabika Manivannan",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Nur Dania Syuhada",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 13,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Suabika Manivannan",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Nurin Imanina",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aina Umaira",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Nurin Imanina",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 8,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Aisya Eleesa",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Nur Dania Syuhada",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aisya Eleesa",
+     "legal_balls": 3
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "NLKWR Dewi",
+    "runs": 40,
+    "balls": 26,
+    "strike_rate": 153.8
+   },
+   {
+    "name": "Nurin Imanina",
+    "runs": 18,
+    "balls": 28,
+    "strike_rate": 64.3
+   },
+   {
+    "name": "Mas Elysa",
+    "runs": 17,
+    "balls": 11,
+    "strike_rate": 154.5
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "NK Ariani",
+    "figures": "2/13",
+    "overs": "3.0",
+    "economy": 4.33
+   },
+   {
+    "name": "AEE Yaung",
+    "figures": "1/10",
+    "overs": "3.0",
+    "economy": 3.33
+   },
+   {
+    "name": "DAL Paramitha",
+    "figures": "1/13",
+    "overs": "2.0",
+    "economy": 6.5
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "Malaysia",
+   "type": "collapse",
+   "over": 1,
+   "detail": "3 wickets fell between overs 1 and 3"
+  },
+  {
+   "innings": 2,
+   "team": "Indonesia",
+   "type": "required_rate",
+   "over": 6,
+   "detail": "After 6 overs: 43 scored, needed 25 from 7 overs (RRR 3.57)"
+  },
+  {
+   "innings": 2,
+   "team": "Indonesia",
+   "type": "required_rate",
+   "over": 10,
+   "detail": "After 10 overs: 63 scored, needed 5 from 3 overs (RRR 1.67)"
+  }
+ ],
+ "checks": []
+}

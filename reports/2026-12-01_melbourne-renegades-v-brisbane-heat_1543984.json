@@ -1,0 +1,1507 @@
+{
+ "match": {
+  "teams": [
+   "Melbourne Renegades",
+   "Brisbane Heat"
+  ],
+  "dates": [
+   "2026-12-01"
+  ],
+  "venue": "Junction Oval, Melbourne",
+  "city": "Melbourne",
+  "event": "Women's Big Bash League",
+  "match_number": null,
+  "match_type": "T20",
+  "overs": 20,
+  "toss": {
+   "decision": "bat",
+   "winner": "Melbourne Renegades"
+  },
+  "player_of_match": [
+   "LK Hamilton"
+  ],
+  "result": "Tie"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "Melbourne Renegades",
+   "batting_team": "Melbourne Renegades",
+   "bowling_team": "Brisbane Heat",
+   "super_over": false,
+   "total": 133,
+   "wickets": 10,
+   "overs": "19.4",
+   "run_rate": 6.76,
+   "target": null,
+   "extras": {
+    "wides": 3,
+    "legbyes": 2
+   },
+   "batting": [
+    {
+     "name": "T Flintoff",
+     "dismissal": "b A Kato-Stafford",
+     "runs": 31,
+     "balls": 26,
+     "dots": 8,
+     "fours": 2,
+     "sixes": 1,
+     "strike_rate": 119.2
+    },
+    {
+     "name": "HK Matthews",
+     "dismissal": "c & b A Kato-Stafford",
+     "runs": 23,
+     "balls": 22,
+     "dots": 12,
+     "fours": 2,
+     "sixes": 1,
+     "strike_rate": 104.5
+    },
+    {
+     "name": "S Molineux",
+     "dismissal": "c L Bassingthwaighte b A Kato-Stafford",
+     "runs": 17,
+     "balls": 17,
+     "dots": 8,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "G Wareham",
+     "dismissal": "c G Redmayne b LK Hamilton",
+     "runs": 0,
+     "balls": 2,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "CL Tryon",
+     "dismissal": "c G Redmayne b S Glenn",
+     "runs": 19,
+     "balls": 20,
+     "dots": 8,
+     "fours": 0,
+     "sixes": 1,
+     "strike_rate": 95.0
+    },
+    {
+     "name": "N Faltum",
+     "dismissal": "b A Kato-Stafford",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "C Webb",
+     "dismissal": "c & b GM Harris",
+     "runs": 10,
+     "balls": 9,
+     "dots": 3,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 111.1
+    },
+    {
+     "name": "DJS Dottin",
+     "dismissal": "c L Bassingthwaighte b LK Hamilton",
+     "runs": 19,
+     "balls": 10,
+     "dots": 3,
+     "fours": 4,
+     "sixes": 0,
+     "strike_rate": 190.0
+    },
+    {
+     "name": "AS Wikman",
+     "dismissal": "not out",
+     "runs": 8,
+     "balls": 7,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 114.3
+    },
+    {
+     "name": "MH Illingworth",
+     "dismissal": "b GM Harris",
+     "runs": 0,
+     "balls": 3,
+     "dots": 3,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "TJ Vlaeminck",
+     "dismissal": "run out (G Redmayne, SU Ginger)",
+     "runs": 1,
+     "balls": 1,
+     "dots": 0,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 100.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "L Bassingthwaighte",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "economy": 4.5,
+     "dots": 5,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "CR Knott",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 0,
+     "economy": 8.5,
+     "dots": 4,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "LK Hamilton",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 2,
+     "economy": 6.75,
+     "dots": 12,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "S Glenn",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 37,
+     "wickets": 1,
+     "economy": 9.25,
+     "dots": 8,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "A Kato-Stafford",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 4,
+     "economy": 4.75,
+     "dots": 12,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "SU Ginger",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "economy": 7.5,
+     "dots": 5,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "GM Harris",
+     "overs": "1.4",
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 2,
+     "economy": 4.2,
+     "dots": 4,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 35,
+     "wickets": 1,
+     "run_rate": 5.83
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 65,
+     "wickets": 4,
+     "run_rate": 7.22
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "4.4",
+     "runs": 33,
+     "wickets": 5,
+     "run_rate": 7.07
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 32,
+     "player": "HK Matthews",
+     "over": "5.2",
+     "kind": "caught and bowled"
+    },
+    {
+     "wicket": 2,
+     "score": 66,
+     "player": "S Molineux",
+     "over": "9.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 73,
+     "player": "G Wareham",
+     "over": "10.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 75,
+     "player": "T Flintoff",
+     "over": "11.3",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 5,
+     "score": 75,
+     "player": "N Faltum",
+     "over": "11.4",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 6,
+     "score": 100,
+     "player": "C Webb",
+     "over": "15.1",
+     "kind": "caught and bowled"
+    },
+    {
+     "wicket": 7,
+     "score": 111,
+     "player": "CL Tryon",
+     "over": "17.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 8,
+     "score": 129,
+     "player": "DJS Dottin",
+     "over": "18.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 9,
+     "score": 132,
+     "player": "MH Illingworth",
+     "over": "19.3",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 10,
+     "score": 133,
+     "player": "TJ Vlaeminck",
+     "over": "19.4",
+     "kind": "run out"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 32,
+     "balls": 32,
+     "batters": [
+      "T Flintoff",
+      "HK Matthews"
+     ],
+     "contributions": {
+      "T Flintoff": 6,
+      "HK Matthews": 23
+     },
+     "ended_by": "HK Matthews (caught and bowled)"
+    },
+    {
+     "wicket": 2,
+     "runs": 34,
+     "balls": 27,
+     "batters": [
+      "S Molineux",
+      "T Flintoff"
+     ],
+     "contributions": {
+      "S Molineux": 17,
+      "T Flintoff": 17
+     },
+     "ended_by": "S Molineux (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 7,
+     "balls": 6,
+     "batters": [
+      "G Wareham",
+      "T Flintoff"
+     ],
+     "contributions": {
+      "G Wareham": 0,
+      "T Flintoff": 7
+     },
+     "ended_by": "G Wareham (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 2,
+     "balls": 4,
+     "batters": [
+      "CL Tryon",
+      "T Flintoff"
+     ],
+     "contributions": {
+      "CL Tryon": 1,
+      "T Flintoff": 1
+     },
+     "ended_by": "T Flintoff (bowled)"
+    },
+    {
+     "wicket": 5,
+     "runs": 0,
+     "balls": 1,
+     "batters": [
+      "N Faltum",
+      "CL Tryon"
+     ],
+     "contributions": {
+      "N Faltum": 0,
+      "CL Tryon": 0
+     },
+     "ended_by": "N Faltum (bowled)"
+    },
+    {
+     "wicket": 6,
+     "runs": 25,
+     "balls": 21,
+     "batters": [
+      "C Webb",
+      "CL Tryon"
+     ],
+     "contributions": {
+      "C Webb": 10,
+      "CL Tryon": 14
+     },
+     "ended_by": "C Webb (caught and bowled)"
+    },
+    {
+     "wicket": 7,
+     "runs": 11,
+     "balls": 12,
+     "batters": [
+      "DJS Dottin",
+      "CL Tryon"
+     ],
+     "contributions": {
+      "DJS Dottin": 7,
+      "CL Tryon": 4
+     },
+     "ended_by": "CL Tryon (caught)"
+    },
+    {
+     "wicket": 8,
+     "runs": 18,
+     "balls": 9,
+     "batters": [
+      "AS Wikman",
+      "DJS Dottin"
+     ],
+     "contributions": {
+      "AS Wikman": 6,
+      "DJS Dottin": 12
+     },
+     "ended_by": "DJS Dottin (caught)"
+    },
+    {
+     "wicket": 9,
+     "runs": 3,
+     "balls": 5,
+     "batters": [
+      "MH Illingworth",
+      "AS Wikman"
+     ],
+     "contributions": {
+      "MH Illingworth": 0,
+      "AS Wikman": 2
+     },
+     "ended_by": "MH Illingworth (bowled)"
+    },
+    {
+     "wicket": 10,
+     "runs": 1,
+     "balls": 1,
+     "batters": [
+      "TJ Vlaeminck",
+      "AS Wikman"
+     ],
+     "contributions": {
+      "TJ Vlaeminck": 1,
+      "AS Wikman": 0
+     },
+     "ended_by": "TJ Vlaeminck (run out)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "L Bassingthwaighte",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CR Knott",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "L Bassingthwaighte",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LK Hamilton",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Glenn",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "A Kato-Stafford",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SU Ginger",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CR Knott",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Glenn",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "A Kato-Stafford",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "LK Hamilton",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 6,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "A Kato-Stafford",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SU Ginger",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kato-Stafford",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Glenn",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "GM Harris",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LK Hamilton",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 13,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "S Glenn",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "LK Hamilton",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 4,
+     "wickets": 2,
+     "bowler_wickets": 1,
+     "bowler": "GM Harris",
+     "legal_balls": 4
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "Brisbane Heat",
+   "batting_team": "Brisbane Heat",
+   "bowling_team": "Melbourne Renegades",
+   "super_over": false,
+   "total": 133,
+   "wickets": 7,
+   "overs": "20.0",
+   "run_rate": 6.65,
+   "target": 134,
+   "extras": {
+    "wides": 4,
+    "legbyes": 4,
+    "byes": 1
+   },
+   "batting": [
+    {
+     "name": "CR Knott",
+     "dismissal": "c DJS Dottin b CL Tryon",
+     "runs": 44,
+     "balls": 46,
+     "dots": 26,
+     "fours": 5,
+     "sixes": 1,
+     "strike_rate": 95.7
+    },
+    {
+     "name": "GM Harris",
+     "dismissal": "c G Wareham b CL Tryon",
+     "runs": 29,
+     "balls": 25,
+     "dots": 13,
+     "fours": 4,
+     "sixes": 1,
+     "strike_rate": 116.0
+    },
+    {
+     "name": "G Redmayne",
+     "dismissal": "b G Wareham",
+     "runs": 22,
+     "balls": 19,
+     "dots": 5,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 115.8
+    },
+    {
+     "name": "O Prendergast",
+     "dismissal": "b S Molineux",
+     "runs": 10,
+     "balls": 12,
+     "dots": 6,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 83.3
+    },
+    {
+     "name": "A O'Neil",
+     "dismissal": "run out (T Flintoff, CL Tryon)",
+     "runs": 4,
+     "balls": 9,
+     "dots": 6,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 44.4
+    },
+    {
+     "name": "LK Hamilton",
+     "dismissal": "c S Molineux b HK Matthews",
+     "runs": 13,
+     "balls": 7,
+     "dots": 1,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 185.7
+    },
+    {
+     "name": "SU Ginger",
+     "dismissal": "run out (N Faltum, MH Illingworth)",
+     "runs": 1,
+     "balls": 1,
+     "dots": 0,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "LB Bourke",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "dots": 0,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 100.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "TJ Vlaeminck",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 0,
+     "economy": 8.33,
+     "dots": 9,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "S Molineux",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 1,
+     "economy": 7.0,
+     "dots": 11,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "G Wareham",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 1,
+     "economy": 4.5,
+     "dots": 15,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "HK Matthews",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 1,
+     "economy": 7.0,
+     "dots": 8,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "MH Illingworth",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "economy": 12.0,
+     "dots": 2,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "CL Tryon",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 2,
+     "economy": 4.25,
+     "dots": 12,
+     "wides": 1,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 42,
+     "wickets": 0,
+     "run_rate": 7.0
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 58,
+     "wickets": 2,
+     "run_rate": 6.44
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "5.0",
+     "runs": 33,
+     "wickets": 5,
+     "run_rate": 6.6
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 55,
+     "player": "GM Harris",
+     "over": "7.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 100,
+     "player": "G Redmayne",
+     "over": "14.4",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 3,
+     "score": 100,
+     "player": "CR Knott",
+     "over": "15.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 113,
+     "player": "A O'Neil",
+     "over": "17.6",
+     "kind": "run out"
+    },
+    {
+     "wicket": 5,
+     "score": 126,
+     "player": "O Prendergast",
+     "over": "18.6",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 6,
+     "score": 132,
+     "player": "LK Hamilton",
+     "over": "19.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 133,
+     "player": "SU Ginger",
+     "over": "19.6",
+     "kind": "run out"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 55,
+     "balls": 43,
+     "batters": [
+      "CR Knott",
+      "GM Harris"
+     ],
+     "contributions": {
+      "CR Knott": 21,
+      "GM Harris": 29
+     },
+     "ended_by": "GM Harris (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 45,
+     "balls": 45,
+     "batters": [
+      "G Redmayne",
+      "CR Knott"
+     ],
+     "contributions": {
+      "G Redmayne": 22,
+      "CR Knott": 23
+     },
+     "ended_by": "G Redmayne (bowled)"
+    },
+    {
+     "wicket": 3,
+     "runs": 0,
+     "balls": 4,
+     "batters": [
+      "O Prendergast",
+      "CR Knott"
+     ],
+     "contributions": {
+      "O Prendergast": 0,
+      "CR Knott": 0
+     },
+     "ended_by": "CR Knott (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 13,
+     "balls": 16,
+     "batters": [
+      "A O'Neil",
+      "O Prendergast"
+     ],
+     "contributions": {
+      "A O'Neil": 4,
+      "O Prendergast": 5
+     },
+     "ended_by": "A O'Neil (run out)"
+    },
+    {
+     "wicket": 5,
+     "runs": 13,
+     "balls": 6,
+     "batters": [
+      "LK Hamilton",
+      "O Prendergast"
+     ],
+     "contributions": {
+      "LK Hamilton": 8,
+      "O Prendergast": 5
+     },
+     "ended_by": "O Prendergast (bowled)"
+    },
+    {
+     "wicket": 6,
+     "runs": 6,
+     "balls": 5,
+     "batters": [
+      "LK Hamilton",
+      "SU Ginger"
+     ],
+     "contributions": {
+      "LK Hamilton": 5,
+      "SU Ginger": 1
+     },
+     "ended_by": "LK Hamilton (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 1,
+     "balls": 1,
+     "batters": [
+      "LB Bourke",
+      "SU Ginger"
+     ],
+     "contributions": {
+      "LB Bourke": 1,
+      "SU Ginger": 0
+     },
+     "ended_by": "SU Ginger (run out)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Vlaeminck",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Molineux",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Vlaeminck",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Molineux",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Wareham",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HK Matthews",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 13,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MH Illingworth",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "CL Tryon",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Wareham",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HK Matthews",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CL Tryon",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HK Matthews",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Molineux",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "TJ Vlaeminck",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "G Wareham",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "CL Tryon",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Wareham",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 6,
+     "wickets": 1,
+     "bowler_wickets": 0,
+     "bowler": "CL Tryon",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 13,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "S Molineux",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 7,
+     "wickets": 2,
+     "bowler_wickets": 1,
+     "bowler": "HK Matthews",
+     "legal_balls": 6
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "team": "Brisbane Heat",
+   "batting_team": "Brisbane Heat",
+   "bowling_team": "Melbourne Renegades",
+   "super_over": true,
+   "total": 8,
+   "wickets": 3,
+   "overs": "1.0",
+   "run_rate": 8.0,
+   "target": null,
+   "extras": {},
+   "batting": [
+    {
+     "name": "GM Harris",
+     "dismissal": "not out",
+     "runs": 3,
+     "balls": 2,
+     "dots": 0,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 150.0
+    },
+    {
+     "name": "CR Knott",
+     "dismissal": "b S Molineux",
+     "runs": 4,
+     "balls": 2,
+     "dots": 1,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 200.0
+    },
+    {
+     "name": "O Prendergast",
+     "dismissal": "b S Molineux",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "G Redmayne",
+     "dismissal": "retired out",
+     "runs": 1,
+     "balls": 1,
+     "dots": 0,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "SU Ginger",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 0,
+     "dots": 0,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": null
+    }
+   ],
+   "bowling": [
+    {
+     "name": "S Molineux",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 2,
+     "economy": 8.0,
+     "dots": 2,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 5,
+     "player": "CR Knott",
+     "over": "0.3",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 2,
+     "score": 5,
+     "player": "O Prendergast",
+     "over": "0.4",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 3,
+     "score": 6,
+     "player": "G Redmayne",
+     "over": "0.5",
+     "kind": "retired out"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 5,
+     "balls": 3,
+     "batters": [
+      "GM Harris",
+      "CR Knott"
+     ],
+     "contributions": {
+      "GM Harris": 1,
+      "CR Knott": 4
+     },
+     "ended_by": "CR Knott (bowled)"
+    },
+    {
+     "wicket": 2,
+     "runs": 0,
+     "balls": 1,
+     "batters": [
+      "O Prendergast",
+      "GM Harris"
+     ],
+     "contributions": {
+      "O Prendergast": 0,
+      "GM Harris": 0
+     },
+     "ended_by": "O Prendergast (bowled)"
+    },
+    {
+     "wicket": 3,
+     "runs": 1,
+     "balls": 1,
+     "batters": [
+      "G Redmayne",
+      "GM Harris"
+     ],
+     "contributions": {
+      "G Redmayne": 1,
+      "GM Harris": 0
+     },
+     "ended_by": "G Redmayne (retired out)"
+    },
+    {
+     "wicket": 4,
+     "runs": 2,
+     "balls": 1,
+     "batters": [
+      "GM Harris",
+      "SU Ginger"
+     ],
+     "contributions": {
+      "GM Harris": 2,
+      "SU Ginger": 0
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 8,
+     "wickets": 3,
+     "bowler_wickets": 2,
+     "bowler": "S Molineux",
+     "legal_balls": 6
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "team": "Melbourne Renegades",
+   "batting_team": "Melbourne Renegades",
+   "bowling_team": "Brisbane Heat",
+   "super_over": true,
+   "total": 2,
+   "wickets": 1,
+   "overs": "1.0",
+   "run_rate": 2.0,
+   "target": null,
+   "extras": {},
+   "batting": [
+    {
+     "name": "CL Tryon",
+     "dismissal": "b LK Hamilton",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "G Wareham",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 2,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 50.0
+    },
+    {
+     "name": "HK Matthews",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 3,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 33.3
+    }
+   ],
+   "bowling": [
+    {
+     "name": "LK Hamilton",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 2,
+     "wickets": 1,
+     "economy": 2.0,
+     "dots": 4,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 0,
+     "player": "CL Tryon",
+     "over": "0.1",
+     "kind": "bowled"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 0,
+     "balls": 1,
+     "batters": [
+      "CL Tryon",
+      "G Wareham"
+     ],
+     "contributions": {
+      "CL Tryon": 0,
+      "G Wareham": 0
+     },
+     "ended_by": "CL Tryon (bowled)"
+    },
+    {
+     "wicket": 2,
+     "runs": 2,
+     "balls": 5,
+     "batters": [
+      "HK Matthews",
+      "G Wareham"
+     ],
+     "contributions": {
+      "HK Matthews": 1,
+      "G Wareham": 1
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "LK Hamilton",
+     "legal_balls": 6
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "CR Knott",
+    "runs": 44,
+    "balls": 46,
+    "strike_rate": 95.7
+   },
+   {
+    "name": "T Flintoff",
+    "runs": 31,
+    "balls": 26,
+    "strike_rate": 119.2
+   },
+   {
+    "name": "GM Harris",
+    "runs": 29,
+    "balls": 25,
+    "strike_rate": 116.0
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "A Kato-Stafford",
+    "figures": "4/19",
+    "overs": "4.0",
+    "economy": 4.75
+   },
+   {
+    "name": "GM Harris",
+    "figures": "2/7",
+    "overs": "1.4",
+    "economy": 4.2
+   },
+   {
+    "name": "CL Tryon",
+    "figures": "2/17",
+    "overs": "4.0",
+    "economy": 4.25
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "Melbourne Renegades",
+   "type": "wicket_burst",
+   "over": 12,
+   "detail": "2 wickets fell in over 12 (bowled by A Kato-Stafford, 2 credited to A Kato-Stafford)"
+  },
+  {
+   "innings": 1,
+   "team": "Melbourne Renegades",
+   "type": "wicket_burst",
+   "over": 20,
+   "detail": "2 wickets fell in over 20 (bowled by GM Harris, 1 credited to GM Harris)"
+  },
+  {
+   "innings": 2,
+   "team": "Brisbane Heat",
+   "type": "required_rate",
+   "over": 6,
+   "detail": "After 6 overs: 42 scored, needed 92 from 14 overs (RRR 6.57)"
+  },
+  {
+   "innings": 2,
+   "team": "Brisbane Heat",
+   "type": "required_rate",
+   "over": 10,
+   "detail": "After 10 overs: 73 scored, needed 61 from 10 overs (RRR 6.1)"
+  },
+  {
+   "innings": 2,
+   "team": "Brisbane Heat",
+   "type": "required_rate",
+   "over": 15,
+   "detail": "After 15 overs: 100 scored, needed 34 from 5 overs (RRR 6.8)"
+  },
+  {
+   "innings": 2,
+   "team": "Brisbane Heat",
+   "type": "wicket_burst",
+   "over": 20,
+   "detail": "2 wickets fell in over 20 (bowled by HK Matthews, 1 credited to HK Matthews)"
+  }
+ ],
+ "checks": []
+}

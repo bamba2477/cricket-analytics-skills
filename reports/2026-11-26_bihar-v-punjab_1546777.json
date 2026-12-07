@@ -1,0 +1,1075 @@
+{
+ "match": {
+  "teams": [
+   "Bihar",
+   "Punjab"
+  ],
+  "dates": [
+   "2026-11-26"
+  ],
+  "venue": "Daly College Ground, Indore",
+  "city": "Indore",
+  "event": "Syed Mushtaq Ali Trophy",
+  "match_number": null,
+  "match_type": "T20",
+  "overs": 20,
+  "toss": {
+   "decision": "field",
+   "winner": "Punjab"
+  },
+  "player_of_match": [
+   "UP Saharan"
+  ],
+  "result": "Punjab won by 4 wickets"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "Bihar",
+   "batting_team": "Bihar",
+   "bowling_team": "Punjab",
+   "super_over": false,
+   "total": 151,
+   "wickets": 7,
+   "overs": "20.0",
+   "run_rate": 7.55,
+   "target": null,
+   "extras": {
+    "legbyes": 6,
+    "wides": 3,
+    "byes": 1
+   },
+   "batting": [
+    {
+     "name": "AA Loharuka",
+     "dismissal": "c SS Bajwa b Harpreet Brar",
+     "runs": 13,
+     "balls": 10,
+     "dots": 5,
+     "fours": 1,
+     "sixes": 1,
+     "strike_rate": 130.0
+    },
+    {
+     "name": "Ashish Kumar",
+     "dismissal": "c Harpreet Brar b Emanjot Singh Chahal",
+     "runs": 5,
+     "balls": 10,
+     "dots": 5,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 50.0
+    },
+    {
+     "name": "Bipin Saurabh",
+     "dismissal": "c Ramandeep Singh b Krish Bhagat",
+     "runs": 13,
+     "balls": 15,
+     "dots": 9,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 86.7
+    },
+    {
+     "name": "Piyush Singh",
+     "dismissal": "c Ramandeep Singh b Harpreet Brar",
+     "runs": 31,
+     "balls": 25,
+     "dots": 8,
+     "fours": 3,
+     "sixes": 1,
+     "strike_rate": 124.0
+    },
+    {
+     "name": "Altamish Ashraf",
+     "dismissal": "b SS Bajwa",
+     "runs": 51,
+     "balls": 30,
+     "dots": 11,
+     "fours": 4,
+     "sixes": 4,
+     "strike_rate": 170.0
+    },
+    {
+     "name": "R Pratap Singh",
+     "dismissal": "run out (SS Bajwa)",
+     "runs": 0,
+     "balls": 2,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "SD Kumar",
+     "dismissal": "b SS Bajwa",
+     "runs": 14,
+     "balls": 19,
+     "dots": 10,
+     "fours": 0,
+     "sixes": 1,
+     "strike_rate": 73.7
+    },
+    {
+     "name": "Mayank Kumar",
+     "dismissal": "not out",
+     "runs": 6,
+     "balls": 5,
+     "dots": 0,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 120.0
+    },
+    {
+     "name": "Suraj Kashyap",
+     "dismissal": "not out",
+     "runs": 8,
+     "balls": 4,
+     "dots": 2,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 200.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Harpreet Brar",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 2,
+     "economy": 5.5,
+     "dots": 14,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "SS Bajwa",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 2,
+     "economy": 8.0,
+     "dots": 9,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Emanjot Singh Chahal",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 20,
+     "wickets": 1,
+     "economy": 5.0,
+     "dots": 12,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Krish Bhagat",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 1,
+     "economy": 9.5,
+     "dots": 8,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "J Jindal",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "economy": 9.0,
+     "dots": 0,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Naman Dhir",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 0,
+     "economy": 7.67,
+     "dots": 9,
+     "wides": 1,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 37,
+     "wickets": 2,
+     "run_rate": 6.17
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 59,
+     "wickets": 3,
+     "run_rate": 6.56
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "5.0",
+     "runs": 55,
+     "wickets": 2,
+     "run_rate": 11.0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 20,
+     "player": "AA Loharuka",
+     "over": "2.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 27,
+     "player": "Ashish Kumar",
+     "over": "4.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 47,
+     "player": "Bipin Saurabh",
+     "over": "7.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 91,
+     "player": "Piyush Singh",
+     "over": "12.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 91,
+     "player": "R Pratap Singh",
+     "over": "13.1",
+     "kind": "run out"
+    },
+    {
+     "wicket": 6,
+     "score": 132,
+     "player": "Altamish Ashraf",
+     "over": "17.5",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 7,
+     "score": 142,
+     "player": "SD Kumar",
+     "over": "19.2",
+     "kind": "bowled"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 20,
+     "balls": 15,
+     "batters": [
+      "AA Loharuka",
+      "Ashish Kumar"
+     ],
+     "contributions": {
+      "AA Loharuka": 13,
+      "Ashish Kumar": 3
+     },
+     "ended_by": "AA Loharuka (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 7,
+     "balls": 11,
+     "batters": [
+      "Bipin Saurabh",
+      "Ashish Kumar"
+     ],
+     "contributions": {
+      "Bipin Saurabh": 5,
+      "Ashish Kumar": 2
+     },
+     "ended_by": "Ashish Kumar (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 20,
+     "balls": 20,
+     "batters": [
+      "Piyush Singh",
+      "Bipin Saurabh"
+     ],
+     "contributions": {
+      "Piyush Singh": 12,
+      "Bipin Saurabh": 8
+     },
+     "ended_by": "Bipin Saurabh (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 44,
+     "balls": 30,
+     "batters": [
+      "Altamish Ashraf",
+      "Piyush Singh"
+     ],
+     "contributions": {
+      "Altamish Ashraf": 24,
+      "Piyush Singh": 19
+     },
+     "ended_by": "Piyush Singh (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 0,
+     "balls": 3,
+     "batters": [
+      "R Pratap Singh",
+      "Altamish Ashraf"
+     ],
+     "contributions": {
+      "R Pratap Singh": 0,
+      "Altamish Ashraf": 0
+     },
+     "ended_by": "R Pratap Singh (run out)"
+    },
+    {
+     "wicket": 6,
+     "runs": 41,
+     "balls": 28,
+     "batters": [
+      "SD Kumar",
+      "Altamish Ashraf"
+     ],
+     "contributions": {
+      "SD Kumar": 12,
+      "Altamish Ashraf": 27
+     },
+     "ended_by": "Altamish Ashraf (bowled)"
+    },
+    {
+     "wicket": 7,
+     "runs": 10,
+     "balls": 9,
+     "batters": [
+      "Mayank Kumar",
+      "SD Kumar"
+     ],
+     "contributions": {
+      "Mayank Kumar": 6,
+      "SD Kumar": 2
+     },
+     "ended_by": "SD Kumar (bowled)"
+    },
+    {
+     "wicket": 8,
+     "runs": 9,
+     "balls": 4,
+     "batters": [
+      "Suraj Kashyap",
+      "Mayank Kumar"
+     ],
+     "contributions": {
+      "Suraj Kashyap": 8,
+      "Mayank Kumar": 0
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Harpreet Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 14,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SS Bajwa",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Harpreet Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SS Bajwa",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Emanjot Singh Chahal",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Krish Bhagat",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Emanjot Singh Chahal",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 11,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Krish Bhagat",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Emanjot Singh Chahal",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Jindal",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Emanjot Singh Chahal",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Naman Dhir",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 8,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Harpreet Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 0,
+     "bowler": "Naman Dhir",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Harpreet Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 16,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Naman Dhir",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Krish Bhagat",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 10,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "SS Bajwa",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Krish Bhagat",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 10,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "SS Bajwa",
+     "legal_balls": 6
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "Punjab",
+   "batting_team": "Punjab",
+   "bowling_team": "Bihar",
+   "super_over": false,
+   "total": 152,
+   "wickets": 6,
+   "overs": "13.1",
+   "run_rate": 11.54,
+   "target": 152,
+   "extras": {
+    "legbyes": 2,
+    "wides": 2
+   },
+   "batting": [
+    {
+     "name": "VM Malhotra",
+     "dismissal": "b Mayank Kumar",
+     "runs": 13,
+     "balls": 11,
+     "dots": 5,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 118.2
+    },
+    {
+     "name": "Anmolpreet Singh",
+     "dismissal": "c SD Kumar b Prashant Singh",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "UP Saharan",
+     "dismissal": "c SD Kumar b VP Singh",
+     "runs": 60,
+     "balls": 35,
+     "dots": 10,
+     "fours": 8,
+     "sixes": 2,
+     "strike_rate": 171.4
+    },
+    {
+     "name": "Naman Dhir",
+     "dismissal": "b Suraj Kashyap",
+     "runs": 19,
+     "balls": 6,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 3,
+     "strike_rate": 316.7
+    },
+    {
+     "name": "Ramandeep Singh",
+     "dismissal": "c Suraj Kashyap b Mayank Kumar",
+     "runs": 40,
+     "balls": 19,
+     "dots": 6,
+     "fours": 1,
+     "sixes": 4,
+     "strike_rate": 210.5
+    },
+    {
+     "name": "S Arora",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 2,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 50.0
+    },
+    {
+     "name": "Harpreet Brar",
+     "dismissal": "b VP Singh",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "SS Bajwa",
+     "dismissal": "not out",
+     "runs": 15,
+     "balls": 4,
+     "dots": 0,
+     "fours": 2,
+     "sixes": 1,
+     "strike_rate": 375.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Prashant Singh",
+     "overs": "3.1",
+     "maidens": 0,
+     "runs": 34,
+     "wickets": 1,
+     "economy": 10.74,
+     "dots": 7,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "VP Singh",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 2,
+     "economy": 12.5,
+     "dots": 4,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Mayank Kumar",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 2,
+     "economy": 7.25,
+     "dots": 10,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Suraj Kashyap",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 47,
+     "wickets": 1,
+     "economy": 15.67,
+     "dots": 4,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "R Pratap Singh",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "economy": 15.0,
+     "dots": 1,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 62,
+     "wickets": 2,
+     "run_rate": 10.33
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "7.1",
+     "runs": 90,
+     "wickets": 4,
+     "run_rate": 12.56
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 1,
+     "player": "Anmolpreet Singh",
+     "over": "0.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 39,
+     "player": "VM Malhotra",
+     "over": "3.6",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 3,
+     "score": 68,
+     "player": "Naman Dhir",
+     "over": "6.2",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 4,
+     "score": 133,
+     "player": "Ramandeep Singh",
+     "over": "11.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 137,
+     "player": "UP Saharan",
+     "over": "12.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 137,
+     "player": "Harpreet Brar",
+     "over": "12.3",
+     "kind": "bowled"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 1,
+     "balls": 2,
+     "batters": [
+      "VM Malhotra",
+      "Anmolpreet Singh"
+     ],
+     "contributions": {
+      "VM Malhotra": 0,
+      "Anmolpreet Singh": 0
+     },
+     "ended_by": "Anmolpreet Singh (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 38,
+     "balls": 22,
+     "batters": [
+      "UP Saharan",
+      "VM Malhotra"
+     ],
+     "contributions": {
+      "UP Saharan": 22,
+      "VM Malhotra": 13
+     },
+     "ended_by": "VM Malhotra (bowled)"
+    },
+    {
+     "wicket": 3,
+     "runs": 29,
+     "balls": 14,
+     "batters": [
+      "UP Saharan",
+      "Naman Dhir"
+     ],
+     "contributions": {
+      "UP Saharan": 10,
+      "Naman Dhir": 19
+     },
+     "ended_by": "Naman Dhir (bowled)"
+    },
+    {
+     "wicket": 4,
+     "runs": 65,
+     "balls": 31,
+     "batters": [
+      "Ramandeep Singh",
+      "UP Saharan"
+     ],
+     "contributions": {
+      "Ramandeep Singh": 40,
+      "UP Saharan": 25
+     },
+     "ended_by": "Ramandeep Singh (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 4,
+     "balls": 5,
+     "batters": [
+      "S Arora",
+      "UP Saharan"
+     ],
+     "contributions": {
+      "S Arora": 1,
+      "UP Saharan": 3
+     },
+     "ended_by": "UP Saharan (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 0,
+     "balls": 1,
+     "batters": [
+      "Harpreet Brar",
+      "S Arora"
+     ],
+     "contributions": {
+      "Harpreet Brar": 0,
+      "S Arora": 0
+     },
+     "ended_by": "Harpreet Brar (bowled)"
+    },
+    {
+     "wicket": 7,
+     "runs": 15,
+     "balls": 4,
+     "batters": [
+      "SS Bajwa",
+      "S Arora"
+     ],
+     "contributions": {
+      "SS Bajwa": 15,
+      "S Arora": 0
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 6,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Prashant Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "VP Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Prashant Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 10,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Mayank Kumar",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 15,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Prashant Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mayank Kumar",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 9,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Suraj Kashyap",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mayank Kumar",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Suraj Kashyap",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 15,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "R Pratap Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 27,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Suraj Kashyap",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Mayank Kumar",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 13,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "VP Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Prashant Singh",
+     "legal_balls": 1
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "UP Saharan",
+    "runs": 60,
+    "balls": 35,
+    "strike_rate": 171.4
+   },
+   {
+    "name": "Altamish Ashraf",
+    "runs": 51,
+    "balls": 30,
+    "strike_rate": 170.0
+   },
+   {
+    "name": "Ramandeep Singh",
+    "runs": 40,
+    "balls": 19,
+    "strike_rate": 210.5
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "Harpreet Brar",
+    "figures": "2/22",
+    "overs": "4.0",
+    "economy": 5.5
+   },
+   {
+    "name": "VP Singh",
+    "figures": "2/25",
+    "overs": "2.0",
+    "economy": 12.5
+   },
+   {
+    "name": "Mayank Kumar",
+    "figures": "2/29",
+    "overs": "4.0",
+    "economy": 7.25
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "Bihar",
+   "type": "big_over",
+   "over": 16,
+   "detail": "Over 16 (Naman Dhir) went for 16 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Punjab",
+   "type": "big_over",
+   "over": 5,
+   "detail": "Over 5 (Prashant Singh) went for 15 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Punjab",
+   "type": "required_rate",
+   "over": 6,
+   "detail": "After 6 overs: 62 scored, needed 90 from 14 overs (RRR 6.43)"
+  },
+  {
+   "innings": 2,
+   "team": "Punjab",
+   "type": "required_rate",
+   "over": 10,
+   "detail": "After 10 overs: 101 scored, needed 51 from 10 overs (RRR 5.1)"
+  },
+  {
+   "innings": 2,
+   "team": "Punjab",
+   "type": "big_over",
+   "over": 11,
+   "detail": "Over 11 (Suraj Kashyap) went for 27 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Punjab",
+   "type": "wicket_burst",
+   "over": 13,
+   "detail": "2 wickets fell in over 13 (bowled by VP Singh, 2 credited to VP Singh)"
+  }
+ ],
+ "checks": []
+}

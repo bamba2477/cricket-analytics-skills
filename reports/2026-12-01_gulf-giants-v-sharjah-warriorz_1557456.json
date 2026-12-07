@@ -1,0 +1,1221 @@
+{
+ "match": {
+  "teams": [
+   "Gulf Giants",
+   "Sharjah Warriorz"
+  ],
+  "dates": [
+   "2026-12-01"
+  ],
+  "venue": "Sharjah Cricket Stadium",
+  "city": "Sharjah",
+  "event": "International League T20",
+  "match_number": 14,
+  "match_type": "T20",
+  "overs": 20,
+  "toss": {
+   "decision": "field",
+   "winner": "Sharjah Warriorz"
+  },
+  "player_of_match": [
+   "D Wiese"
+  ],
+  "result": "Gulf Giants won by 50 runs"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "Gulf Giants",
+   "batting_team": "Gulf Giants",
+   "bowling_team": "Sharjah Warriorz",
+   "super_over": false,
+   "total": 203,
+   "wickets": 6,
+   "overs": "20.0",
+   "run_rate": 10.15,
+   "target": null,
+   "extras": {
+    "wides": 3,
+    "legbyes": 3
+   },
+   "batting": [
+    {
+     "name": "Rahmanullah Gurbaz",
+     "dismissal": "c H Kaushik b LV van Beek",
+     "runs": 11,
+     "balls": 12,
+     "dots": 6,
+     "fours": 0,
+     "sixes": 1,
+     "strike_rate": 91.7
+    },
+    {
+     "name": "Ibrahim Zadran",
+     "dismissal": "c LV van Beek b RJ Gleeson",
+     "runs": 35,
+     "balls": 18,
+     "dots": 6,
+     "fours": 3,
+     "sixes": 2,
+     "strike_rate": 194.4
+    },
+    {
+     "name": "S Kalyan",
+     "dismissal": "c AF Milne b PI Walter",
+     "runs": 25,
+     "balls": 19,
+     "dots": 7,
+     "fours": 2,
+     "sixes": 1,
+     "strike_rate": 131.6
+    },
+    {
+     "name": "Azmatullah Omarzai",
+     "dismissal": "c LV van Beek b Waqar Salamkheil",
+     "runs": 26,
+     "balls": 15,
+     "dots": 4,
+     "fours": 0,
+     "sixes": 3,
+     "strike_rate": 173.3
+    },
+    {
+     "name": "H Klaasen",
+     "dismissal": "b PI Walter",
+     "runs": 28,
+     "balls": 15,
+     "dots": 4,
+     "fours": 4,
+     "sixes": 1,
+     "strike_rate": 186.7
+    },
+    {
+     "name": "LS Livingstone",
+     "dismissal": "not out",
+     "runs": 27,
+     "balls": 21,
+     "dots": 5,
+     "fours": 1,
+     "sixes": 1,
+     "strike_rate": 128.6
+    },
+    {
+     "name": "DA Miller",
+     "dismissal": "c TL Seifert b RJ Gleeson",
+     "runs": 1,
+     "balls": 3,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 33.3
+    },
+    {
+     "name": "D Wiese",
+     "dismissal": "not out",
+     "runs": 44,
+     "balls": 17,
+     "dots": 4,
+     "fours": 2,
+     "sixes": 4,
+     "strike_rate": 258.8
+    }
+   ],
+   "bowling": [
+    {
+     "name": "AF Milne",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 48,
+     "wickets": 0,
+     "economy": 12.0,
+     "dots": 9,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "RJ Gleeson",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 49,
+     "wickets": 2,
+     "economy": 12.25,
+     "dots": 6,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Farhan Khan",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 0,
+     "economy": 10.5,
+     "dots": 4,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "LV van Beek",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 36,
+     "wickets": 1,
+     "economy": 9.0,
+     "dots": 8,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "Waqar Salamkheil",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 1,
+     "economy": 7.33,
+     "dots": 6,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "PI Walter",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 2,
+     "economy": 8.0,
+     "dots": 5,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 51,
+     "wickets": 2,
+     "run_rate": 8.5
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 81,
+     "wickets": 2,
+     "run_rate": 9.0
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "5.0",
+     "runs": 71,
+     "wickets": 2,
+     "run_rate": 14.2
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 46,
+     "player": "Ibrahim Zadran",
+     "over": "4.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 50,
+     "player": "Rahmanullah Gurbaz",
+     "over": "5.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 85,
+     "player": "S Kalyan",
+     "over": "9.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 104,
+     "player": "Azmatullah Omarzai",
+     "over": "11.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 143,
+     "player": "H Klaasen",
+     "over": "15.4",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 6,
+     "score": 144,
+     "player": "DA Miller",
+     "over": "16.1",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 46,
+     "balls": 27,
+     "batters": [
+      "Rahmanullah Gurbaz",
+      "Ibrahim Zadran"
+     ],
+     "contributions": {
+      "Rahmanullah Gurbaz": 9,
+      "Ibrahim Zadran": 35
+     },
+     "ended_by": "Ibrahim Zadran (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 4,
+     "balls": 6,
+     "batters": [
+      "S Kalyan",
+      "Rahmanullah Gurbaz"
+     ],
+     "contributions": {
+      "S Kalyan": 2,
+      "Rahmanullah Gurbaz": 2
+     },
+     "ended_by": "Rahmanullah Gurbaz (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 35,
+     "balls": 26,
+     "batters": [
+      "Azmatullah Omarzai",
+      "S Kalyan"
+     ],
+     "contributions": {
+      "Azmatullah Omarzai": 12,
+      "S Kalyan": 23
+     },
+     "ended_by": "S Kalyan (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 19,
+     "balls": 8,
+     "batters": [
+      "H Klaasen",
+      "Azmatullah Omarzai"
+     ],
+     "contributions": {
+      "H Klaasen": 5,
+      "Azmatullah Omarzai": 14
+     },
+     "ended_by": "Azmatullah Omarzai (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 39,
+     "balls": 27,
+     "batters": [
+      "LS Livingstone",
+      "H Klaasen"
+     ],
+     "contributions": {
+      "LS Livingstone": 16,
+      "H Klaasen": 23
+     },
+     "ended_by": "H Klaasen (bowled)"
+    },
+    {
+     "wicket": 6,
+     "runs": 1,
+     "balls": 3,
+     "batters": [
+      "DA Miller",
+      "LS Livingstone"
+     ],
+     "contributions": {
+      "DA Miller": 1,
+      "LS Livingstone": 0
+     },
+     "ended_by": "DA Miller (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 59,
+     "balls": 23,
+     "batters": [
+      "D Wiese",
+      "LS Livingstone"
+     ],
+     "contributions": {
+      "D Wiese": 44,
+      "LS Livingstone": 11
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AF Milne",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RJ Gleeson",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AF Milne",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Farhan Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 12,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "RJ Gleeson",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "LV van Beek",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Farhan Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Waqar Salamkheil",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LV van Beek",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "PI Walter",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 19,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LV van Beek",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Waqar Salamkheil",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "PI Walter",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Waqar Salamkheil",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AF Milne",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 12,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "PI Walter",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 11,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "RJ Gleeson",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LV van Beek",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 26,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AF Milne",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 15,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RJ Gleeson",
+     "legal_balls": 6
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "Sharjah Warriorz",
+   "batting_team": "Sharjah Warriorz",
+   "bowling_team": "Gulf Giants",
+   "super_over": false,
+   "total": 153,
+   "wickets": 9,
+   "overs": "20.0",
+   "run_rate": 7.65,
+   "target": 204,
+   "extras": {
+    "wides": 3,
+    "byes": 4
+   },
+   "batting": [
+    {
+     "name": "TL Seifert",
+     "dismissal": "c LS Livingstone b AS Joseph",
+     "runs": 11,
+     "balls": 9,
+     "dots": 4,
+     "fours": 0,
+     "sixes": 1,
+     "strike_rate": 122.2
+    },
+    {
+     "name": "PI Walter",
+     "dismissal": "c DA Miller b AS Joseph",
+     "runs": 23,
+     "balls": 15,
+     "dots": 5,
+     "fours": 2,
+     "sixes": 1,
+     "strike_rate": 153.3
+    },
+    {
+     "name": "JM Vince",
+     "dismissal": "b AJ Hosein",
+     "runs": 25,
+     "balls": 24,
+     "dots": 8,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 104.2
+    },
+    {
+     "name": "BKG Mendis",
+     "dismissal": "c LS Livingstone b T Shamsi",
+     "runs": 4,
+     "balls": 6,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 66.7
+    },
+    {
+     "name": "Sikandar Raza",
+     "dismissal": "c Azmatullah Omarzai b AJ Hosein",
+     "runs": 6,
+     "balls": 8,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 75.0
+    },
+    {
+     "name": "Mohammad Nabi",
+     "dismissal": "c LS Livingstone b Azmatullah Omarzai",
+     "runs": 53,
+     "balls": 28,
+     "dots": 7,
+     "fours": 3,
+     "sixes": 4,
+     "strike_rate": 189.3
+    },
+    {
+     "name": "LV van Beek",
+     "dismissal": "c H Klaasen b T Shamsi",
+     "runs": 2,
+     "balls": 4,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 50.0
+    },
+    {
+     "name": "H Kaushik",
+     "dismissal": "b T Shamsi",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "AF Milne",
+     "dismissal": "b AS Joseph",
+     "runs": 9,
+     "balls": 14,
+     "dots": 6,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 64.3
+    },
+    {
+     "name": "Farhan Khan",
+     "dismissal": "not out",
+     "runs": 13,
+     "balls": 7,
+     "dots": 3,
+     "fours": 1,
+     "sixes": 1,
+     "strike_rate": 185.7
+    },
+    {
+     "name": "Waqar Salamkheil",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 4,
+     "dots": 4,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "AS Joseph",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 33,
+     "wickets": 3,
+     "economy": 8.25,
+     "dots": 10,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "Azmatullah Omarzai",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 1,
+     "economy": 7.67,
+     "dots": 9,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "AJ Hosein",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 2,
+     "economy": 4.5,
+     "dots": 9,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "T Shamsi",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 3,
+     "economy": 5.25,
+     "dots": 9,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "LS Livingstone",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 0,
+     "economy": 8.5,
+     "dots": 2,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "D Wiese",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 6,
+     "wickets": 0,
+     "economy": 6.0,
+     "dots": 1,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Haider Razzaq",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 31,
+     "wickets": 0,
+     "economy": 15.5,
+     "dots": 4,
+     "wides": 1,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 55,
+     "wickets": 2,
+     "run_rate": 9.17
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 47,
+     "wickets": 5,
+     "run_rate": 5.22
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "5.0",
+     "runs": 51,
+     "wickets": 2,
+     "run_rate": 10.2
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 22,
+     "player": "TL Seifert",
+     "over": "2.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 52,
+     "player": "PI Walter",
+     "over": "5.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 67,
+     "player": "BKG Mendis",
+     "over": "8.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 73,
+     "player": "JM Vince",
+     "over": "9.4",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 5,
+     "score": 76,
+     "player": "Sikandar Raza",
+     "over": "11.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 81,
+     "player": "LV van Beek",
+     "over": "12.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 81,
+     "player": "H Kaushik",
+     "over": "12.2",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 8,
+     "score": 130,
+     "player": "AF Milne",
+     "over": "17.1",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 9,
+     "score": 140,
+     "player": "Mohammad Nabi",
+     "over": "18.2",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 22,
+     "balls": 15,
+     "batters": [
+      "TL Seifert",
+      "PI Walter"
+     ],
+     "contributions": {
+      "TL Seifert": 11,
+      "PI Walter": 9
+     },
+     "ended_by": "TL Seifert (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 30,
+     "balls": 17,
+     "batters": [
+      "JM Vince",
+      "PI Walter"
+     ],
+     "contributions": {
+      "JM Vince": 12,
+      "PI Walter": 14
+     },
+     "ended_by": "PI Walter (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 15,
+     "balls": 19,
+     "batters": [
+      "BKG Mendis",
+      "JM Vince"
+     ],
+     "contributions": {
+      "BKG Mendis": 4,
+      "JM Vince": 11
+     },
+     "ended_by": "BKG Mendis (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 6,
+     "balls": 7,
+     "batters": [
+      "Sikandar Raza",
+      "JM Vince"
+     ],
+     "contributions": {
+      "Sikandar Raza": 4,
+      "JM Vince": 2
+     },
+     "ended_by": "JM Vince (bowled)"
+    },
+    {
+     "wicket": 5,
+     "runs": 3,
+     "balls": 9,
+     "batters": [
+      "Mohammad Nabi",
+      "Sikandar Raza"
+     ],
+     "contributions": {
+      "Mohammad Nabi": 1,
+      "Sikandar Raza": 2
+     },
+     "ended_by": "Sikandar Raza (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 5,
+     "balls": 6,
+     "batters": [
+      "LV van Beek",
+      "Mohammad Nabi"
+     ],
+     "contributions": {
+      "LV van Beek": 2,
+      "Mohammad Nabi": 3
+     },
+     "ended_by": "LV van Beek (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 0,
+     "balls": 1,
+     "batters": [
+      "H Kaushik",
+      "Mohammad Nabi"
+     ],
+     "contributions": {
+      "H Kaushik": 0,
+      "Mohammad Nabi": 0
+     },
+     "ended_by": "H Kaushik (bowled)"
+    },
+    {
+     "wicket": 8,
+     "runs": 49,
+     "balls": 29,
+     "batters": [
+      "AF Milne",
+      "Mohammad Nabi"
+     ],
+     "contributions": {
+      "AF Milne": 9,
+      "Mohammad Nabi": 40
+     },
+     "ended_by": "AF Milne (bowled)"
+    },
+    {
+     "wicket": 9,
+     "runs": 10,
+     "balls": 7,
+     "batters": [
+      "Farhan Khan",
+      "Mohammad Nabi"
+     ],
+     "contributions": {
+      "Farhan Khan": 1,
+      "Mohammad Nabi": 9
+     },
+     "ended_by": "Mohammad Nabi (caught)"
+    },
+    {
+     "wicket": 10,
+     "runs": 13,
+     "balls": 10,
+     "batters": [
+      "Waqar Salamkheil",
+      "Farhan Khan"
+     ],
+     "contributions": {
+      "Waqar Salamkheil": 0,
+      "Farhan Khan": 12
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AS Joseph",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Azmatullah Omarzai",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 8,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "AS Joseph",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AJ Hosein",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 14,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Azmatullah Omarzai",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 9,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "AS Joseph",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Shamsi",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AJ Hosein",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "T Shamsi",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "AJ Hosein",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "T Shamsi",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "AJ Hosein",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 8,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "T Shamsi",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LS Livingstone",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "D Wiese",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LS Livingstone",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 18,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Haider Razzaq",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 6,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "AS Joseph",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Azmatullah Omarzai",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 13,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Haider Razzaq",
+     "legal_balls": 6
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "Mohammad Nabi",
+    "runs": 53,
+    "balls": 28,
+    "strike_rate": 189.3
+   },
+   {
+    "name": "D Wiese",
+    "runs": 44,
+    "balls": 17,
+    "strike_rate": 258.8
+   },
+   {
+    "name": "Ibrahim Zadran",
+    "runs": 35,
+    "balls": 18,
+    "strike_rate": 194.4
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "T Shamsi",
+    "figures": "3/21",
+    "overs": "4.0",
+    "economy": 5.25
+   },
+   {
+    "name": "AS Joseph",
+    "figures": "3/33",
+    "overs": "4.0",
+    "economy": 8.25
+   },
+   {
+    "name": "AJ Hosein",
+    "figures": "2/18",
+    "overs": "4.0",
+    "economy": 4.5
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "Gulf Giants",
+   "type": "big_over",
+   "over": 11,
+   "detail": "Over 11 (LV van Beek) went for 19 runs"
+  },
+  {
+   "innings": 1,
+   "team": "Gulf Giants",
+   "type": "big_over",
+   "over": 19,
+   "detail": "Over 19 (AF Milne) went for 26 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Sharjah Warriorz",
+   "type": "required_rate",
+   "over": 6,
+   "detail": "After 6 overs: 55 scored, needed 149 from 14 overs (RRR 10.64)"
+  },
+  {
+   "innings": 2,
+   "team": "Sharjah Warriorz",
+   "type": "required_rate",
+   "over": 10,
+   "detail": "After 10 overs: 73 scored, needed 131 from 10 overs (RRR 13.1)"
+  },
+  {
+   "innings": 2,
+   "team": "Sharjah Warriorz",
+   "type": "wicket_burst",
+   "over": 13,
+   "detail": "2 wickets fell in over 13 (bowled by T Shamsi, 2 credited to T Shamsi)"
+  },
+  {
+   "innings": 2,
+   "team": "Sharjah Warriorz",
+   "type": "required_rate",
+   "over": 15,
+   "detail": "After 15 overs: 102 scored, needed 102 from 5 overs (RRR 20.4)"
+  },
+  {
+   "innings": 2,
+   "team": "Sharjah Warriorz",
+   "type": "big_over",
+   "over": 17,
+   "detail": "Over 17 (Haider Razzaq) went for 18 runs"
+  }
+ ],
+ "checks": []
+}

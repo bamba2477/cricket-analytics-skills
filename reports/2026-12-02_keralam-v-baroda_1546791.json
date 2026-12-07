@@ -1,0 +1,1038 @@
+{
+ "match": {
+  "teams": [
+   "Keralam",
+   "Baroda"
+  ],
+  "dates": [
+   "2026-12-02"
+  ],
+  "venue": "Vidarbha Cricket Association Ground, Nagpur",
+  "city": "Nagpur",
+  "event": "Syed Mushtaq Ali Trophy",
+  "match_number": null,
+  "match_type": "T20",
+  "overs": 20,
+  "toss": {
+   "decision": "bat",
+   "winner": "Keralam"
+  },
+  "player_of_match": [
+   "JM Sharma"
+  ],
+  "result": "Baroda won by 5 wickets"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "Keralam",
+   "batting_team": "Keralam",
+   "bowling_team": "Baroda",
+   "super_over": false,
+   "total": 223,
+   "wickets": 5,
+   "overs": "20.0",
+   "run_rate": 11.15,
+   "target": null,
+   "extras": {
+    "wides": 6,
+    "legbyes": 4,
+    "byes": 1
+   },
+   "batting": [
+    {
+     "name": "Mohammed Azharuddeen",
+     "dismissal": "c & b R Limbani",
+     "runs": 77,
+     "balls": 46,
+     "dots": 13,
+     "fours": 5,
+     "sixes": 5,
+     "strike_rate": 167.4
+    },
+    {
+     "name": "Rohan Kunnummal",
+     "dismissal": "c Vishnu Solanki b A Sheth",
+     "runs": 36,
+     "balls": 19,
+     "dots": 6,
+     "fours": 4,
+     "sixes": 2,
+     "strike_rate": 189.5
+    },
+    {
+     "name": "SV Samson",
+     "dismissal": "c Bhanu Pania b A Sheth",
+     "runs": 38,
+     "balls": 19,
+     "dots": 5,
+     "fours": 3,
+     "sixes": 3,
+     "strike_rate": 200.0
+    },
+    {
+     "name": "Vishnu Vinod",
+     "dismissal": "run out (JM Sharma)",
+     "runs": 29,
+     "balls": 18,
+     "dots": 6,
+     "fours": 2,
+     "sixes": 2,
+     "strike_rate": 161.1
+    },
+    {
+     "name": "Salman Nizar",
+     "dismissal": "not out",
+     "runs": 24,
+     "balls": 14,
+     "dots": 5,
+     "fours": 0,
+     "sixes": 3,
+     "strike_rate": 171.4
+    },
+    {
+     "name": "Abdul Basith",
+     "dismissal": "c DJ Hooda b SD Patel",
+     "runs": 8,
+     "balls": 3,
+     "dots": 1,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 266.7
+    },
+    {
+     "name": "Sharafuddeen",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "A Sheth",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 46,
+     "wickets": 2,
+     "economy": 11.5,
+     "dots": 10,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "Rasikh Salam",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 34,
+     "wickets": 0,
+     "economy": 8.5,
+     "dots": 7,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "R Limbani",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 44,
+     "wickets": 1,
+     "economy": 11.0,
+     "dots": 7,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "KH Pandya",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 0,
+     "economy": 6.0,
+     "dots": 9,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "SD Patel",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 70,
+     "wickets": 1,
+     "economy": 17.5,
+     "dots": 4,
+     "wides": 2,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 65,
+     "wickets": 1,
+     "run_rate": 10.83
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 97,
+     "wickets": 2,
+     "run_rate": 10.78
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "5.0",
+     "runs": 61,
+     "wickets": 2,
+     "run_rate": 12.2
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 65,
+     "player": "Rohan Kunnummal",
+     "over": "5.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 146,
+     "player": "SV Samson",
+     "over": "12.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 161,
+     "player": "Mohammed Azharuddeen",
+     "over": "14.4",
+     "kind": "caught and bowled"
+    },
+    {
+     "wicket": 4,
+     "score": 196,
+     "player": "Vishnu Vinod",
+     "over": "18.4",
+     "kind": "run out"
+    },
+    {
+     "wicket": 5,
+     "score": 223,
+     "player": "Abdul Basith",
+     "over": "19.5",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 65,
+     "balls": 36,
+     "batters": [
+      "Mohammed Azharuddeen",
+      "Rohan Kunnummal"
+     ],
+     "contributions": {
+      "Mohammed Azharuddeen": 26,
+      "Rohan Kunnummal": 36
+     },
+     "ended_by": "Rohan Kunnummal (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 81,
+     "balls": 40,
+     "batters": [
+      "Mohammed Azharuddeen",
+      "SV Samson"
+     ],
+     "contributions": {
+      "Mohammed Azharuddeen": 39,
+      "SV Samson": 38
+     },
+     "ended_by": "SV Samson (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 15,
+     "balls": 12,
+     "batters": [
+      "Vishnu Vinod",
+      "Mohammed Azharuddeen"
+     ],
+     "contributions": {
+      "Vishnu Vinod": 2,
+      "Mohammed Azharuddeen": 12
+     },
+     "ended_by": "Mohammed Azharuddeen (caught and bowled)"
+    },
+    {
+     "wicket": 4,
+     "runs": 35,
+     "balls": 24,
+     "batters": [
+      "Salman Nizar",
+      "Vishnu Vinod"
+     ],
+     "contributions": {
+      "Salman Nizar": 5,
+      "Vishnu Vinod": 27
+     },
+     "ended_by": "Vishnu Vinod (run out)"
+    },
+    {
+     "wicket": 5,
+     "runs": 27,
+     "balls": 7,
+     "batters": [
+      "Abdul Basith",
+      "Salman Nizar"
+     ],
+     "contributions": {
+      "Abdul Basith": 8,
+      "Salman Nizar": 19
+     },
+     "ended_by": "Abdul Basith (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 0,
+     "balls": 1,
+     "batters": [
+      "Sharafuddeen",
+      "Salman Nizar"
+     ],
+     "contributions": {
+      "Sharafuddeen": 0,
+      "Salman Nizar": 0
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Sheth",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Rasikh Salam",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 15,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "R Limbani",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 13,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Rasikh Salam",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KH Pandya",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 20,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "A Sheth",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KH Pandya",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 17,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SD Patel",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KH Pandya",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "R Limbani",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KH Pandya",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 24,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SD Patel",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 15,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "A Sheth",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Rasikh Salam",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "R Limbani",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Sheth",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SD Patel",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Rasikh Salam",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 15,
+     "wickets": 1,
+     "bowler_wickets": 0,
+     "bowler": "R Limbani",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 19,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "SD Patel",
+     "legal_balls": 6
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "Baroda",
+   "batting_team": "Baroda",
+   "bowling_team": "Keralam",
+   "super_over": false,
+   "total": 229,
+   "wickets": 5,
+   "overs": "19.0",
+   "run_rate": 12.05,
+   "target": 224,
+   "extras": {
+    "wides": 6,
+    "legbyes": 2,
+    "noballs": 1
+   },
+   "batting": [
+    {
+     "name": "SS Sharma",
+     "dismissal": "c Karthik B Nair b Vaisakh Chandran",
+     "runs": 47,
+     "balls": 28,
+     "dots": 5,
+     "fours": 6,
+     "sixes": 1,
+     "strike_rate": 167.9
+    },
+    {
+     "name": "Vishnu Solanki",
+     "dismissal": "c MD Nidheesh b Vaisakh Chandran",
+     "runs": 30,
+     "balls": 21,
+     "dots": 10,
+     "fours": 1,
+     "sixes": 3,
+     "strike_rate": 142.9
+    },
+    {
+     "name": "DJ Hooda",
+     "dismissal": "c Karthik B Nair b Abdul Basith",
+     "runs": 17,
+     "balls": 9,
+     "dots": 2,
+     "fours": 1,
+     "sixes": 1,
+     "strike_rate": 188.9
+    },
+    {
+     "name": "Rasikh Salam",
+     "dismissal": "lbw b Karthik B Nair",
+     "runs": 25,
+     "balls": 15,
+     "dots": 5,
+     "fours": 3,
+     "sixes": 1,
+     "strike_rate": 166.7
+    },
+    {
+     "name": "JM Sharma",
+     "dismissal": "not out",
+     "runs": 57,
+     "balls": 22,
+     "dots": 3,
+     "fours": 6,
+     "sixes": 4,
+     "strike_rate": 259.1
+    },
+    {
+     "name": "KH Pandya",
+     "dismissal": "b Vaisakh Chandran",
+     "runs": 37,
+     "balls": 18,
+     "dots": 4,
+     "fours": 4,
+     "sixes": 2,
+     "strike_rate": 205.6
+    },
+    {
+     "name": "Bhanu Pania",
+     "dismissal": "not out",
+     "runs": 7,
+     "balls": 2,
+     "dots": 0,
+     "fours": 0,
+     "sixes": 1,
+     "strike_rate": 350.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "MD Nidheesh",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 0,
+     "economy": 9.5,
+     "dots": 8,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "KM Asif",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 42,
+     "wickets": 0,
+     "economy": 14.0,
+     "dots": 4,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "Vaisakh Chandran",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 47,
+     "wickets": 3,
+     "economy": 11.75,
+     "dots": 7,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Karthik B Nair",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 37,
+     "wickets": 1,
+     "economy": 9.25,
+     "dots": 6,
+     "wides": 2,
+     "noballs": 1
+    },
+    {
+     "name": "Abdul Basith",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 1,
+     "economy": 13.5,
+     "dots": 2,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Sharafuddeen",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 36,
+     "wickets": 0,
+     "economy": 18.0,
+     "dots": 2,
+     "wides": 2,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 61,
+     "wickets": 1,
+     "run_rate": 10.17
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 94,
+     "wickets": 3,
+     "run_rate": 10.44
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "4.0",
+     "runs": 74,
+     "wickets": 1,
+     "run_rate": 18.5
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 48,
+     "player": "Vishnu Solanki",
+     "over": "5.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 84,
+     "player": "DJ Hooda",
+     "over": "7.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 115,
+     "player": "SS Sharma",
+     "over": "11.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 129,
+     "player": "Rasikh Salam",
+     "over": "12.4",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 5,
+     "score": 216,
+     "player": "KH Pandya",
+     "over": "18.3",
+     "kind": "bowled"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 48,
+     "balls": 31,
+     "batters": [
+      "SS Sharma",
+      "Vishnu Solanki"
+     ],
+     "contributions": {
+      "SS Sharma": 16,
+      "Vishnu Solanki": 30
+     },
+     "ended_by": "Vishnu Solanki (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 36,
+     "balls": 17,
+     "batters": [
+      "DJ Hooda",
+      "SS Sharma"
+     ],
+     "contributions": {
+      "DJ Hooda": 17,
+      "SS Sharma": 16
+     },
+     "ended_by": "DJ Hooda (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 31,
+     "balls": 19,
+     "batters": [
+      "SS Sharma",
+      "Rasikh Salam"
+     ],
+     "contributions": {
+      "SS Sharma": 15,
+      "Rasikh Salam": 14
+     },
+     "ended_by": "SS Sharma (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 14,
+     "balls": 9,
+     "batters": [
+      "JM Sharma",
+      "Rasikh Salam"
+     ],
+     "contributions": {
+      "JM Sharma": 3,
+      "Rasikh Salam": 11
+     },
+     "ended_by": "Rasikh Salam (lbw)"
+    },
+    {
+     "wicket": 5,
+     "runs": 87,
+     "balls": 35,
+     "batters": [
+      "KH Pandya",
+      "JM Sharma"
+     ],
+     "contributions": {
+      "KH Pandya": 37,
+      "JM Sharma": 48
+     },
+     "ended_by": "KH Pandya (bowled)"
+    },
+    {
+     "wicket": 6,
+     "runs": 13,
+     "balls": 3,
+     "batters": [
+      "Bhanu Pania",
+      "JM Sharma"
+     ],
+     "contributions": {
+      "Bhanu Pania": 7,
+      "JM Sharma": 6
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Nidheesh",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KM Asif",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Nidheesh",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 21,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KM Asif",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Nidheesh",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 13,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Vaisakh Chandran",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Karthik B Nair",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 11,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Abdul Basith",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Sharafuddeen",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Vaisakh Chandran",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Karthik B Nair",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Vaisakh Chandran",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 8,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Karthik B Nair",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 16,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Abdul Basith",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Karthik B Nair",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 13,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KM Asif",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 25,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Sharafuddeen",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 19,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MD Nidheesh",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 17,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Vaisakh Chandran",
+     "legal_balls": 6
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "Mohammed Azharuddeen",
+    "runs": 77,
+    "balls": 46,
+    "strike_rate": 167.4
+   },
+   {
+    "name": "JM Sharma",
+    "runs": 57,
+    "balls": 22,
+    "strike_rate": 259.1
+   },
+   {
+    "name": "SS Sharma",
+    "runs": 47,
+    "balls": 28,
+    "strike_rate": 167.9
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "Vaisakh Chandran",
+    "figures": "3/47",
+    "overs": "4.0",
+    "economy": 11.75
+   },
+   {
+    "name": "A Sheth",
+    "figures": "2/46",
+    "overs": "4.0",
+    "economy": 11.5
+   },
+   {
+    "name": "Abdul Basith",
+    "figures": "1/27",
+    "overs": "2.0",
+    "economy": 13.5
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "Keralam",
+   "type": "big_over",
+   "over": 6,
+   "detail": "Over 6 (A Sheth) went for 20 runs"
+  },
+  {
+   "innings": 1,
+   "team": "Keralam",
+   "type": "big_over",
+   "over": 12,
+   "detail": "Over 12 (SD Patel) went for 24 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Baroda",
+   "type": "big_over",
+   "over": 4,
+   "detail": "Over 4 (KM Asif) went for 21 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Baroda",
+   "type": "required_rate",
+   "over": 6,
+   "detail": "After 6 overs: 61 scored, needed 163 from 14 overs (RRR 11.64)"
+  },
+  {
+   "innings": 2,
+   "team": "Baroda",
+   "type": "required_rate",
+   "over": 10,
+   "detail": "After 10 overs: 106 scored, needed 118 from 10 overs (RRR 11.8)"
+  },
+  {
+   "innings": 2,
+   "team": "Baroda",
+   "type": "required_rate",
+   "over": 15,
+   "detail": "After 15 overs: 155 scored, needed 69 from 5 overs (RRR 13.8)"
+  },
+  {
+   "innings": 2,
+   "team": "Baroda",
+   "type": "big_over",
+   "over": 17,
+   "detail": "Over 17 (Sharafuddeen) went for 25 runs"
+  }
+ ],
+ "checks": []
+}

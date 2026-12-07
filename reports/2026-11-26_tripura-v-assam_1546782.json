@@ -1,0 +1,1197 @@
+{
+ "match": {
+  "teams": [
+   "Tripura",
+   "Assam"
+  ],
+  "dates": [
+   "2026-11-26"
+  ],
+  "venue": "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",
+  "city": "New Chandigarh",
+  "event": "Syed Mushtaq Ali Trophy",
+  "match_number": null,
+  "match_type": "T20",
+  "overs": 20,
+  "toss": {
+   "decision": "field",
+   "winner": "Assam"
+  },
+  "player_of_match": [
+   "Manisankar Murasingh"
+  ],
+  "result": "Tripura won by 5 runs"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "Tripura",
+   "batting_team": "Tripura",
+   "bowling_team": "Assam",
+   "super_over": false,
+   "total": 170,
+   "wickets": 9,
+   "overs": "20.0",
+   "run_rate": 8.5,
+   "target": null,
+   "extras": {
+    "wides": 9,
+    "noballs": 3,
+    "legbyes": 1
+   },
+   "batting": [
+    {
+     "name": "Mandeep Singh",
+     "dismissal": "c Akash Sengupta b Jitumoni Kalita",
+     "runs": 29,
+     "balls": 28,
+     "dots": 9,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 103.6
+    },
+    {
+     "name": "Arkaprabha Sinha",
+     "dismissal": "c Jitumoni Kalita b Mrinmoy Dutta",
+     "runs": 7,
+     "balls": 5,
+     "dots": 2,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 140.0
+    },
+    {
+     "name": "ST Paul",
+     "dismissal": "c Denish Das b Mrinmoy Dutta",
+     "runs": 6,
+     "balls": 6,
+     "dots": 3,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "SR Das",
+     "dismissal": "c RM Sen b Mrinmoy Dutta",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "L Thareja",
+     "dismissal": "lbw b Akash Sengupta",
+     "runs": 22,
+     "balls": 28,
+     "dots": 12,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 78.6
+    },
+    {
+     "name": "Manisankar Murasingh",
+     "dismissal": "c Akash Sengupta b Mrinmoy Dutta",
+     "runs": 47,
+     "balls": 28,
+     "dots": 6,
+     "fours": 2,
+     "sixes": 3,
+     "strike_rate": 167.9
+    },
+    {
+     "name": "AB Barman",
+     "dismissal": "run out (Denish Das, Akash Sengupta)",
+     "runs": 36,
+     "balls": 19,
+     "dots": 2,
+     "fours": 3,
+     "sixes": 2,
+     "strike_rate": 189.5
+    },
+    {
+     "name": "Saurabh Das",
+     "dismissal": "run out (Denish Das, RM Sen)",
+     "runs": 9,
+     "balls": 6,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 1,
+     "strike_rate": 150.0
+    },
+    {
+     "name": "AK Sarkar",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 0,
+     "dots": 0,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": null
+    },
+    {
+     "name": "SS Sarkar",
+     "dismissal": "run out (Jitumoni Kalita)",
+     "runs": 1,
+     "balls": 2,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 50.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Mukhtar Hussain",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 35,
+     "wickets": 0,
+     "economy": 8.75,
+     "dots": 7,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "Mrinmoy Dutta",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 4,
+     "economy": 7.5,
+     "dots": 13,
+     "wides": 4,
+     "noballs": 0
+    },
+    {
+     "name": "Jitumoni Kalita",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 1,
+     "economy": 7.5,
+     "dots": 5,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Roshan Alam",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 0,
+     "economy": 7.5,
+     "dots": 7,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "Akash Sengupta",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 44,
+     "wickets": 1,
+     "economy": 11.0,
+     "dots": 4,
+     "wides": 2,
+     "noballs": 3
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 40,
+     "wickets": 3,
+     "run_rate": 6.67
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 74,
+     "wickets": 2,
+     "run_rate": 8.22
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "5.0",
+     "runs": 56,
+     "wickets": 4,
+     "run_rate": 11.2
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 8,
+     "player": "Arkaprabha Sinha",
+     "over": "1.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 22,
+     "player": "ST Paul",
+     "over": "3.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 22,
+     "player": "SR Das",
+     "over": "3.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 66,
+     "player": "Mandeep Singh",
+     "over": "10.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 72,
+     "player": "L Thareja",
+     "over": "11.5",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 6,
+     "score": 153,
+     "player": "Manisankar Murasingh",
+     "over": "18.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 161,
+     "player": "AB Barman",
+     "over": "19.1",
+     "kind": "run out"
+    },
+    {
+     "wicket": 8,
+     "score": 168,
+     "player": "Saurabh Das",
+     "over": "19.5",
+     "kind": "run out"
+    },
+    {
+     "wicket": 9,
+     "score": 170,
+     "player": "SS Sarkar",
+     "over": "19.6",
+     "kind": "run out"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 8,
+     "balls": 7,
+     "batters": [
+      "Mandeep Singh",
+      "Arkaprabha Sinha"
+     ],
+     "contributions": {
+      "Mandeep Singh": 1,
+      "Arkaprabha Sinha": 7
+     },
+     "ended_by": "Arkaprabha Sinha (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 14,
+     "balls": 13,
+     "batters": [
+      "ST Paul",
+      "Mandeep Singh"
+     ],
+     "contributions": {
+      "ST Paul": 6,
+      "Mandeep Singh": 6
+     },
+     "ended_by": "ST Paul (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 0,
+     "balls": 1,
+     "batters": [
+      "SR Das",
+      "Mandeep Singh"
+     ],
+     "contributions": {
+      "SR Das": 0,
+      "Mandeep Singh": 0
+     },
+     "ended_by": "SR Das (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 44,
+     "balls": 43,
+     "batters": [
+      "L Thareja",
+      "Mandeep Singh"
+     ],
+     "contributions": {
+      "L Thareja": 20,
+      "Mandeep Singh": 22
+     },
+     "ended_by": "Mandeep Singh (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 6,
+     "balls": 7,
+     "batters": [
+      "Manisankar Murasingh",
+      "L Thareja"
+     ],
+     "contributions": {
+      "Manisankar Murasingh": 4,
+      "L Thareja": 2
+     },
+     "ended_by": "L Thareja (lbw)"
+    },
+    {
+     "wicket": 6,
+     "runs": 81,
+     "balls": 41,
+     "batters": [
+      "AB Barman",
+      "Manisankar Murasingh"
+     ],
+     "contributions": {
+      "AB Barman": 30,
+      "Manisankar Murasingh": 43
+     },
+     "ended_by": "Manisankar Murasingh (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 8,
+     "balls": 3,
+     "batters": [
+      "Saurabh Das",
+      "AB Barman"
+     ],
+     "contributions": {
+      "Saurabh Das": 2,
+      "AB Barman": 6
+     },
+     "ended_by": "AB Barman (run out)"
+    },
+    {
+     "wicket": 8,
+     "runs": 7,
+     "balls": 4,
+     "batters": [
+      "Saurabh Das",
+      "AK Sarkar"
+     ],
+     "contributions": {
+      "Saurabh Das": 7,
+      "AK Sarkar": 0
+     },
+     "ended_by": "Saurabh Das (run out)"
+    },
+    {
+     "wicket": 9,
+     "runs": 2,
+     "balls": 1,
+     "batters": [
+      "SS Sarkar",
+      "AK Sarkar"
+     ],
+     "contributions": {
+      "SS Sarkar": 1,
+      "AK Sarkar": 0
+     },
+     "ended_by": "SS Sarkar (run out)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mukhtar Hussain",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Mrinmoy Dutta",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mukhtar Hussain",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 6,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "Mrinmoy Dutta",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mukhtar Hussain",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mrinmoy Dutta",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Jitumoni Kalita",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Roshan Alam",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Jitumoni Kalita",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Roshan Alam",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 6,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Jitumoni Kalita",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Akash Sengupta",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Jitumoni Kalita",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 21,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akash Sengupta",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Roshan Alam",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mukhtar Hussain",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Roshan Alam",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akash Sengupta",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 14,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Mrinmoy Dutta",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 10,
+     "wickets": 3,
+     "bowler_wickets": 0,
+     "bowler": "Akash Sengupta",
+     "legal_balls": 6
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "Assam",
+   "batting_team": "Assam",
+   "bowling_team": "Tripura",
+   "super_over": false,
+   "total": 165,
+   "wickets": 7,
+   "overs": "20.0",
+   "run_rate": 8.25,
+   "target": 171,
+   "extras": {
+    "wides": 7,
+    "byes": 1
+   },
+   "batting": [
+    {
+     "name": "PPK Saikia",
+     "dismissal": "b L Thareja",
+     "runs": 39,
+     "balls": 24,
+     "dots": 8,
+     "fours": 6,
+     "sixes": 1,
+     "strike_rate": 162.5
+    },
+    {
+     "name": "Bishal Saha",
+     "dismissal": "c Arkaprabha Sinha b Manisankar Murasingh",
+     "runs": 21,
+     "balls": 17,
+     "dots": 8,
+     "fours": 0,
+     "sixes": 2,
+     "strike_rate": 123.5
+    },
+    {
+     "name": "Denish Das",
+     "dismissal": "c DA Singh b Manisankar Murasingh",
+     "runs": 37,
+     "balls": 33,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 1,
+     "strike_rate": 112.1
+    },
+    {
+     "name": "Jitu Ali",
+     "dismissal": "c Mandeep Singh b L Thareja",
+     "runs": 4,
+     "balls": 6,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 66.7
+    },
+    {
+     "name": "Saahil Jain",
+     "dismissal": "c ST Paul b CK Paul",
+     "runs": 5,
+     "balls": 9,
+     "dots": 4,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 55.6
+    },
+    {
+     "name": "RM Sen",
+     "dismissal": "not out",
+     "runs": 33,
+     "balls": 23,
+     "dots": 7,
+     "fours": 2,
+     "sixes": 2,
+     "strike_rate": 143.5
+    },
+    {
+     "name": "Akash Sengupta",
+     "dismissal": "c L Thareja b Saurabh Das",
+     "runs": 14,
+     "balls": 6,
+     "dots": 1,
+     "fours": 1,
+     "sixes": 1,
+     "strike_rate": 233.3
+    },
+    {
+     "name": "Mukhtar Hussain",
+     "dismissal": "run out (Arkaprabha Sinha)",
+     "runs": 4,
+     "balls": 2,
+     "dots": 1,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 200.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Manisankar Murasingh",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 2,
+     "economy": 6.5,
+     "dots": 9,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Saurabh Das",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 51,
+     "wickets": 1,
+     "economy": 12.75,
+     "dots": 6,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "AK Sarkar",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 0,
+     "economy": 7.25,
+     "dots": 8,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "SS Sarkar",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 0,
+     "economy": 18.0,
+     "dots": 2,
+     "wides": 6,
+     "noballs": 0
+    },
+    {
+     "name": "CK Paul",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 1,
+     "economy": 6.25,
+     "dots": 4,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "L Thareja",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 2,
+     "economy": 5.0,
+     "dots": 4,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 57,
+     "wickets": 1,
+     "run_rate": 9.5
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 49,
+     "wickets": 3,
+     "run_rate": 5.44
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "5.0",
+     "runs": 59,
+     "wickets": 3,
+     "run_rate": 11.8
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 56,
+     "player": "Bishal Saha",
+     "over": "5.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 73,
+     "player": "PPK Saikia",
+     "over": "7.6",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 3,
+     "score": 83,
+     "player": "Jitu Ali",
+     "over": "9.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 94,
+     "player": "Saahil Jain",
+     "over": "12.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 141,
+     "player": "Denish Das",
+     "over": "18.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 161,
+     "player": "Akash Sengupta",
+     "over": "19.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 165,
+     "player": "Mukhtar Hussain",
+     "over": "19.6",
+     "kind": "run out"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 56,
+     "balls": 34,
+     "batters": [
+      "PPK Saikia",
+      "Bishal Saha"
+     ],
+     "contributions": {
+      "PPK Saikia": 29,
+      "Bishal Saha": 21
+     },
+     "ended_by": "Bishal Saha (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 17,
+     "balls": 14,
+     "batters": [
+      "Denish Das",
+      "PPK Saikia"
+     ],
+     "contributions": {
+      "Denish Das": 7,
+      "PPK Saikia": 10
+     },
+     "ended_by": "PPK Saikia (bowled)"
+    },
+    {
+     "wicket": 3,
+     "runs": 10,
+     "balls": 11,
+     "batters": [
+      "Denish Das",
+      "Jitu Ali"
+     ],
+     "contributions": {
+      "Denish Das": 6,
+      "Jitu Ali": 4
+     },
+     "ended_by": "Jitu Ali (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 11,
+     "balls": 15,
+     "batters": [
+      "Saahil Jain",
+      "Denish Das"
+     ],
+     "contributions": {
+      "Saahil Jain": 5,
+      "Denish Das": 6
+     },
+     "ended_by": "Saahil Jain (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 47,
+     "balls": 35,
+     "batters": [
+      "RM Sen",
+      "Denish Das"
+     ],
+     "contributions": {
+      "RM Sen": 28,
+      "Denish Das": 18
+     },
+     "ended_by": "Denish Das (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 20,
+     "balls": 9,
+     "batters": [
+      "Akash Sengupta",
+      "RM Sen"
+     ],
+     "contributions": {
+      "Akash Sengupta": 14,
+      "RM Sen": 5
+     },
+     "ended_by": "Akash Sengupta (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 4,
+     "balls": 2,
+     "batters": [
+      "Mukhtar Hussain",
+      "RM Sen"
+     ],
+     "contributions": {
+      "Mukhtar Hussain": 4,
+      "RM Sen": 0
+     },
+     "ended_by": "Mukhtar Hussain (run out)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Manisankar Murasingh",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 13,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Saurabh Das",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AK Sarkar",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 18,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SS Sarkar",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AK Sarkar",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Manisankar Murasingh",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CK Paul",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "L Thareja",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CK Paul",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "L Thareja",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CK Paul",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "L Thareja",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "CK Paul",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Saurabh Das",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AK Sarkar",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 15,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Saurabh Das",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Manisankar Murasingh",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AK Sarkar",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Manisankar Murasingh",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 17,
+     "wickets": 2,
+     "bowler_wickets": 1,
+     "bowler": "Saurabh Das",
+     "legal_balls": 6
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "Manisankar Murasingh",
+    "runs": 47,
+    "balls": 28,
+    "strike_rate": 167.9
+   },
+   {
+    "name": "PPK Saikia",
+    "runs": 39,
+    "balls": 24,
+    "strike_rate": 162.5
+   },
+   {
+    "name": "Denish Das",
+    "runs": 37,
+    "balls": 33,
+    "strike_rate": 112.1
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "Mrinmoy Dutta",
+    "figures": "4/30",
+    "overs": "4.0",
+    "economy": 7.5
+   },
+   {
+    "name": "L Thareja",
+    "figures": "2/15",
+    "overs": "3.0",
+    "economy": 5.0
+   },
+   {
+    "name": "Manisankar Murasingh",
+    "figures": "2/26",
+    "overs": "4.0",
+    "economy": 6.5
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "Tripura",
+   "type": "wicket_burst",
+   "over": 4,
+   "detail": "2 wickets fell in over 4 (bowled by Mrinmoy Dutta, 2 credited to Mrinmoy Dutta)"
+  },
+  {
+   "innings": 1,
+   "team": "Tripura",
+   "type": "big_over",
+   "over": 14,
+   "detail": "Over 14 (Akash Sengupta) went for 21 runs"
+  },
+  {
+   "innings": 1,
+   "team": "Tripura",
+   "type": "wicket_burst",
+   "over": 20,
+   "detail": "3 wickets fell in over 20 (bowled by Akash Sengupta)"
+  },
+  {
+   "innings": 2,
+   "team": "Assam",
+   "type": "big_over",
+   "over": 4,
+   "detail": "Over 4 (SS Sarkar) went for 18 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Assam",
+   "type": "required_rate",
+   "over": 6,
+   "detail": "After 6 overs: 57 scored, needed 114 from 14 overs (RRR 8.14)"
+  },
+  {
+   "innings": 2,
+   "team": "Assam",
+   "type": "required_rate",
+   "over": 10,
+   "detail": "After 10 overs: 84 scored, needed 87 from 10 overs (RRR 8.7)"
+  },
+  {
+   "innings": 2,
+   "team": "Assam",
+   "type": "required_rate",
+   "over": 15,
+   "detail": "After 15 overs: 106 scored, needed 65 from 5 overs (RRR 13.0)"
+  },
+  {
+   "innings": 2,
+   "team": "Assam",
+   "type": "big_over",
+   "over": 20,
+   "detail": "Over 20 (Saurabh Das) went for 17 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Assam",
+   "type": "wicket_burst",
+   "over": 20,
+   "detail": "2 wickets fell in over 20 (bowled by Saurabh Das, 1 credited to Saurabh Das)"
+  }
+ ],
+ "checks": []
+}

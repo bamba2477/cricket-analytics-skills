@@ -1,0 +1,1365 @@
+{
+ "match": {
+  "teams": [
+   "Namibia",
+   "Italy"
+  ],
+  "dates": [
+   "2026-12-06"
+  ],
+  "venue": "Mulpani Cricket Ground",
+  "city": "Kathmandu",
+  "event": "ICC Cricket World Cup Qualifier Play-off",
+  "match_number": 6,
+  "match_type": "ODI",
+  "overs": 50,
+  "toss": {
+   "decision": "field",
+   "winner": "Italy"
+  },
+  "player_of_match": [
+   "JN Frylinck"
+  ],
+  "result": "Namibia won by 159 runs"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "Namibia",
+   "batting_team": "Namibia",
+   "bowling_team": "Italy",
+   "super_over": false,
+   "total": 271,
+   "wickets": 4,
+   "overs": "47.0",
+   "run_rate": 5.77,
+   "target": null,
+   "extras": {
+    "legbyes": 5,
+    "wides": 12
+   },
+   "batting": [
+    {
+     "name": "M van Lingen",
+     "dismissal": "c GP Meade b CJPF Kalugamage",
+     "runs": 57,
+     "balls": 64,
+     "dots": 32,
+     "fours": 5,
+     "sixes": 1,
+     "strike_rate": 89.1
+    },
+    {
+     "name": "L Steenkamp",
+     "dismissal": "b HJ Manenti",
+     "runs": 22,
+     "balls": 37,
+     "dots": 27,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 59.5
+    },
+    {
+     "name": "MG Erasmus",
+     "dismissal": "c WL Madsen b A Senaratne",
+     "runs": 50,
+     "balls": 61,
+     "dots": 34,
+     "fours": 5,
+     "sixes": 1,
+     "strike_rate": 82.0
+    },
+    {
+     "name": "JN Frylinck",
+     "dismissal": "c M Campopiano b Ali Hasan",
+     "runs": 78,
+     "balls": 78,
+     "dots": 36,
+     "fours": 4,
+     "sixes": 3,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "MB Kruger",
+     "dismissal": "not out",
+     "runs": 46,
+     "balls": 41,
+     "dots": 14,
+     "fours": 5,
+     "sixes": 0,
+     "strike_rate": 112.2
+    },
+    {
+     "name": "JJ Smit",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "dots": 0,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 100.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "G Stewart",
+     "overs": "10.0",
+     "maidens": 0,
+     "runs": 63,
+     "wickets": 0,
+     "economy": 6.3,
+     "dots": 29,
+     "wides": 3,
+     "noballs": 0
+    },
+    {
+     "name": "Ali Hasan",
+     "overs": "10.0",
+     "maidens": 1,
+     "runs": 50,
+     "wickets": 1,
+     "economy": 5.0,
+     "dots": 36,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "HJ Manenti",
+     "overs": "9.0",
+     "maidens": 0,
+     "runs": 59,
+     "wickets": 1,
+     "economy": 6.56,
+     "dots": 27,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "JT Smuts",
+     "overs": "9.0",
+     "maidens": 0,
+     "runs": 44,
+     "wickets": 0,
+     "economy": 4.89,
+     "dots": 26,
+     "wides": 5,
+     "noballs": 0
+    },
+    {
+     "name": "J Webb",
+     "overs": "4.0",
+     "maidens": 2,
+     "runs": 19,
+     "wickets": 0,
+     "economy": 4.75,
+     "dots": 15,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "CJPF Kalugamage",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 1,
+     "economy": 5.67,
+     "dots": 6,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "A Senaratne",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 1,
+     "economy": 7.0,
+     "dots": 4,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-10",
+     "overs_bowled": "10.0",
+     "runs": 45,
+     "wickets": 0,
+     "run_rate": 4.5
+    },
+    {
+     "phase": "Middle",
+     "overs": "11-40",
+     "overs_bowled": "30.0",
+     "runs": 151,
+     "wickets": 3,
+     "run_rate": 5.03
+    },
+    {
+     "phase": "Death",
+     "overs": "41-50",
+     "overs_bowled": "7.0",
+     "runs": 75,
+     "wickets": 1,
+     "run_rate": 10.71
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 56,
+     "player": "L Steenkamp",
+     "over": "11.5",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 2,
+     "score": 106,
+     "player": "M van Lingen",
+     "over": "21.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 152,
+     "player": "MG Erasmus",
+     "over": "30.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 269,
+     "player": "JN Frylinck",
+     "over": "46.4",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 56,
+     "balls": 71,
+     "batters": [
+      "M van Lingen",
+      "L Steenkamp"
+     ],
+     "contributions": {
+      "M van Lingen": 33,
+      "L Steenkamp": 22
+     },
+     "ended_by": "L Steenkamp (bowled)"
+    },
+    {
+     "wicket": 2,
+     "runs": 50,
+     "balls": 61,
+     "batters": [
+      "MG Erasmus",
+      "M van Lingen"
+     ],
+     "contributions": {
+      "MG Erasmus": 21,
+      "M van Lingen": 24
+     },
+     "ended_by": "M van Lingen (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 46,
+     "balls": 51,
+     "batters": [
+      "MG Erasmus",
+      "JN Frylinck"
+     ],
+     "contributions": {
+      "MG Erasmus": 29,
+      "JN Frylinck": 17
+     },
+     "ended_by": "MG Erasmus (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 117,
+     "balls": 97,
+     "batters": [
+      "MB Kruger",
+      "JN Frylinck"
+     ],
+     "contributions": {
+      "MB Kruger": 45,
+      "JN Frylinck": 61
+     },
+     "ended_by": "JN Frylinck (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 2,
+     "balls": 2,
+     "batters": [
+      "JJ Smit",
+      "MB Kruger"
+     ],
+     "contributions": {
+      "JJ Smit": 1,
+      "MB Kruger": 1
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Stewart",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 13,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ali Hasan",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Stewart",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ali Hasan",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Stewart",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ali Hasan",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Stewart",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ali Hasan",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Stewart",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HJ Manenti",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Stewart",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "HJ Manenti",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JT Smuts",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HJ Manenti",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JT Smuts",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 14,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HJ Manenti",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JT Smuts",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HJ Manenti",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JT Smuts",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HJ Manenti",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Webb",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 6,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "CJPF Kalugamage",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Webb",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CJPF Kalugamage",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Webb",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CJPF Kalugamage",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Webb",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ali Hasan",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Senaratne",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ali Hasan",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "A Senaratne",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ali Hasan",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JT Smuts",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Stewart",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JT Smuts",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Stewart",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JT Smuts",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HJ Manenti",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JT Smuts",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HJ Manenti",
+     "legal_balls": 6
+    },
+    {
+     "over": 41,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JT Smuts",
+     "legal_balls": 6
+    },
+    {
+     "over": 42,
+     "runs": 15,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HJ Manenti",
+     "legal_balls": 6
+    },
+    {
+     "over": 43,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ali Hasan",
+     "legal_balls": 6
+    },
+    {
+     "over": 44,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Stewart",
+     "legal_balls": 6
+    },
+    {
+     "over": 45,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ali Hasan",
+     "legal_balls": 6
+    },
+    {
+     "over": 46,
+     "runs": 17,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Stewart",
+     "legal_balls": 6
+    },
+    {
+     "over": 47,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Ali Hasan",
+     "legal_balls": 6
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "Italy",
+   "batting_team": "Italy",
+   "bowling_team": "Namibia",
+   "super_over": false,
+   "total": 112,
+   "wickets": 9,
+   "overs": "24.4",
+   "run_rate": 4.54,
+   "target": 272,
+   "extras": {
+    "wides": 7,
+    "legbyes": 1
+   },
+   "batting": [
+    {
+     "name": "J Mosca",
+     "dismissal": "c ZE Green b JJ Smit",
+     "runs": 2,
+     "balls": 6,
+     "dots": 5,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 33.3
+    },
+    {
+     "name": "GP Meade",
+     "dismissal": "c R Trumpelmann b BM Scholtz",
+     "runs": 3,
+     "balls": 13,
+     "dots": 10,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 23.1
+    },
+    {
+     "name": "JT Smuts",
+     "dismissal": "c L Steenkamp b JJ Smit",
+     "runs": 5,
+     "balls": 5,
+     "dots": 3,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "WL Madsen",
+     "dismissal": "c ZE Green b R Trumpelmann",
+     "runs": 31,
+     "balls": 29,
+     "dots": 15,
+     "fours": 3,
+     "sixes": 1,
+     "strike_rate": 106.9
+    },
+    {
+     "name": "HJ Manenti",
+     "dismissal": "c ZE Green b R Trumpelmann",
+     "runs": 14,
+     "balls": 10,
+     "dots": 7,
+     "fours": 2,
+     "sixes": 1,
+     "strike_rate": 140.0
+    },
+    {
+     "name": "A Senaratne",
+     "dismissal": "c ZE Green b R Trumpelmann",
+     "runs": 6,
+     "balls": 12,
+     "dots": 11,
+     "fours": 0,
+     "sixes": 1,
+     "strike_rate": 50.0
+    },
+    {
+     "name": "G Stewart",
+     "dismissal": "c ZE Green b JT Brassell",
+     "runs": 23,
+     "balls": 18,
+     "dots": 10,
+     "fours": 1,
+     "sixes": 2,
+     "strike_rate": 127.8
+    },
+    {
+     "name": "CJPF Kalugamage",
+     "dismissal": "lbw b BM Scholtz",
+     "runs": 14,
+     "balls": 33,
+     "dots": 28,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 42.4
+    },
+    {
+     "name": "J Webb",
+     "dismissal": "not out",
+     "runs": 6,
+     "balls": 21,
+     "dots": 18,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 28.6
+    },
+    {
+     "name": "Ali Hasan",
+     "dismissal": "c L Steenkamp b BM Scholtz",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "JJ Smit",
+     "overs": "6.0",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 2,
+     "economy": 4.83,
+     "dots": 25,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "BM Scholtz",
+     "overs": "3.4",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 3,
+     "economy": 3.55,
+     "dots": 14,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "R Trumpelmann",
+     "overs": "6.3",
+     "maidens": 1,
+     "runs": 34,
+     "wickets": 3,
+     "economy": 5.23,
+     "dots": 29,
+     "wides": 3,
+     "noballs": 0
+    },
+    {
+     "name": "M Heingo",
+     "overs": "4.3",
+     "maidens": 2,
+     "runs": 19,
+     "wickets": 0,
+     "economy": 4.22,
+     "dots": 20,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "JT Brassell",
+     "overs": "4.0",
+     "maidens": 1,
+     "runs": 16,
+     "wickets": 1,
+     "economy": 4.0,
+     "dots": 20,
+     "wides": 1,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-10",
+     "overs_bowled": "10.0",
+     "runs": 49,
+     "wickets": 4,
+     "run_rate": 4.9
+    },
+    {
+     "phase": "Middle",
+     "overs": "11-40",
+     "overs_bowled": "14.4",
+     "runs": 63,
+     "wickets": 5,
+     "run_rate": 4.3
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 3,
+     "player": "J Mosca",
+     "over": "0.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 13,
+     "player": "GP Meade",
+     "over": "3.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 15,
+     "player": "JT Smuts",
+     "over": "4.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 38,
+     "player": "HJ Manenti",
+     "over": "7.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 65,
+     "player": "A Senaratne",
+     "over": "11.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 74,
+     "player": "WL Madsen",
+     "over": "13.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 97,
+     "player": "G Stewart",
+     "over": "17.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 8,
+     "score": 112,
+     "player": "CJPF Kalugamage",
+     "over": "24.3",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 9,
+     "score": 112,
+     "player": "Ali Hasan",
+     "over": "24.4",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 3,
+     "balls": 6,
+     "batters": [
+      "J Mosca",
+      "GP Meade"
+     ],
+     "contributions": {
+      "J Mosca": 2,
+      "GP Meade": 0
+     },
+     "ended_by": "J Mosca (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 10,
+     "balls": 16,
+     "batters": [
+      "GP Meade",
+      "JT Smuts"
+     ],
+     "contributions": {
+      "GP Meade": 3,
+      "JT Smuts": 5
+     },
+     "ended_by": "GP Meade (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 2,
+     "balls": 7,
+     "batters": [
+      "WL Madsen",
+      "JT Smuts"
+     ],
+     "contributions": {
+      "WL Madsen": 2,
+      "JT Smuts": 0
+     },
+     "ended_by": "JT Smuts (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 23,
+     "balls": 17,
+     "batters": [
+      "HJ Manenti",
+      "WL Madsen"
+     ],
+     "contributions": {
+      "HJ Manenti": 14,
+      "WL Madsen": 7
+     },
+     "ended_by": "HJ Manenti (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 27,
+     "balls": 26,
+     "batters": [
+      "A Senaratne",
+      "WL Madsen"
+     ],
+     "contributions": {
+      "A Senaratne": 6,
+      "WL Madsen": 20
+     },
+     "ended_by": "A Senaratne (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 9,
+     "balls": 7,
+     "batters": [
+      "WL Madsen",
+      "G Stewart"
+     ],
+     "contributions": {
+      "WL Madsen": 2,
+      "G Stewart": 7
+     },
+     "ended_by": "WL Madsen (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 23,
+     "balls": 28,
+     "batters": [
+      "CJPF Kalugamage",
+      "G Stewart"
+     ],
+     "contributions": {
+      "CJPF Kalugamage": 6,
+      "G Stewart": 16
+     },
+     "ended_by": "G Stewart (caught)"
+    },
+    {
+     "wicket": 8,
+     "runs": 15,
+     "balls": 40,
+     "batters": [
+      "J Webb",
+      "CJPF Kalugamage"
+     ],
+     "contributions": {
+      "J Webb": 6,
+      "CJPF Kalugamage": 8
+     },
+     "ended_by": "CJPF Kalugamage (lbw)"
+    },
+    {
+     "wicket": 9,
+     "runs": 0,
+     "balls": 1,
+     "batters": [
+      "Ali Hasan",
+      "J Webb"
+     ],
+     "contributions": {
+      "Ali Hasan": 0,
+      "J Webb": 0
+     },
+     "ended_by": "Ali Hasan (caught)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "JJ Smit",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BM Scholtz",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Smit",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "BM Scholtz",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "JJ Smit",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 13,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "R Trumpelmann",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Smit",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "R Trumpelmann",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Smit",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "R Trumpelmann",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Smit",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 13,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "R Trumpelmann",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Heingo",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "R Trumpelmann",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Heingo",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "R Trumpelmann",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BM Scholtz",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "JT Brassell",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Heingo",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JT Brassell",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Heingo",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JT Brassell",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Heingo",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JT Brassell",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 1,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "BM Scholtz",
+     "legal_balls": 4
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "JN Frylinck",
+    "runs": 78,
+    "balls": 78,
+    "strike_rate": 100.0
+   },
+   {
+    "name": "M van Lingen",
+    "runs": 57,
+    "balls": 64,
+    "strike_rate": 89.1
+   },
+   {
+    "name": "MG Erasmus",
+    "runs": 50,
+    "balls": 61,
+    "strike_rate": 82.0
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "BM Scholtz",
+    "figures": "3/13",
+    "overs": "3.4",
+    "economy": 3.55
+   },
+   {
+    "name": "R Trumpelmann",
+    "figures": "3/34",
+    "overs": "6.3",
+    "economy": 5.23
+   },
+   {
+    "name": "JJ Smit",
+    "figures": "2/29",
+    "overs": "6.0",
+    "economy": 4.83
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "Namibia",
+   "type": "big_over",
+   "over": 42,
+   "detail": "Over 42 (HJ Manenti) went for 15 runs"
+  },
+  {
+   "innings": 1,
+   "team": "Namibia",
+   "type": "big_over",
+   "over": 46,
+   "detail": "Over 46 (G Stewart) went for 17 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Italy",
+   "type": "required_rate",
+   "over": 6,
+   "detail": "After 6 overs: 28 scored, needed 244 from 41 overs (RRR 5.95)"
+  },
+  {
+   "innings": 2,
+   "team": "Italy",
+   "type": "required_rate",
+   "over": 10,
+   "detail": "After 10 overs: 49 scored, needed 223 from 37 overs (RRR 6.03)"
+  },
+  {
+   "innings": 2,
+   "team": "Italy",
+   "type": "required_rate",
+   "over": 15,
+   "detail": "After 15 overs: 82 scored, needed 190 from 32 overs (RRR 5.94)"
+  },
+  {
+   "innings": 2,
+   "team": "Italy",
+   "type": "wicket_burst",
+   "over": 25,
+   "detail": "2 wickets fell in over 25 (bowled by BM Scholtz, 2 credited to BM Scholtz)"
+  }
+ ],
+ "checks": []
+}

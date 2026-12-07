@@ -1,0 +1,4030 @@
+{
+ "match": {
+  "teams": [
+   "New South Wales",
+   "Western Australia"
+  ],
+  "dates": [
+   "2026-12-03",
+   "2026-12-04",
+   "2026-12-05",
+   "2026-12-06"
+  ],
+  "venue": "Sydney Cricket Ground",
+  "city": "Sydney",
+  "event": "Sheffield Shield",
+  "match_number": 16,
+  "match_type": "MDM",
+  "overs": null,
+  "toss": {
+   "decision": "bat",
+   "winner": "New South Wales"
+  },
+  "player_of_match": [
+   "KJS Elliott"
+  ],
+  "result": "Western Australia won by 9 wickets"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "New South Wales",
+   "batting_team": "New South Wales",
+   "bowling_team": "Western Australia",
+   "super_over": false,
+   "total": 405,
+   "wickets": 10,
+   "overs": "96.4",
+   "run_rate": 4.19,
+   "target": null,
+   "extras": {
+    "wides": 7,
+    "byes": 12,
+    "legbyes": 5,
+    "noballs": 2
+   },
+   "batting": [
+    {
+     "name": "O Davies",
+     "dismissal": "b AM Hardie",
+     "runs": 30,
+     "balls": 48,
+     "dots": 37,
+     "fours": 4,
+     "sixes": 1,
+     "strike_rate": 62.5
+    },
+    {
+     "name": "S Konstas",
+     "dismissal": "c JL Curtis b KJS Elliott",
+     "runs": 20,
+     "balls": 27,
+     "dots": 21,
+     "fours": 4,
+     "sixes": 0,
+     "strike_rate": 74.1
+    },
+    {
+     "name": "JR Philippe",
+     "dismissal": "lbw b KJS Elliott",
+     "runs": 102,
+     "balls": 164,
+     "dots": 103,
+     "fours": 8,
+     "sixes": 1,
+     "strike_rate": 62.2
+    },
+    {
+     "name": "KR Patterson",
+     "dismissal": "c C Connolly b LR Morris",
+     "runs": 45,
+     "balls": 77,
+     "dots": 53,
+     "fours": 4,
+     "sixes": 0,
+     "strike_rate": 58.4
+    },
+    {
+     "name": "NJ Maddinson",
+     "dismissal": "c CT Bancroft b LR Morris",
+     "runs": 13,
+     "balls": 41,
+     "dots": 33,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 31.7
+    },
+    {
+     "name": "RR Hicks",
+     "dismissal": "c JL Curtis b LR Morris",
+     "runs": 11,
+     "balls": 25,
+     "dots": 20,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 44.0
+    },
+    {
+     "name": "R Kingsell",
+     "dismissal": "c JL Curtis b KJS Elliott",
+     "runs": 45,
+     "balls": 41,
+     "dots": 23,
+     "fours": 4,
+     "sixes": 1,
+     "strike_rate": 109.8
+    },
+    {
+     "name": "CH Stobo",
+     "dismissal": "c C Connolly b KJS Elliott",
+     "runs": 56,
+     "balls": 69,
+     "dots": 37,
+     "fours": 5,
+     "sixes": 1,
+     "strike_rate": 81.2
+    },
+    {
+     "name": "SA Abbott",
+     "dismissal": "b AM Hardie",
+     "runs": 41,
+     "balls": 65,
+     "dots": 45,
+     "fours": 4,
+     "sixes": 1,
+     "strike_rate": 63.1
+    },
+    {
+     "name": "NM Lyon",
+     "dismissal": "b KJS Elliott",
+     "runs": 13,
+     "balls": 24,
+     "dots": 20,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 54.2
+    },
+    {
+     "name": "LC Hatcher",
+     "dismissal": "not out",
+     "runs": 3,
+     "balls": 1,
+     "dots": 0,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 300.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "LR Morris",
+     "overs": "21.0",
+     "maidens": 2,
+     "runs": 102,
+     "wickets": 3,
+     "economy": 4.86,
+     "dots": 86,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "AM Hardie",
+     "overs": "18.0",
+     "maidens": 5,
+     "runs": 46,
+     "wickets": 2,
+     "economy": 2.56,
+     "dots": 89,
+     "wides": 1,
+     "noballs": 1
+    },
+    {
+     "name": "KJS Elliott",
+     "overs": "19.4",
+     "maidens": 1,
+     "runs": 68,
+     "wickets": 5,
+     "economy": 3.46,
+     "dots": 83,
+     "wides": 1,
+     "noballs": 1
+    },
+    {
+     "name": "M Dawson",
+     "overs": "6.5",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 0,
+     "economy": 6.29,
+     "dots": 23,
+     "wides": 3,
+     "noballs": 0
+    },
+    {
+     "name": "AC Agar",
+     "overs": "14.0",
+     "maidens": 1,
+     "runs": 74,
+     "wickets": 0,
+     "economy": 5.29,
+     "dots": 48,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "W Malajczuk",
+     "overs": "11.0",
+     "maidens": 1,
+     "runs": 32,
+     "wickets": 0,
+     "economy": 2.91,
+     "dots": 42,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "C Connolly",
+     "overs": "6.1",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 0,
+     "economy": 3.73,
+     "dots": 20,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 40,
+     "player": "S Konstas",
+     "over": "8.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 75,
+     "player": "O Davies",
+     "over": "16.5",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 3,
+     "score": 167,
+     "player": "KR Patterson",
+     "over": "40.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 204,
+     "player": "NJ Maddinson",
+     "over": "52.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 227,
+     "player": "RR Hicks",
+     "over": "59.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 269,
+     "player": "JR Philippe",
+     "over": "67.5",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 7,
+     "score": 287,
+     "player": "R Kingsell",
+     "over": "70.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 8,
+     "score": 361,
+     "player": "SA Abbott",
+     "over": "89.2",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 9,
+     "score": 398,
+     "player": "CH Stobo",
+     "over": "96.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 10,
+     "score": 405,
+     "player": "NM Lyon",
+     "over": "96.4",
+     "kind": "bowled"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 40,
+     "balls": 53,
+     "batters": [
+      "O Davies",
+      "S Konstas"
+     ],
+     "contributions": {
+      "O Davies": 19,
+      "S Konstas": 20
+     },
+     "ended_by": "S Konstas (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 35,
+     "balls": 48,
+     "batters": [
+      "JR Philippe",
+      "O Davies"
+     ],
+     "contributions": {
+      "JR Philippe": 14,
+      "O Davies": 11
+     },
+     "ended_by": "O Davies (bowled)"
+    },
+    {
+     "wicket": 3,
+     "runs": 92,
+     "balls": 142,
+     "batters": [
+      "KR Patterson",
+      "JR Philippe"
+     ],
+     "contributions": {
+      "KR Patterson": 45,
+      "JR Philippe": 42
+     },
+     "ended_by": "KR Patterson (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 37,
+     "balls": 73,
+     "batters": [
+      "NJ Maddinson",
+      "JR Philippe"
+     ],
+     "contributions": {
+      "NJ Maddinson": 13,
+      "JR Philippe": 23
+     },
+     "ended_by": "NJ Maddinson (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 23,
+     "balls": 40,
+     "batters": [
+      "RR Hicks",
+      "JR Philippe"
+     ],
+     "contributions": {
+      "RR Hicks": 11,
+      "JR Philippe": 10
+     },
+     "ended_by": "RR Hicks (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 42,
+     "balls": 51,
+     "batters": [
+      "R Kingsell",
+      "JR Philippe"
+     ],
+     "contributions": {
+      "R Kingsell": 28,
+      "JR Philippe": 13
+     },
+     "ended_by": "JR Philippe (lbw)"
+    },
+    {
+     "wicket": 7,
+     "runs": 18,
+     "balls": 18,
+     "batters": [
+      "CH Stobo",
+      "R Kingsell"
+     ],
+     "contributions": {
+      "CH Stobo": 1,
+      "R Kingsell": 17
+     },
+     "ended_by": "R Kingsell (caught)"
+    },
+    {
+     "wicket": 8,
+     "runs": 74,
+     "balls": 111,
+     "batters": [
+      "SA Abbott",
+      "CH Stobo"
+     ],
+     "contributions": {
+      "SA Abbott": 41,
+      "CH Stobo": 28
+     },
+     "ended_by": "SA Abbott (bowled)"
+    },
+    {
+     "wicket": 9,
+     "runs": 37,
+     "balls": 41,
+     "batters": [
+      "NM Lyon",
+      "CH Stobo"
+     ],
+     "contributions": {
+      "NM Lyon": 9,
+      "CH Stobo": 27
+     },
+     "ended_by": "CH Stobo (caught)"
+    },
+    {
+     "wicket": 10,
+     "runs": 7,
+     "balls": 3,
+     "batters": [
+      "LC Hatcher",
+      "NM Lyon"
+     ],
+     "contributions": {
+      "LC Hatcher": 3,
+      "NM Lyon": 4
+     },
+     "ended_by": "NM Lyon (bowled)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 16,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Morris",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Hardie",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Morris",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Hardie",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Morris",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Hardie",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Morris",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Hardie",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Dawson",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Dawson",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Dawson",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AC Agar",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "AM Hardie",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AC Agar",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Hardie",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AC Agar",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Hardie",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AC Agar",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AC Agar",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "W Malajczuk",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "W Malajczuk",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Hardie",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Morris",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Hardie",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Morris",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Hardie",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Morris",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AC Agar",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AC Agar",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AC Agar",
+     "legal_balls": 6
+    },
+    {
+     "over": 41,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "LR Morris",
+     "legal_balls": 6
+    },
+    {
+     "over": 42,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "W Malajczuk",
+     "legal_balls": 6
+    },
+    {
+     "over": 43,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Morris",
+     "legal_balls": 6
+    },
+    {
+     "over": 44,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "W Malajczuk",
+     "legal_balls": 6
+    },
+    {
+     "over": 45,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "C Connolly",
+     "legal_balls": 6
+    },
+    {
+     "over": 46,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "W Malajczuk",
+     "legal_balls": 6
+    },
+    {
+     "over": 47,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "C Connolly",
+     "legal_balls": 6
+    },
+    {
+     "over": 48,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "W Malajczuk",
+     "legal_balls": 6
+    },
+    {
+     "over": 49,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Morris",
+     "legal_balls": 6
+    },
+    {
+     "over": 50,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "W Malajczuk",
+     "legal_balls": 6
+    },
+    {
+     "over": 51,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Morris",
+     "legal_balls": 6
+    },
+    {
+     "over": 52,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "W Malajczuk",
+     "legal_balls": 6
+    },
+    {
+     "over": 53,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "LR Morris",
+     "legal_balls": 6
+    },
+    {
+     "over": 54,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Dawson",
+     "legal_balls": 6
+    },
+    {
+     "over": 55,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AC Agar",
+     "legal_balls": 6
+    },
+    {
+     "over": 56,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Dawson",
+     "legal_balls": 6
+    },
+    {
+     "over": 57,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AC Agar",
+     "legal_balls": 6
+    },
+    {
+     "over": 58,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Dawson",
+     "legal_balls": 6
+    },
+    {
+     "over": 59,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 60,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "LR Morris",
+     "legal_balls": 6
+    },
+    {
+     "over": 61,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 62,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Morris",
+     "legal_balls": 6
+    },
+    {
+     "over": 63,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AC Agar",
+     "legal_balls": 6
+    },
+    {
+     "over": 64,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 65,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AC Agar",
+     "legal_balls": 6
+    },
+    {
+     "over": 66,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 67,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AC Agar",
+     "legal_balls": 6
+    },
+    {
+     "over": 68,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 69,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "C Connolly",
+     "legal_balls": 6
+    },
+    {
+     "over": 70,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "W Malajczuk",
+     "legal_balls": 6
+    },
+    {
+     "over": 71,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 72,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Morris",
+     "legal_balls": 6
+    },
+    {
+     "over": 73,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "C Connolly",
+     "legal_balls": 6
+    },
+    {
+     "over": 74,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Morris",
+     "legal_balls": 6
+    },
+    {
+     "over": 75,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "C Connolly",
+     "legal_balls": 6
+    },
+    {
+     "over": 76,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "W Malajczuk",
+     "legal_balls": 6
+    },
+    {
+     "over": 77,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "C Connolly",
+     "legal_balls": 6
+    },
+    {
+     "over": 78,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "W Malajczuk",
+     "legal_balls": 6
+    },
+    {
+     "over": 79,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "C Connolly",
+     "legal_balls": 6
+    },
+    {
+     "over": 80,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AC Agar",
+     "legal_balls": 6
+    },
+    {
+     "over": 81,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Hardie",
+     "legal_balls": 6
+    },
+    {
+     "over": 82,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Morris",
+     "legal_balls": 6
+    },
+    {
+     "over": 83,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Hardie",
+     "legal_balls": 6
+    },
+    {
+     "over": 84,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Morris",
+     "legal_balls": 6
+    },
+    {
+     "over": 85,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 86,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Hardie",
+     "legal_balls": 6
+    },
+    {
+     "over": 87,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 88,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Hardie",
+     "legal_balls": 6
+    },
+    {
+     "over": 89,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 90,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "AM Hardie",
+     "legal_balls": 6
+    },
+    {
+     "over": 91,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Morris",
+     "legal_balls": 6
+    },
+    {
+     "over": 92,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Hardie",
+     "legal_balls": 6
+    },
+    {
+     "over": 93,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Morris",
+     "legal_balls": 6
+    },
+    {
+     "over": 94,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Hardie",
+     "legal_balls": 6
+    },
+    {
+     "over": 95,
+     "runs": 19,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Morris",
+     "legal_balls": 6
+    },
+    {
+     "over": 96,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Hardie",
+     "legal_balls": 6
+    },
+    {
+     "over": 97,
+     "runs": 7,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "KJS Elliott",
+     "legal_balls": 4
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "Western Australia",
+   "batting_team": "Western Australia",
+   "bowling_team": "New South Wales",
+   "super_over": false,
+   "total": 451,
+   "wickets": 10,
+   "overs": "152.2",
+   "run_rate": 2.96,
+   "target": null,
+   "extras": {
+    "byes": 4,
+    "noballs": 11,
+    "legbyes": 9,
+    "wides": 1
+   },
+   "batting": [
+    {
+     "name": "CT Bancroft",
+     "dismissal": "c RR Hicks b NM Lyon",
+     "runs": 100,
+     "balls": 187,
+     "dots": 134,
+     "fours": 13,
+     "sixes": 0,
+     "strike_rate": 53.5
+    },
+    {
+     "name": "J Goodwin",
+     "dismissal": "c NM Lyon b SA Abbott",
+     "runs": 76,
+     "balls": 174,
+     "dots": 142,
+     "fours": 11,
+     "sixes": 1,
+     "strike_rate": 43.7
+    },
+    {
+     "name": "C Connolly",
+     "dismissal": "b NM Lyon",
+     "runs": 6,
+     "balls": 20,
+     "dots": 17,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 30.0
+    },
+    {
+     "name": "AM Hardie",
+     "dismissal": "lbw b LC Hatcher",
+     "runs": 31,
+     "balls": 55,
+     "dots": 38,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 56.4
+    },
+    {
+     "name": "CK Wasley",
+     "dismissal": "st RR Hicks b NM Lyon",
+     "runs": 3,
+     "balls": 6,
+     "dots": 5,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 50.0
+    },
+    {
+     "name": "JL Curtis",
+     "dismissal": "b NM Lyon",
+     "runs": 12,
+     "balls": 43,
+     "dots": 37,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 27.9
+    },
+    {
+     "name": "AC Agar",
+     "dismissal": "b CH Stobo",
+     "runs": 69,
+     "balls": 150,
+     "dots": 101,
+     "fours": 4,
+     "sixes": 1,
+     "strike_rate": 46.0
+    },
+    {
+     "name": "W Malajczuk",
+     "dismissal": "b NM Lyon",
+     "runs": 50,
+     "balls": 100,
+     "dots": 79,
+     "fours": 6,
+     "sixes": 1,
+     "strike_rate": 50.0
+    },
+    {
+     "name": "KJS Elliott",
+     "dismissal": "c RR Hicks b LC Hatcher",
+     "runs": 52,
+     "balls": 108,
+     "dots": 80,
+     "fours": 7,
+     "sixes": 0,
+     "strike_rate": 48.1
+    },
+    {
+     "name": "M Dawson",
+     "dismissal": "c RR Hicks b SA Abbott",
+     "runs": 8,
+     "balls": 44,
+     "dots": 39,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 18.2
+    },
+    {
+     "name": "LR Morris",
+     "dismissal": "not out",
+     "runs": 19,
+     "balls": 38,
+     "dots": 30,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 50.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "LC Hatcher",
+     "overs": "29.0",
+     "maidens": 5,
+     "runs": 112,
+     "wickets": 2,
+     "economy": 3.86,
+     "dots": 132,
+     "wides": 1,
+     "noballs": 6
+    },
+    {
+     "name": "SA Abbott",
+     "overs": "24.2",
+     "maidens": 8,
+     "runs": 72,
+     "wickets": 2,
+     "economy": 2.96,
+     "dots": 115,
+     "wides": 0,
+     "noballs": 5
+    },
+    {
+     "name": "CH Stobo",
+     "overs": "25.0",
+     "maidens": 5,
+     "runs": 58,
+     "wickets": 1,
+     "economy": 2.32,
+     "dots": 119,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "NM Lyon",
+     "overs": "58.0",
+     "maidens": 11,
+     "runs": 153,
+     "wickets": 5,
+     "economy": 2.64,
+     "dots": 261,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "NJ Maddinson",
+     "overs": "13.0",
+     "maidens": 2,
+     "runs": 34,
+     "wickets": 0,
+     "economy": 2.62,
+     "dots": 56,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "O Davies",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "economy": 3.0,
+     "dots": 11,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 163,
+     "player": "J Goodwin",
+     "over": "51.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 186,
+     "player": "C Connolly",
+     "over": "58.4",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 3,
+     "score": 207,
+     "player": "CT Bancroft",
+     "over": "64.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 215,
+     "player": "CK Wasley",
+     "over": "66.5",
+     "kind": "stumped"
+    },
+    {
+     "wicket": 5,
+     "score": 242,
+     "player": "AM Hardie",
+     "over": "77.3",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 6,
+     "score": 249,
+     "player": "JL Curtis",
+     "over": "80.4",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 7,
+     "score": 333,
+     "player": "W Malajczuk",
+     "over": "110.4",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 8,
+     "score": 414,
+     "player": "AC Agar",
+     "over": "134.5",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 9,
+     "score": 429,
+     "player": "KJS Elliott",
+     "over": "142.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 10,
+     "score": 451,
+     "player": "M Dawson",
+     "over": "152.2",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 163,
+     "balls": 312,
+     "batters": [
+      "CT Bancroft",
+      "J Goodwin"
+     ],
+     "contributions": {
+      "CT Bancroft": 71,
+      "J Goodwin": 76
+     },
+     "ended_by": "J Goodwin (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 23,
+     "balls": 40,
+     "batters": [
+      "CT Bancroft",
+      "C Connolly"
+     ],
+     "contributions": {
+      "CT Bancroft": 17,
+      "C Connolly": 6
+     },
+     "ended_by": "C Connolly (bowled)"
+    },
+    {
+     "wicket": 3,
+     "runs": 21,
+     "balls": 36,
+     "batters": [
+      "AM Hardie",
+      "CT Bancroft"
+     ],
+     "contributions": {
+      "AM Hardie": 7,
+      "CT Bancroft": 12
+     },
+     "ended_by": "CT Bancroft (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 8,
+     "balls": 13,
+     "batters": [
+      "CK Wasley",
+      "AM Hardie"
+     ],
+     "contributions": {
+      "CK Wasley": 3,
+      "AM Hardie": 5
+     },
+     "ended_by": "CK Wasley (stumped)"
+    },
+    {
+     "wicket": 5,
+     "runs": 27,
+     "balls": 64,
+     "batters": [
+      "JL Curtis",
+      "AM Hardie"
+     ],
+     "contributions": {
+      "JL Curtis": 7,
+      "AM Hardie": 19
+     },
+     "ended_by": "AM Hardie (lbw)"
+    },
+    {
+     "wicket": 6,
+     "runs": 7,
+     "balls": 19,
+     "batters": [
+      "AC Agar",
+      "JL Curtis"
+     ],
+     "contributions": {
+      "AC Agar": 1,
+      "JL Curtis": 5
+     },
+     "ended_by": "JL Curtis (bowled)"
+    },
+    {
+     "wicket": 7,
+     "runs": 84,
+     "balls": 180,
+     "batters": [
+      "W Malajczuk",
+      "AC Agar"
+     ],
+     "contributions": {
+      "W Malajczuk": 50,
+      "AC Agar": 31
+     },
+     "ended_by": "W Malajczuk (bowled)"
+    },
+    {
+     "wicket": 8,
+     "runs": 81,
+     "balls": 145,
+     "batters": [
+      "KJS Elliott",
+      "AC Agar"
+     ],
+     "contributions": {
+      "KJS Elliott": 43,
+      "AC Agar": 37
+     },
+     "ended_by": "AC Agar (bowled)"
+    },
+    {
+     "wicket": 9,
+     "runs": 15,
+     "balls": 46,
+     "batters": [
+      "M Dawson",
+      "KJS Elliott"
+     ],
+     "contributions": {
+      "M Dawson": 6,
+      "KJS Elliott": 9
+     },
+     "ended_by": "KJS Elliott (caught)"
+    },
+    {
+     "wicket": 10,
+     "runs": 22,
+     "balls": 59,
+     "batters": [
+      "LR Morris",
+      "M Dawson"
+     ],
+     "contributions": {
+      "LR Morris": 19,
+      "M Dawson": 2
+     },
+     "ended_by": "M Dawson (caught)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 13,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CH Stobo",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CH Stobo",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CH Stobo",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CH Stobo",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CH Stobo",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CH Stobo",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NJ Maddinson",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NJ Maddinson",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NJ Maddinson",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NJ Maddinson",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NJ Maddinson",
+     "legal_balls": 6
+    },
+    {
+     "over": 41,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CH Stobo",
+     "legal_balls": 6
+    },
+    {
+     "over": 42,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NJ Maddinson",
+     "legal_balls": 6
+    },
+    {
+     "over": 43,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CH Stobo",
+     "legal_balls": 6
+    },
+    {
+     "over": 44,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NJ Maddinson",
+     "legal_balls": 6
+    },
+    {
+     "over": 45,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CH Stobo",
+     "legal_balls": 6
+    },
+    {
+     "over": 46,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 47,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CH Stobo",
+     "legal_balls": 6
+    },
+    {
+     "over": 48,
+     "runs": 14,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 49,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 50,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 51,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 52,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 53,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 54,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 55,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 56,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 57,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 58,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 59,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 60,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 61,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 62,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 63,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 64,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 65,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 66,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 67,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 68,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 69,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 70,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 71,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CH Stobo",
+     "legal_balls": 6
+    },
+    {
+     "over": 72,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 73,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CH Stobo",
+     "legal_balls": 6
+    },
+    {
+     "over": 74,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 75,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CH Stobo",
+     "legal_balls": 6
+    },
+    {
+     "over": 76,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 77,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CH Stobo",
+     "legal_balls": 6
+    },
+    {
+     "over": 78,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 79,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 80,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 81,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 82,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 83,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 84,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 85,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 86,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 87,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 88,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 89,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 90,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 91,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 92,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 93,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 94,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 95,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CH Stobo",
+     "legal_balls": 6
+    },
+    {
+     "over": 96,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 97,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CH Stobo",
+     "legal_balls": 6
+    },
+    {
+     "over": 98,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 99,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CH Stobo",
+     "legal_balls": 6
+    },
+    {
+     "over": 100,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 101,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CH Stobo",
+     "legal_balls": 6
+    },
+    {
+     "over": 102,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 103,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CH Stobo",
+     "legal_balls": 6
+    },
+    {
+     "over": 104,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NJ Maddinson",
+     "legal_balls": 6
+    },
+    {
+     "over": 105,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CH Stobo",
+     "legal_balls": 6
+    },
+    {
+     "over": 106,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 107,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 108,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 109,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 110,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 111,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 112,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 113,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 114,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 115,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 116,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 117,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 118,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 119,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 120,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 121,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 122,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NJ Maddinson",
+     "legal_balls": 6
+    },
+    {
+     "over": 123,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 124,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NJ Maddinson",
+     "legal_balls": 6
+    },
+    {
+     "over": 125,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "O Davies",
+     "legal_balls": 6
+    },
+    {
+     "over": 126,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NJ Maddinson",
+     "legal_balls": 6
+    },
+    {
+     "over": 127,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "O Davies",
+     "legal_balls": 6
+    },
+    {
+     "over": 128,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NJ Maddinson",
+     "legal_balls": 6
+    },
+    {
+     "over": 129,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "O Davies",
+     "legal_balls": 6
+    },
+    {
+     "over": 130,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 131,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CH Stobo",
+     "legal_balls": 6
+    },
+    {
+     "over": 132,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 133,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CH Stobo",
+     "legal_balls": 6
+    },
+    {
+     "over": 134,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 135,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "CH Stobo",
+     "legal_balls": 6
+    },
+    {
+     "over": 136,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 137,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CH Stobo",
+     "legal_balls": 6
+    },
+    {
+     "over": 138,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 139,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CH Stobo",
+     "legal_balls": 6
+    },
+    {
+     "over": 140,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 141,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 142,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 143,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 144,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 145,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 146,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 147,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 148,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 149,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 150,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 151,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 152,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NJ Maddinson",
+     "legal_balls": 6
+    },
+    {
+     "over": 153,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "SA Abbott",
+     "legal_balls": 2
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "team": "New South Wales",
+   "batting_team": "New South Wales",
+   "bowling_team": "Western Australia",
+   "super_over": false,
+   "total": 136,
+   "wickets": 10,
+   "overs": "39.2",
+   "run_rate": 3.46,
+   "target": null,
+   "extras": {
+    "noballs": 1,
+    "wides": 1,
+    "legbyes": 1
+   },
+   "batting": [
+    {
+     "name": "O Davies",
+     "dismissal": "lbw b KJS Elliott",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "S Konstas",
+     "dismissal": "b KJS Elliott",
+     "runs": 6,
+     "balls": 11,
+     "dots": 9,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 54.5
+    },
+    {
+     "name": "JR Philippe",
+     "dismissal": "b W Malajczuk",
+     "runs": 28,
+     "balls": 40,
+     "dots": 29,
+     "fours": 5,
+     "sixes": 0,
+     "strike_rate": 70.0
+    },
+    {
+     "name": "KR Patterson",
+     "dismissal": "c AC Agar b KJS Elliott",
+     "runs": 21,
+     "balls": 17,
+     "dots": 9,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 123.5
+    },
+    {
+     "name": "NJ Maddinson",
+     "dismissal": "c CT Bancroft b KJS Elliott",
+     "runs": 13,
+     "balls": 36,
+     "dots": 29,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 36.1
+    },
+    {
+     "name": "RR Hicks",
+     "dismissal": "b W Malajczuk",
+     "runs": 6,
+     "balls": 19,
+     "dots": 16,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 31.6
+    },
+    {
+     "name": "R Kingsell",
+     "dismissal": "b W Malajczuk",
+     "runs": 0,
+     "balls": 10,
+     "dots": 10,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "CH Stobo",
+     "dismissal": "b LR Morris",
+     "runs": 22,
+     "balls": 48,
+     "dots": 36,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 45.8
+    },
+    {
+     "name": "SA Abbott",
+     "dismissal": "c CT Bancroft b W Malajczuk",
+     "runs": 10,
+     "balls": 28,
+     "dots": 20,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 35.7
+    },
+    {
+     "name": "NM Lyon",
+     "dismissal": "c CK Wasley b W Malajczuk",
+     "runs": 17,
+     "balls": 11,
+     "dots": 6,
+     "fours": 2,
+     "sixes": 1,
+     "strike_rate": 154.5
+    },
+    {
+     "name": "LC Hatcher",
+     "dismissal": "not out",
+     "runs": 10,
+     "balls": 16,
+     "dots": 13,
+     "fours": 0,
+     "sixes": 1,
+     "strike_rate": 62.5
+    }
+   ],
+   "bowling": [
+    {
+     "name": "KJS Elliott",
+     "overs": "12.0",
+     "maidens": 2,
+     "runs": 32,
+     "wickets": 4,
+     "economy": 2.67,
+     "dots": 55,
+     "wides": 0,
+     "noballs": 1
+    },
+    {
+     "name": "AM Hardie",
+     "overs": "3.0",
+     "maidens": 1,
+     "runs": 21,
+     "wickets": 0,
+     "economy": 7.0,
+     "dots": 11,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "LR Morris",
+     "overs": "6.2",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 1,
+     "economy": 4.42,
+     "dots": 26,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "W Malajczuk",
+     "overs": "13.0",
+     "maidens": 3,
+     "runs": 47,
+     "wickets": 5,
+     "economy": 3.62,
+     "dots": 60,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "AC Agar",
+     "overs": "5.0",
+     "maidens": 2,
+     "runs": 7,
+     "wickets": 0,
+     "economy": 1.4,
+     "dots": 25,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 0,
+     "player": "O Davies",
+     "over": "0.1",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 2,
+     "score": 7,
+     "player": "S Konstas",
+     "over": "4.1",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 3,
+     "score": 51,
+     "player": "KR Patterson",
+     "over": "9.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 59,
+     "player": "JR Philippe",
+     "over": "12.5",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 5,
+     "score": 72,
+     "player": "RR Hicks",
+     "over": "18.6",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 6,
+     "score": 76,
+     "player": "NJ Maddinson",
+     "over": "21.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 76,
+     "player": "R Kingsell",
+     "over": "22.4",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 8,
+     "score": 92,
+     "player": "SA Abbott",
+     "over": "30.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 9,
+     "score": 118,
+     "player": "NM Lyon",
+     "over": "34.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 10,
+     "score": 136,
+     "player": "CH Stobo",
+     "over": "39.2",
+     "kind": "bowled"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 0,
+     "balls": 1,
+     "batters": [
+      "O Davies",
+      "S Konstas"
+     ],
+     "contributions": {
+      "O Davies": 0,
+      "S Konstas": 0
+     },
+     "ended_by": "O Davies (lbw)"
+    },
+    {
+     "wicket": 2,
+     "runs": 7,
+     "balls": 24,
+     "batters": [
+      "JR Philippe",
+      "S Konstas"
+     ],
+     "contributions": {
+      "JR Philippe": 1,
+      "S Konstas": 6
+     },
+     "ended_by": "S Konstas (bowled)"
+    },
+    {
+     "wicket": 3,
+     "runs": 44,
+     "balls": 34,
+     "batters": [
+      "KR Patterson",
+      "JR Philippe"
+     ],
+     "contributions": {
+      "KR Patterson": 21,
+      "JR Philippe": 22
+     },
+     "ended_by": "KR Patterson (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 8,
+     "balls": 18,
+     "batters": [
+      "NJ Maddinson",
+      "JR Philippe"
+     ],
+     "contributions": {
+      "NJ Maddinson": 3,
+      "JR Philippe": 5
+     },
+     "ended_by": "JR Philippe (bowled)"
+    },
+    {
+     "wicket": 5,
+     "runs": 13,
+     "balls": 37,
+     "batters": [
+      "RR Hicks",
+      "NJ Maddinson"
+     ],
+     "contributions": {
+      "RR Hicks": 6,
+      "NJ Maddinson": 6
+     },
+     "ended_by": "RR Hicks (bowled)"
+    },
+    {
+     "wicket": 6,
+     "runs": 4,
+     "balls": 15,
+     "batters": [
+      "NJ Maddinson",
+      "R Kingsell"
+     ],
+     "contributions": {
+      "NJ Maddinson": 4,
+      "R Kingsell": 0
+     },
+     "ended_by": "NJ Maddinson (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 0,
+     "balls": 7,
+     "batters": [
+      "CH Stobo",
+      "R Kingsell"
+     ],
+     "contributions": {
+      "CH Stobo": 0,
+      "R Kingsell": 0
+     },
+     "ended_by": "R Kingsell (bowled)"
+    },
+    {
+     "wicket": 8,
+     "runs": 16,
+     "balls": 47,
+     "batters": [
+      "SA Abbott",
+      "CH Stobo"
+     ],
+     "contributions": {
+      "SA Abbott": 10,
+      "CH Stobo": 6
+     },
+     "ended_by": "SA Abbott (caught)"
+    },
+    {
+     "wicket": 9,
+     "runs": 26,
+     "balls": 24,
+     "batters": [
+      "NM Lyon",
+      "CH Stobo"
+     ],
+     "contributions": {
+      "NM Lyon": 17,
+      "CH Stobo": 8
+     },
+     "ended_by": "NM Lyon (caught)"
+    },
+    {
+     "wicket": 10,
+     "runs": 18,
+     "balls": 29,
+     "batters": [
+      "LC Hatcher",
+      "CH Stobo"
+     ],
+     "contributions": {
+      "LC Hatcher": 10,
+      "CH Stobo": 8
+     },
+     "ended_by": "CH Stobo (bowled)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Hardie",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Hardie",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 6,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 15,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AM Hardie",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Morris",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Morris",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Morris",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "W Malajczuk",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Morris",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "W Malajczuk",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AC Agar",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "W Malajczuk",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "W Malajczuk",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "W Malajczuk",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "W Malajczuk",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "W Malajczuk",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "W Malajczuk",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AC Agar",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "W Malajczuk",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AC Agar",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 8,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "W Malajczuk",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AC Agar",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "W Malajczuk",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Morris",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 12,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "W Malajczuk",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Morris",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KJS Elliott",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "W Malajczuk",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AC Agar",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "LR Morris",
+     "legal_balls": 2
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "team": "Western Australia",
+   "batting_team": "Western Australia",
+   "bowling_team": "New South Wales",
+   "super_over": false,
+   "total": 91,
+   "wickets": 1,
+   "overs": "22.5",
+   "run_rate": 3.99,
+   "target": null,
+   "extras": {
+    "byes": 8,
+    "wides": 1
+   },
+   "batting": [
+    {
+     "name": "CT Bancroft",
+     "dismissal": "c R Kingsell b O Davies",
+     "runs": 31,
+     "balls": 58,
+     "dots": 42,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 53.4
+    },
+    {
+     "name": "J Goodwin",
+     "dismissal": "not out",
+     "runs": 30,
+     "balls": 65,
+     "dots": 50,
+     "fours": 4,
+     "sixes": 0,
+     "strike_rate": 46.2
+    },
+    {
+     "name": "C Connolly",
+     "dismissal": "not out",
+     "runs": 21,
+     "balls": 14,
+     "dots": 7,
+     "fours": 2,
+     "sixes": 1,
+     "strike_rate": 150.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "NM Lyon",
+     "overs": "11.5",
+     "maidens": 0,
+     "runs": 40,
+     "wickets": 0,
+     "economy": 3.38,
+     "dots": 51,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "LC Hatcher",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 0,
+     "economy": 5.5,
+     "dots": 8,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "CH Stobo",
+     "overs": "3.0",
+     "maidens": 1,
+     "runs": 7,
+     "wickets": 0,
+     "economy": 2.33,
+     "dots": 15,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "SA Abbott",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 3,
+     "wickets": 0,
+     "economy": 1.0,
+     "dots": 15,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "NJ Maddinson",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 0,
+     "economy": 5.5,
+     "dots": 7,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "O Davies",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 1,
+     "economy": 11.0,
+     "dots": 3,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 66,
+     "player": "CT Bancroft",
+     "over": "19.1",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 66,
+     "balls": 115,
+     "batters": [
+      "CT Bancroft",
+      "J Goodwin"
+     ],
+     "contributions": {
+      "CT Bancroft": 31,
+      "J Goodwin": 26
+     },
+     "ended_by": "CT Bancroft (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 25,
+     "balls": 22,
+     "batters": [
+      "C Connolly",
+      "J Goodwin"
+     ],
+     "contributions": {
+      "C Connolly": 21,
+      "J Goodwin": 4
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LC Hatcher",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CH Stobo",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CH Stobo",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CH Stobo",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SA Abbott",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NJ Maddinson",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 11,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "O Davies",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NJ Maddinson",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NM Lyon",
+     "legal_balls": 5
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "JR Philippe",
+    "runs": 102,
+    "balls": 164,
+    "strike_rate": 62.2
+   },
+   {
+    "name": "CT Bancroft",
+    "runs": 100,
+    "balls": 187,
+    "strike_rate": 53.5
+   },
+   {
+    "name": "J Goodwin",
+    "runs": 76,
+    "balls": 174,
+    "strike_rate": 43.7
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "W Malajczuk",
+    "figures": "5/47",
+    "overs": "13.0",
+    "economy": 3.62
+   },
+   {
+    "name": "KJS Elliott",
+    "figures": "5/68",
+    "overs": "19.4",
+    "economy": 3.46
+   },
+   {
+    "name": "NM Lyon",
+    "figures": "5/153",
+    "overs": "58.0",
+    "economy": 2.64
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "New South Wales",
+   "type": "big_over",
+   "over": 1,
+   "detail": "Over 1 (LR Morris) went for 16 runs"
+  },
+  {
+   "innings": 1,
+   "team": "New South Wales",
+   "type": "big_over",
+   "over": 95,
+   "detail": "Over 95 (LR Morris) went for 19 runs"
+  },
+  {
+   "innings": 1,
+   "team": "New South Wales",
+   "type": "wicket_burst",
+   "over": 97,
+   "detail": "2 wickets fell in over 97 (bowled by KJS Elliott, 2 credited to KJS Elliott)"
+  },
+  {
+   "innings": 2,
+   "team": "Western Australia",
+   "type": "big_over",
+   "over": 7,
+   "detail": "Over 7 (LC Hatcher) went for 13 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Western Australia",
+   "type": "big_over",
+   "over": 48,
+   "detail": "Over 48 (LC Hatcher) went for 14 runs"
+  },
+  {
+   "innings": 3,
+   "team": "New South Wales",
+   "type": "big_over",
+   "over": 6,
+   "detail": "Over 6 (AM Hardie) went for 15 runs"
+  },
+  {
+   "innings": 3,
+   "team": "New South Wales",
+   "type": "big_over",
+   "over": 35,
+   "detail": "Over 35 (W Malajczuk) went for 12 runs"
+  }
+ ],
+ "checks": []
+}

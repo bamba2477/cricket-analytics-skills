@@ -1,0 +1,4091 @@
+{
+ "match": {
+  "teams": [
+   "New Zealand",
+   "India"
+  ],
+  "dates": [
+   "2026-11-27",
+   "2026-11-28",
+   "2026-11-29",
+   "2026-11-30",
+   "2026-12-01"
+  ],
+  "venue": "Hagley Oval, Christchurch",
+  "city": "Christchurch",
+  "event": "India tour of New Zealand",
+  "match_number": 2,
+  "match_type": "Test",
+  "overs": null,
+  "toss": {
+   "decision": "field",
+   "winner": "India"
+  },
+  "player_of_match": [
+   "R Ravindra"
+  ],
+  "result": "Draw"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "New Zealand",
+   "batting_team": "New Zealand",
+   "bowling_team": "India",
+   "super_over": false,
+   "total": 356,
+   "wickets": 10,
+   "overs": "116.3",
+   "run_rate": 3.06,
+   "target": null,
+   "extras": {
+    "legbyes": 7,
+    "noballs": 13,
+    "byes": 8
+   },
+   "batting": [
+    {
+     "name": "TWM Latham",
+     "dismissal": "c RR Pant b Akash Deep",
+     "runs": 59,
+     "balls": 128,
+     "dots": 104,
+     "fours": 6,
+     "sixes": 0,
+     "strike_rate": 46.1
+    },
+    {
+     "name": "DP Conway",
+     "dismissal": "lbw b Gurnoor Brar",
+     "runs": 31,
+     "balls": 79,
+     "dots": 64,
+     "fours": 4,
+     "sixes": 0,
+     "strike_rate": 39.2
+    },
+    {
+     "name": "HM Nicholls",
+     "dismissal": "c Akash Deep b A Kamboj",
+     "runs": 16,
+     "balls": 46,
+     "dots": 38,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 34.8
+    },
+    {
+     "name": "R Ravindra",
+     "dismissal": "c RR Pant b Akash Deep",
+     "runs": 0,
+     "balls": 9,
+     "dots": 9,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "DJ Mitchell",
+     "dismissal": "c Dhruv Jurel b Washington Sundar",
+     "runs": 31,
+     "balls": 74,
+     "dots": 57,
+     "fours": 4,
+     "sixes": 0,
+     "strike_rate": 41.9
+    },
+    {
+     "name": "TA Blundell",
+     "dismissal": "c Akash Deep b Gurnoor Brar",
+     "runs": 89,
+     "balls": 211,
+     "dots": 164,
+     "fours": 10,
+     "sixes": 0,
+     "strike_rate": 42.2
+    },
+    {
+     "name": "GD Phillips",
+     "dismissal": "c RR Pant b A Kamboj",
+     "runs": 36,
+     "balls": 67,
+     "dots": 51,
+     "fours": 5,
+     "sixes": 0,
+     "strike_rate": 53.7
+    },
+    {
+     "name": "NG Smith",
+     "dismissal": "c & b Akash Deep",
+     "runs": 26,
+     "balls": 45,
+     "dots": 34,
+     "fours": 4,
+     "sixes": 0,
+     "strike_rate": 57.8
+    },
+    {
+     "name": "KA Jamieson",
+     "dismissal": "c YBK Jaiswal b Akash Deep",
+     "runs": 19,
+     "balls": 26,
+     "dots": 19,
+     "fours": 4,
+     "sixes": 0,
+     "strike_rate": 73.1
+    },
+    {
+     "name": "MJ Henry",
+     "dismissal": "c RR Pant b Akash Deep",
+     "runs": 19,
+     "balls": 25,
+     "dots": 18,
+     "fours": 4,
+     "sixes": 0,
+     "strike_rate": 76.0
+    },
+    {
+     "name": "JA Duffy",
+     "dismissal": "not out",
+     "runs": 2,
+     "balls": 2,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 100.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "JJ Bumrah",
+     "overs": "26.0",
+     "maidens": 6,
+     "runs": 49,
+     "wickets": 0,
+     "economy": 1.88,
+     "dots": 132,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "A Kamboj",
+     "overs": "22.0",
+     "maidens": 5,
+     "runs": 79,
+     "wickets": 2,
+     "economy": 3.59,
+     "dots": 102,
+     "wides": 0,
+     "noballs": 2
+    },
+    {
+     "name": "Akash Deep",
+     "overs": "31.3",
+     "maidens": 8,
+     "runs": 99,
+     "wickets": 5,
+     "economy": 3.14,
+     "dots": 144,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Gurnoor Brar",
+     "overs": "28.0",
+     "maidens": 4,
+     "runs": 78,
+     "wickets": 2,
+     "economy": 2.79,
+     "dots": 136,
+     "wides": 0,
+     "noballs": 11
+    },
+    {
+     "name": "Washington Sundar",
+     "overs": "9.0",
+     "maidens": 1,
+     "runs": 36,
+     "wickets": 1,
+     "economy": 4.0,
+     "dots": 35,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 77,
+     "player": "DP Conway",
+     "over": "25.6",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 2,
+     "score": 110,
+     "player": "TWM Latham",
+     "over": "41.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 110,
+     "player": "HM Nicholls",
+     "over": "42.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 110,
+     "player": "R Ravindra",
+     "over": "43.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 184,
+     "player": "DJ Mitchell",
+     "over": "64.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 247,
+     "player": "GD Phillips",
+     "over": "86.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 291,
+     "player": "NG Smith",
+     "over": "100.1",
+     "kind": "caught and bowled"
+    },
+    {
+     "wicket": 8,
+     "score": 324,
+     "player": "KA Jamieson",
+     "over": "106.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 9,
+     "score": 346,
+     "player": "TA Blundell",
+     "over": "115.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 10,
+     "score": 356,
+     "player": "MJ Henry",
+     "over": "116.3",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 77,
+     "balls": 156,
+     "batters": [
+      "TWM Latham",
+      "DP Conway"
+     ],
+     "contributions": {
+      "TWM Latham": 42,
+      "DP Conway": 31
+     },
+     "ended_by": "DP Conway (lbw)"
+    },
+    {
+     "wicket": 2,
+     "runs": 33,
+     "balls": 93,
+     "batters": [
+      "TWM Latham",
+      "HM Nicholls"
+     ],
+     "contributions": {
+      "TWM Latham": 17,
+      "HM Nicholls": 16
+     },
+     "ended_by": "TWM Latham (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 0,
+     "balls": 4,
+     "batters": [
+      "R Ravindra",
+      "HM Nicholls"
+     ],
+     "contributions": {
+      "R Ravindra": 0,
+      "HM Nicholls": 0
+     },
+     "ended_by": "HM Nicholls (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 0,
+     "balls": 11,
+     "batters": [
+      "DJ Mitchell",
+      "R Ravindra"
+     ],
+     "contributions": {
+      "DJ Mitchell": 0,
+      "R Ravindra": 0
+     },
+     "ended_by": "R Ravindra (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 74,
+     "balls": 124,
+     "batters": [
+      "DJ Mitchell",
+      "TA Blundell"
+     ],
+     "contributions": {
+      "DJ Mitchell": 31,
+      "TA Blundell": 31
+     },
+     "ended_by": "DJ Mitchell (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 63,
+     "balls": 130,
+     "batters": [
+      "GD Phillips",
+      "TA Blundell"
+     ],
+     "contributions": {
+      "GD Phillips": 36,
+      "TA Blundell": 22
+     },
+     "ended_by": "GD Phillips (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 44,
+     "balls": 83,
+     "batters": [
+      "NG Smith",
+      "TA Blundell"
+     ],
+     "contributions": {
+      "NG Smith": 26,
+      "TA Blundell": 14
+     },
+     "ended_by": "NG Smith (caught and bowled)"
+    },
+    {
+     "wicket": 8,
+     "runs": 33,
+     "balls": 40,
+     "batters": [
+      "KA Jamieson",
+      "TA Blundell"
+     ],
+     "contributions": {
+      "KA Jamieson": 19,
+      "TA Blundell": 13
+     },
+     "ended_by": "KA Jamieson (caught)"
+    },
+    {
+     "wicket": 9,
+     "runs": 22,
+     "balls": 53,
+     "batters": [
+      "MJ Henry",
+      "TA Blundell"
+     ],
+     "contributions": {
+      "MJ Henry": 11,
+      "TA Blundell": 9
+     },
+     "ended_by": "TA Blundell (caught)"
+    },
+    {
+     "wicket": 10,
+     "runs": 10,
+     "balls": 5,
+     "batters": [
+      "JA Duffy",
+      "MJ Henry"
+     ],
+     "contributions": {
+      "JA Duffy": 2,
+      "MJ Henry": 8
+     },
+     "ended_by": "MJ Henry (caught)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 41,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 42,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 43,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 44,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 45,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 46,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 47,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 48,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 49,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 50,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 51,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 52,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 53,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 54,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 55,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 56,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 57,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 58,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 59,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 60,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 61,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Washington Sundar",
+     "legal_balls": 6
+    },
+    {
+     "over": 62,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 63,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Washington Sundar",
+     "legal_balls": 6
+    },
+    {
+     "over": 64,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 65,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Washington Sundar",
+     "legal_balls": 6
+    },
+    {
+     "over": 66,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 67,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Washington Sundar",
+     "legal_balls": 6
+    },
+    {
+     "over": 68,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 69,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Washington Sundar",
+     "legal_balls": 6
+    },
+    {
+     "over": 70,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 71,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Washington Sundar",
+     "legal_balls": 6
+    },
+    {
+     "over": 72,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 73,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Washington Sundar",
+     "legal_balls": 6
+    },
+    {
+     "over": 74,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 75,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 76,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 77,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 78,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Washington Sundar",
+     "legal_balls": 6
+    },
+    {
+     "over": 79,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 80,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Washington Sundar",
+     "legal_balls": 6
+    },
+    {
+     "over": 81,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 82,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 83,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 84,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 85,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 86,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 87,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 88,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 89,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 90,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 91,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 92,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 93,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 94,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 95,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 96,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 97,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 98,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 99,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 100,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 101,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 102,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 103,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 104,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 105,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 106,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 107,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 108,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 109,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 110,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 111,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 112,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 113,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 114,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 115,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Akash Deep",
+     "legal_balls": 6
+    },
+    {
+     "over": 116,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 117,
+     "runs": 8,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Akash Deep",
+     "legal_balls": 3
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "India",
+   "batting_team": "India",
+   "bowling_team": "New Zealand",
+   "super_over": false,
+   "total": 246,
+   "wickets": 10,
+   "overs": "86.1",
+   "run_rate": 2.85,
+   "target": null,
+   "extras": {
+    "legbyes": 5,
+    "noballs": 7,
+    "wides": 6,
+    "byes": 1
+   },
+   "batting": [
+    {
+     "name": "YBK Jaiswal",
+     "dismissal": "b MJ Henry",
+     "runs": 0,
+     "balls": 6,
+     "dots": 6,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "KL Rahul",
+     "dismissal": "c DP Conway b JA Duffy",
+     "runs": 25,
+     "balls": 80,
+     "dots": 65,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 31.2
+    },
+    {
+     "name": "D Padikkal",
+     "dismissal": "c TA Blundell b KA Jamieson",
+     "runs": 21,
+     "balls": 20,
+     "dots": 12,
+     "fours": 1,
+     "sixes": 1,
+     "strike_rate": 105.0
+    },
+    {
+     "name": "Shubman Gill",
+     "dismissal": "c TWM Latham b KA Jamieson",
+     "runs": 17,
+     "balls": 29,
+     "dots": 23,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 58.6
+    },
+    {
+     "name": "RR Pant",
+     "dismissal": "c KA Jamieson b JA Duffy",
+     "runs": 23,
+     "balls": 39,
+     "dots": 26,
+     "fours": 1,
+     "sixes": 1,
+     "strike_rate": 59.0
+    },
+    {
+     "name": "Washington Sundar",
+     "dismissal": "c TWM Latham b NG Smith",
+     "runs": 10,
+     "balls": 60,
+     "dots": 55,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 16.7
+    },
+    {
+     "name": "Dhruv Jurel",
+     "dismissal": "c TA Blundell b KA Jamieson",
+     "runs": 88,
+     "balls": 170,
+     "dots": 131,
+     "fours": 14,
+     "sixes": 0,
+     "strike_rate": 51.8
+    },
+    {
+     "name": "A Kamboj",
+     "dismissal": "c HM Nicholls b MJ Henry",
+     "runs": 0,
+     "balls": 5,
+     "dots": 5,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "Akash Deep",
+     "dismissal": "c TA Blundell b NG Smith",
+     "runs": 29,
+     "balls": 52,
+     "dots": 40,
+     "fours": 4,
+     "sixes": 0,
+     "strike_rate": 55.8
+    },
+    {
+     "name": "Gurnoor Brar",
+     "dismissal": "b KA Jamieson",
+     "runs": 10,
+     "balls": 46,
+     "dots": 40,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 21.7
+    },
+    {
+     "name": "JJ Bumrah",
+     "dismissal": "not out",
+     "runs": 4,
+     "balls": 17,
+     "dots": 16,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 23.5
+    }
+   ],
+   "bowling": [
+    {
+     "name": "MJ Henry",
+     "overs": "23.0",
+     "maidens": 5,
+     "runs": 58,
+     "wickets": 2,
+     "economy": 2.52,
+     "dots": 112,
+     "wides": 1,
+     "noballs": 1
+    },
+    {
+     "name": "KA Jamieson",
+     "overs": "25.1",
+     "maidens": 7,
+     "runs": 69,
+     "wickets": 4,
+     "economy": 2.74,
+     "dots": 122,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "NG Smith",
+     "overs": "18.0",
+     "maidens": 3,
+     "runs": 54,
+     "wickets": 2,
+     "economy": 3.0,
+     "dots": 80,
+     "wides": 0,
+     "noballs": 4
+    },
+    {
+     "name": "JA Duffy",
+     "overs": "17.0",
+     "maidens": 4,
+     "runs": 57,
+     "wickets": 2,
+     "economy": 3.35,
+     "dots": 82,
+     "wides": 5,
+     "noballs": 2
+    },
+    {
+     "name": "R Ravindra",
+     "overs": "3.0",
+     "maidens": 1,
+     "runs": 2,
+     "wickets": 0,
+     "economy": 0.67,
+     "dots": 16,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 0,
+     "player": "YBK Jaiswal",
+     "over": "0.6",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 2,
+     "score": 33,
+     "player": "D Padikkal",
+     "over": "7.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 59,
+     "player": "Shubman Gill",
+     "over": "14.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 96,
+     "player": "RR Pant",
+     "over": "26.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 104,
+     "player": "KL Rahul",
+     "over": "30.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 116,
+     "player": "Washington Sundar",
+     "over": "45.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 117,
+     "player": "A Kamboj",
+     "over": "47.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 8,
+     "score": 163,
+     "player": "Akash Deep",
+     "over": "59.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 9,
+     "score": 227,
+     "player": "Gurnoor Brar",
+     "over": "80.3",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 10,
+     "score": 246,
+     "player": "Dhruv Jurel",
+     "over": "86.1",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 0,
+     "balls": 6,
+     "batters": [
+      "YBK Jaiswal",
+      "KL Rahul"
+     ],
+     "contributions": {
+      "YBK Jaiswal": 0,
+      "KL Rahul": 0
+     },
+     "ended_by": "YBK Jaiswal (bowled)"
+    },
+    {
+     "wicket": 2,
+     "runs": 33,
+     "balls": 38,
+     "batters": [
+      "KL Rahul",
+      "D Padikkal"
+     ],
+     "contributions": {
+      "KL Rahul": 9,
+      "D Padikkal": 21
+     },
+     "ended_by": "D Padikkal (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 26,
+     "balls": 44,
+     "batters": [
+      "Shubman Gill",
+      "KL Rahul"
+     ],
+     "contributions": {
+      "Shubman Gill": 17,
+      "KL Rahul": 8
+     },
+     "ended_by": "Shubman Gill (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 37,
+     "balls": 74,
+     "batters": [
+      "RR Pant",
+      "KL Rahul"
+     ],
+     "contributions": {
+      "RR Pant": 23,
+      "KL Rahul": 7
+     },
+     "ended_by": "RR Pant (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 8,
+     "balls": 23,
+     "batters": [
+      "KL Rahul",
+      "Washington Sundar"
+     ],
+     "contributions": {
+      "KL Rahul": 1,
+      "Washington Sundar": 6
+     },
+     "ended_by": "KL Rahul (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 12,
+     "balls": 91,
+     "batters": [
+      "Dhruv Jurel",
+      "Washington Sundar"
+     ],
+     "contributions": {
+      "Dhruv Jurel": 7,
+      "Washington Sundar": 4
+     },
+     "ended_by": "Washington Sundar (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 1,
+     "balls": 10,
+     "batters": [
+      "Dhruv Jurel",
+      "A Kamboj"
+     ],
+     "contributions": {
+      "Dhruv Jurel": 0,
+      "A Kamboj": 0
+     },
+     "ended_by": "A Kamboj (caught)"
+    },
+    {
+     "wicket": 8,
+     "runs": 46,
+     "balls": 74,
+     "batters": [
+      "Akash Deep",
+      "Dhruv Jurel"
+     ],
+     "contributions": {
+      "Akash Deep": 29,
+      "Dhruv Jurel": 17
+     },
+     "ended_by": "Akash Deep (caught)"
+    },
+    {
+     "wicket": 9,
+     "runs": 64,
+     "balls": 123,
+     "batters": [
+      "Dhruv Jurel",
+      "Gurnoor Brar"
+     ],
+     "contributions": {
+      "Dhruv Jurel": 49,
+      "Gurnoor Brar": 10
+     },
+     "ended_by": "Gurnoor Brar (bowled)"
+    },
+    {
+     "wicket": 10,
+     "runs": 19,
+     "balls": 34,
+     "batters": [
+      "JJ Bumrah",
+      "Dhruv Jurel"
+     ],
+     "contributions": {
+      "JJ Bumrah": 4,
+      "Dhruv Jurel": 15
+     },
+     "ended_by": "Dhruv Jurel (caught)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 15,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 41,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 42,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 43,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 44,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 45,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 46,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 47,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 48,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 49,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 50,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 51,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 52,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 53,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 54,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 55,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 56,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 57,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 58,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 59,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 60,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 61,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 62,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 63,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 64,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 65,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 66,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 67,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 68,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 69,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 70,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 71,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 72,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 73,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 74,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 75,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "R Ravindra",
+     "legal_balls": 6
+    },
+    {
+     "over": 76,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 77,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "R Ravindra",
+     "legal_balls": 6
+    },
+    {
+     "over": 78,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 79,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "R Ravindra",
+     "legal_balls": 6
+    },
+    {
+     "over": 80,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 81,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 82,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 83,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 84,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 85,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 86,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 87,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "KA Jamieson",
+     "legal_balls": 1
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "team": "New Zealand",
+   "batting_team": "New Zealand",
+   "bowling_team": "India",
+   "super_over": false,
+   "total": 307,
+   "wickets": 5,
+   "overs": "75.0",
+   "run_rate": 4.09,
+   "target": null,
+   "extras": {
+    "legbyes": 1,
+    "wides": 3,
+    "noballs": 2
+   },
+   "batting": [
+    {
+     "name": "TWM Latham",
+     "dismissal": "b JJ Bumrah",
+     "runs": 8,
+     "balls": 15,
+     "dots": 13,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 53.3
+    },
+    {
+     "name": "DP Conway",
+     "dismissal": "c YBK Jaiswal b Washington Sundar",
+     "runs": 51,
+     "balls": 97,
+     "dots": 66,
+     "fours": 6,
+     "sixes": 0,
+     "strike_rate": 52.6
+    },
+    {
+     "name": "HM Nicholls",
+     "dismissal": "c & b JJ Bumrah",
+     "runs": 22,
+     "balls": 42,
+     "dots": 26,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 52.4
+    },
+    {
+     "name": "R Ravindra",
+     "dismissal": "c Shubman Gill b A Kamboj",
+     "runs": 120,
+     "balls": 174,
+     "dots": 119,
+     "fours": 14,
+     "sixes": 2,
+     "strike_rate": 69.0
+    },
+    {
+     "name": "DJ Mitchell",
+     "dismissal": "not out",
+     "runs": 76,
+     "balls": 111,
+     "dots": 70,
+     "fours": 7,
+     "sixes": 2,
+     "strike_rate": 68.5
+    },
+    {
+     "name": "TA Blundell",
+     "dismissal": "c KL Rahul b Washington Sundar",
+     "runs": 14,
+     "balls": 6,
+     "dots": 2,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 233.3
+    },
+    {
+     "name": "GD Phillips",
+     "dismissal": "not out",
+     "runs": 10,
+     "balls": 7,
+     "dots": 2,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 142.9
+    }
+   ],
+   "bowling": [
+    {
+     "name": "JJ Bumrah",
+     "overs": "16.0",
+     "maidens": 3,
+     "runs": 49,
+     "wickets": 2,
+     "economy": 3.06,
+     "dots": 72,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "A Kamboj",
+     "overs": "11.0",
+     "maidens": 2,
+     "runs": 62,
+     "wickets": 1,
+     "economy": 5.64,
+     "dots": 36,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "M Prasidh Krishna",
+     "overs": "16.0",
+     "maidens": 0,
+     "runs": 55,
+     "wickets": 0,
+     "economy": 3.44,
+     "dots": 64,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Gurnoor Brar",
+     "overs": "14.0",
+     "maidens": 0,
+     "runs": 77,
+     "wickets": 0,
+     "economy": 5.5,
+     "dots": 50,
+     "wides": 2,
+     "noballs": 2
+    },
+    {
+     "name": "Washington Sundar",
+     "overs": "18.0",
+     "maidens": 3,
+     "runs": 63,
+     "wickets": 2,
+     "economy": 3.5,
+     "dots": 74,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 22,
+     "player": "TWM Latham",
+     "over": "6.1",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 2,
+     "score": 63,
+     "player": "HM Nicholls",
+     "over": "17.3",
+     "kind": "caught and bowled"
+    },
+    {
+     "wicket": 3,
+     "score": 93,
+     "player": "DP Conway",
+     "over": "32.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 257,
+     "player": "R Ravindra",
+     "over": "71.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 276,
+     "player": "TA Blundell",
+     "over": "72.5",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 22,
+     "balls": 37,
+     "batters": [
+      "TWM Latham",
+      "DP Conway"
+     ],
+     "contributions": {
+      "TWM Latham": 8,
+      "DP Conway": 13
+     },
+     "ended_by": "TWM Latham (bowled)"
+    },
+    {
+     "wicket": 2,
+     "runs": 41,
+     "balls": 68,
+     "batters": [
+      "HM Nicholls",
+      "DP Conway"
+     ],
+     "contributions": {
+      "HM Nicholls": 22,
+      "DP Conway": 19
+     },
+     "ended_by": "HM Nicholls (caught and bowled)"
+    },
+    {
+     "wicket": 3,
+     "runs": 30,
+     "balls": 88,
+     "batters": [
+      "R Ravindra",
+      "DP Conway"
+     ],
+     "contributions": {
+      "R Ravindra": 11,
+      "DP Conway": 19
+     },
+     "ended_by": "DP Conway (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 164,
+     "balls": 236,
+     "batters": [
+      "DJ Mitchell",
+      "R Ravindra"
+     ],
+     "contributions": {
+      "DJ Mitchell": 51,
+      "R Ravindra": 109
+     },
+     "ended_by": "R Ravindra (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 19,
+     "balls": 8,
+     "batters": [
+      "TA Blundell",
+      "DJ Mitchell"
+     ],
+     "contributions": {
+      "TA Blundell": 14,
+      "DJ Mitchell": 5
+     },
+     "ended_by": "TA Blundell (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 31,
+     "balls": 13,
+     "batters": [
+      "GD Phillips",
+      "DJ Mitchell"
+     ],
+     "contributions": {
+      "GD Phillips": 10,
+      "DJ Mitchell": 20
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Prasidh Krishna",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Prasidh Krishna",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Prasidh Krishna",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Washington Sundar",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Prasidh Krishna",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Washington Sundar",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Prasidh Krishna",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Washington Sundar",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Prasidh Krishna",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Washington Sundar",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Prasidh Krishna",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Washington Sundar",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Washington Sundar",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Washington Sundar",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Washington Sundar",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Washington Sundar",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Washington Sundar",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 41,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Prasidh Krishna",
+     "legal_balls": 6
+    },
+    {
+     "over": 42,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 43,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Prasidh Krishna",
+     "legal_balls": 6
+    },
+    {
+     "over": 44,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 45,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Prasidh Krishna",
+     "legal_balls": 6
+    },
+    {
+     "over": 46,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 47,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Prasidh Krishna",
+     "legal_balls": 6
+    },
+    {
+     "over": 48,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 49,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Prasidh Krishna",
+     "legal_balls": 6
+    },
+    {
+     "over": 50,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 51,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Prasidh Krishna",
+     "legal_balls": 6
+    },
+    {
+     "over": 52,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 53,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Prasidh Krishna",
+     "legal_balls": 6
+    },
+    {
+     "over": 54,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 55,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 56,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 57,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 58,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 59,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 60,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Washington Sundar",
+     "legal_balls": 6
+    },
+    {
+     "over": 61,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 62,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Washington Sundar",
+     "legal_balls": 6
+    },
+    {
+     "over": 63,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Prasidh Krishna",
+     "legal_balls": 6
+    },
+    {
+     "over": 64,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Washington Sundar",
+     "legal_balls": 6
+    },
+    {
+     "over": 65,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Prasidh Krishna",
+     "legal_balls": 6
+    },
+    {
+     "over": 66,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 67,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Washington Sundar",
+     "legal_balls": 6
+    },
+    {
+     "over": 68,
+     "runs": 15,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 69,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Washington Sundar",
+     "legal_balls": 6
+    },
+    {
+     "over": 70,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Gurnoor Brar",
+     "legal_balls": 6
+    },
+    {
+     "over": 71,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Washington Sundar",
+     "legal_balls": 6
+    },
+    {
+     "over": 72,
+     "runs": 13,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "A Kamboj",
+     "legal_balls": 6
+    },
+    {
+     "over": 73,
+     "runs": 11,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Washington Sundar",
+     "legal_balls": 6
+    },
+    {
+     "over": 74,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JJ Bumrah",
+     "legal_balls": 6
+    },
+    {
+     "over": 75,
+     "runs": 20,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Washington Sundar",
+     "legal_balls": 6
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "team": "India",
+   "batting_team": "India",
+   "bowling_team": "New Zealand",
+   "super_over": false,
+   "total": 150,
+   "wickets": 1,
+   "overs": "65.4",
+   "run_rate": 2.28,
+   "target": null,
+   "extras": {
+    "legbyes": 4,
+    "noballs": 2,
+    "wides": 1
+   },
+   "batting": [
+    {
+     "name": "YBK Jaiswal",
+     "dismissal": "c TA Blundell b NG Smith",
+     "runs": 22,
+     "balls": 55,
+     "dots": 44,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 40.0
+    },
+    {
+     "name": "KL Rahul",
+     "dismissal": "not out",
+     "runs": 62,
+     "balls": 185,
+     "dots": 144,
+     "fours": 4,
+     "sixes": 0,
+     "strike_rate": 33.5
+    },
+    {
+     "name": "D Padikkal",
+     "dismissal": "not out",
+     "runs": 59,
+     "balls": 156,
+     "dots": 126,
+     "fours": 6,
+     "sixes": 0,
+     "strike_rate": 37.8
+    }
+   ],
+   "bowling": [
+    {
+     "name": "MJ Henry",
+     "overs": "17.0",
+     "maidens": 5,
+     "runs": 42,
+     "wickets": 0,
+     "economy": 2.47,
+     "dots": 80,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "KA Jamieson",
+     "overs": "14.4",
+     "maidens": 5,
+     "runs": 28,
+     "wickets": 0,
+     "economy": 1.91,
+     "dots": 74,
+     "wides": 1,
+     "noballs": 1
+    },
+    {
+     "name": "NG Smith",
+     "overs": "13.0",
+     "maidens": 4,
+     "runs": 27,
+     "wickets": 1,
+     "economy": 2.08,
+     "dots": 64,
+     "wides": 0,
+     "noballs": 1
+    },
+    {
+     "name": "JA Duffy",
+     "overs": "15.0",
+     "maidens": 5,
+     "runs": 28,
+     "wickets": 0,
+     "economy": 1.87,
+     "dots": 75,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "GD Phillips",
+     "overs": "6.0",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 0,
+     "economy": 3.5,
+     "dots": 20,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 43,
+     "player": "YBK Jaiswal",
+     "over": "17.5",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 43,
+     "balls": 107,
+     "batters": [
+      "YBK Jaiswal",
+      "KL Rahul"
+     ],
+     "contributions": {
+      "YBK Jaiswal": 22,
+      "KL Rahul": 21
+     },
+     "ended_by": "YBK Jaiswal (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 107,
+     "balls": 287,
+     "batters": [
+      "D Padikkal",
+      "KL Rahul"
+     ],
+     "contributions": {
+      "D Padikkal": 59,
+      "KL Rahul": 41
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "GD Phillips",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "GD Phillips",
+     "legal_balls": 6
+    },
+    {
+     "over": 41,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 6
+    },
+    {
+     "over": 42,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "GD Phillips",
+     "legal_balls": 6
+    },
+    {
+     "over": 43,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 44,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "GD Phillips",
+     "legal_balls": 6
+    },
+    {
+     "over": 45,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 46,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "GD Phillips",
+     "legal_balls": 6
+    },
+    {
+     "over": 47,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 48,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "GD Phillips",
+     "legal_balls": 6
+    },
+    {
+     "over": 49,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 50,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 51,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 52,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 53,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 54,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 55,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 56,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 57,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 58,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 59,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 60,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 61,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JA Duffy",
+     "legal_balls": 6
+    },
+    {
+     "over": 62,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 63,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 64,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MJ Henry",
+     "legal_balls": 6
+    },
+    {
+     "over": 65,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NG Smith",
+     "legal_balls": 6
+    },
+    {
+     "over": 66,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "KA Jamieson",
+     "legal_balls": 4
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "R Ravindra",
+    "runs": 120,
+    "balls": 174,
+    "strike_rate": 69.0
+   },
+   {
+    "name": "TA Blundell",
+    "runs": 89,
+    "balls": 211,
+    "strike_rate": 42.2
+   },
+   {
+    "name": "Dhruv Jurel",
+    "runs": 88,
+    "balls": 170,
+    "strike_rate": 51.8
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "Akash Deep",
+    "figures": "5/99",
+    "overs": "31.3",
+    "economy": 3.14
+   },
+   {
+    "name": "KA Jamieson",
+    "figures": "4/69",
+    "overs": "25.1",
+    "economy": 2.74
+   },
+   {
+    "name": "JJ Bumrah",
+    "figures": "2/49",
+    "overs": "16.0",
+    "economy": 3.06
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "New Zealand",
+   "type": "collapse",
+   "over": 42,
+   "detail": "3 wickets fell between overs 42 and 44"
+  },
+  {
+   "innings": 2,
+   "team": "India",
+   "type": "big_over",
+   "over": 6,
+   "detail": "Over 6 (KA Jamieson) went for 15 runs"
+  },
+  {
+   "innings": 3,
+   "team": "New Zealand",
+   "type": "big_over",
+   "over": 68,
+   "detail": "Over 68 (Gurnoor Brar) went for 15 runs"
+  },
+  {
+   "innings": 3,
+   "team": "New Zealand",
+   "type": "big_over",
+   "over": 75,
+   "detail": "Over 75 (Washington Sundar) went for 20 runs"
+  }
+ ],
+ "checks": []
+}
