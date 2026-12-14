@@ -1,0 +1,1534 @@
+{
+ "match": {
+  "teams": [
+   "Italy",
+   "United Arab Emirates"
+  ],
+  "dates": [
+   "2026-12-13"
+  ],
+  "venue": "Mulpani Cricket Ground",
+  "city": "Kathmandu",
+  "event": "ICC Cricket World Cup Qualifier Play-off",
+  "match_number": 16,
+  "match_type": "ODI",
+  "overs": 50,
+  "toss": {
+   "decision": "field",
+   "winner": "United Arab Emirates"
+  },
+  "player_of_match": [
+   "V Aravind"
+  ],
+  "result": "United Arab Emirates won by 6 wickets"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "Italy",
+   "batting_team": "Italy",
+   "bowling_team": "United Arab Emirates",
+   "super_over": false,
+   "total": 187,
+   "wickets": 10,
+   "overs": "42.5",
+   "run_rate": 4.37,
+   "target": null,
+   "extras": {
+    "wides": 10,
+    "legbyes": 1
+   },
+   "batting": [
+    {
+     "name": "J Mosca",
+     "dismissal": "c Muhammad Rohid b Awais Ali Shah",
+     "runs": 56,
+     "balls": 81,
+     "dots": 54,
+     "fours": 4,
+     "sixes": 3,
+     "strike_rate": 69.1
+    },
+    {
+     "name": "JT Smuts",
+     "dismissal": "c Harpreet Singh b Muhammad Rohid",
+     "runs": 18,
+     "balls": 20,
+     "dots": 13,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 90.0
+    },
+    {
+     "name": "M Campopiano",
+     "dismissal": "c Adeeb Usmani b Ali Naseer",
+     "runs": 18,
+     "balls": 31,
+     "dots": 22,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 58.1
+    },
+    {
+     "name": "WL Madsen",
+     "dismissal": "b Aayan Afzal Khan",
+     "runs": 22,
+     "balls": 30,
+     "dots": 18,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 73.3
+    },
+    {
+     "name": "HJ Manenti",
+     "dismissal": "lbw b Awais Ali Shah",
+     "runs": 35,
+     "balls": 43,
+     "dots": 25,
+     "fours": 2,
+     "sixes": 2,
+     "strike_rate": 81.4
+    },
+    {
+     "name": "A Senaratne",
+     "dismissal": "c V Aravind b Ali Naseer",
+     "runs": 7,
+     "balls": 8,
+     "dots": 4,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 87.5
+    },
+    {
+     "name": "G Stewart",
+     "dismissal": "c Adeeb Usmani b Ali Naseer",
+     "runs": 2,
+     "balls": 10,
+     "dots": 8,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 20.0
+    },
+    {
+     "name": "GP Meade",
+     "dismissal": "c Adeeb Usmani b Muhammad Rohid",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "Zain Ali",
+     "dismissal": "b Muhammad Rohid",
+     "runs": 5,
+     "balls": 13,
+     "dots": 8,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 38.5
+    },
+    {
+     "name": "CJPF Kalugamage",
+     "dismissal": "b Junaid Siddique",
+     "runs": 10,
+     "balls": 16,
+     "dots": 10,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 62.5
+    },
+    {
+     "name": "Ali Hasan",
+     "dismissal": "not out",
+     "runs": 3,
+     "balls": 4,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 75.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Junaid Siddique",
+     "overs": "6.5",
+     "maidens": 1,
+     "runs": 30,
+     "wickets": 1,
+     "economy": 4.39,
+     "dots": 26,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "Muhammad Rohid",
+     "overs": "10.0",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 3,
+     "economy": 3.8,
+     "dots": 37,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "Aayan Afzal Khan",
+     "overs": "9.0",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 1,
+     "economy": 3.0,
+     "dots": 39,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Ali Naseer",
+     "overs": "9.0",
+     "maidens": 0,
+     "runs": 47,
+     "wickets": 3,
+     "economy": 5.22,
+     "dots": 34,
+     "wides": 8,
+     "noballs": 0
+    },
+    {
+     "name": "Awais Ali Shah",
+     "overs": "8.0",
+     "maidens": 1,
+     "runs": 44,
+     "wickets": 2,
+     "economy": 5.5,
+     "dots": 28,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-10",
+     "overs_bowled": "10.0",
+     "runs": 43,
+     "wickets": 1,
+     "run_rate": 4.3
+    },
+    {
+     "phase": "Middle",
+     "overs": "11-40",
+     "overs_bowled": "30.0",
+     "runs": 130,
+     "wickets": 7,
+     "run_rate": 4.33
+    },
+    {
+     "phase": "Death",
+     "overs": "41-50",
+     "overs_bowled": "2.5",
+     "runs": 14,
+     "wickets": 2,
+     "run_rate": 4.94
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 43,
+     "player": "JT Smuts",
+     "over": "9.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 83,
+     "player": "M Campopiano",
+     "over": "19.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 119,
+     "player": "J Mosca",
+     "over": "26.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 131,
+     "player": "WL Madsen",
+     "over": "29.6",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 5,
+     "score": 153,
+     "player": "A Senaratne",
+     "over": "33.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 161,
+     "player": "G Stewart",
+     "over": "35.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 162,
+     "player": "GP Meade",
+     "over": "36.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 8,
+     "score": 170,
+     "player": "HJ Manenti",
+     "over": "39.1",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 9,
+     "score": 174,
+     "player": "Zain Ali",
+     "over": "40.3",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 10,
+     "score": 187,
+     "player": "CJPF Kalugamage",
+     "over": "42.5",
+     "kind": "bowled"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 43,
+     "balls": 60,
+     "batters": [
+      "J Mosca",
+      "JT Smuts"
+     ],
+     "contributions": {
+      "J Mosca": 23,
+      "JT Smuts": 18
+     },
+     "ended_by": "JT Smuts (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 40,
+     "balls": 58,
+     "batters": [
+      "J Mosca",
+      "M Campopiano"
+     ],
+     "contributions": {
+      "J Mosca": 16,
+      "M Campopiano": 18
+     },
+     "ended_by": "M Campopiano (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 36,
+     "balls": 39,
+     "batters": [
+      "WL Madsen",
+      "J Mosca"
+     ],
+     "contributions": {
+      "WL Madsen": 19,
+      "J Mosca": 17
+     },
+     "ended_by": "J Mosca (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 12,
+     "balls": 23,
+     "batters": [
+      "HJ Manenti",
+      "WL Madsen"
+     ],
+     "contributions": {
+      "HJ Manenti": 9,
+      "WL Madsen": 3
+     },
+     "ended_by": "WL Madsen (bowled)"
+    },
+    {
+     "wicket": 5,
+     "runs": 22,
+     "balls": 22,
+     "batters": [
+      "HJ Manenti",
+      "A Senaratne"
+     ],
+     "contributions": {
+      "HJ Manenti": 15,
+      "A Senaratne": 7
+     },
+     "ended_by": "A Senaratne (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 8,
+     "balls": 14,
+     "batters": [
+      "G Stewart",
+      "HJ Manenti"
+     ],
+     "contributions": {
+      "G Stewart": 2,
+      "HJ Manenti": 6
+     },
+     "ended_by": "G Stewart (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 1,
+     "balls": 2,
+     "batters": [
+      "HJ Manenti",
+      "GP Meade"
+     ],
+     "contributions": {
+      "HJ Manenti": 1,
+      "GP Meade": 0
+     },
+     "ended_by": "GP Meade (caught)"
+    },
+    {
+     "wicket": 8,
+     "runs": 8,
+     "balls": 17,
+     "batters": [
+      "Zain Ali",
+      "HJ Manenti"
+     ],
+     "contributions": {
+      "Zain Ali": 4,
+      "HJ Manenti": 4
+     },
+     "ended_by": "HJ Manenti (lbw)"
+    },
+    {
+     "wicket": 9,
+     "runs": 4,
+     "balls": 8,
+     "batters": [
+      "CJPF Kalugamage",
+      "Zain Ali"
+     ],
+     "contributions": {
+      "CJPF Kalugamage": 3,
+      "Zain Ali": 1
+     },
+     "ended_by": "Zain Ali (bowled)"
+    },
+    {
+     "wicket": 10,
+     "runs": 13,
+     "balls": 14,
+     "batters": [
+      "Ali Hasan",
+      "CJPF Kalugamage"
+     ],
+     "contributions": {
+      "Ali Hasan": 3,
+      "CJPF Kalugamage": 7
+     },
+     "ended_by": "CJPF Kalugamage (bowled)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Junaid Siddique",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Muhammad Rohid",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Junaid Siddique",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Muhammad Rohid",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Junaid Siddique",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Muhammad Rohid",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Junaid Siddique",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Muhammad Rohid",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aayan Afzal Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 12,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Muhammad Rohid",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aayan Afzal Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Muhammad Rohid",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aayan Afzal Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ali Naseer",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aayan Afzal Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ali Naseer",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aayan Afzal Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ali Naseer",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aayan Afzal Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Ali Naseer",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Awais Ali Shah",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ali Naseer",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Awais Ali Shah",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Junaid Siddique",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Awais Ali Shah",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Junaid Siddique",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Awais Ali Shah",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aayan Afzal Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Awais Ali Shah",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Aayan Afzal Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Awais Ali Shah",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Aayan Afzal Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 18,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Awais Ali Shah",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Ali Naseer",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Muhammad Rohid",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 6,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Ali Naseer",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Muhammad Rohid",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ali Naseer",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Muhammad Rohid",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Awais Ali Shah",
+     "legal_balls": 6
+    },
+    {
+     "over": 41,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Muhammad Rohid",
+     "legal_balls": 6
+    },
+    {
+     "over": 42,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ali Naseer",
+     "legal_balls": 6
+    },
+    {
+     "over": 43,
+     "runs": 8,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Junaid Siddique",
+     "legal_balls": 5
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "United Arab Emirates",
+   "batting_team": "United Arab Emirates",
+   "bowling_team": "Italy",
+   "super_over": false,
+   "total": 193,
+   "wickets": 4,
+   "overs": "45.5",
+   "run_rate": 4.21,
+   "target": 188,
+   "extras": {
+    "noballs": 1,
+    "wides": 10,
+    "legbyes": 5
+   },
+   "batting": [
+    {
+     "name": "V Aravind",
+     "dismissal": "not out",
+     "runs": 87,
+     "balls": 148,
+     "dots": 96,
+     "fours": 7,
+     "sixes": 0,
+     "strike_rate": 58.8
+    },
+    {
+     "name": "Adeeb Usmani",
+     "dismissal": "c WL Madsen b CJPF Kalugamage",
+     "runs": 31,
+     "balls": 59,
+     "dots": 42,
+     "fours": 2,
+     "sixes": 1,
+     "strike_rate": 52.5
+    },
+    {
+     "name": "Harpreet Singh",
+     "dismissal": "c WL Madsen b CJPF Kalugamage",
+     "runs": 5,
+     "balls": 9,
+     "dots": 6,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 55.6
+    },
+    {
+     "name": "Muhammad Shahdad",
+     "dismissal": "c GP Meade b Zain Ali",
+     "runs": 23,
+     "balls": 38,
+     "dots": 25,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 60.5
+    },
+    {
+     "name": "R Chopra",
+     "dismissal": "b Zain Ali",
+     "runs": 11,
+     "balls": 8,
+     "dots": 3,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 137.5
+    },
+    {
+     "name": "AD Nath",
+     "dismissal": "not out",
+     "runs": 20,
+     "balls": 14,
+     "dots": 6,
+     "fours": 2,
+     "sixes": 1,
+     "strike_rate": 142.9
+    }
+   ],
+   "bowling": [
+    {
+     "name": "G Stewart",
+     "overs": "8.5",
+     "maidens": 1,
+     "runs": 38,
+     "wickets": 0,
+     "economy": 4.3,
+     "dots": 36,
+     "wides": 0,
+     "noballs": 1
+    },
+    {
+     "name": "Ali Hasan",
+     "overs": "9.0",
+     "maidens": 1,
+     "runs": 34,
+     "wickets": 0,
+     "economy": 3.78,
+     "dots": 38,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "JT Smuts",
+     "overs": "6.0",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 0,
+     "economy": 3.5,
+     "dots": 21,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "HJ Manenti",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 0,
+     "economy": 4.75,
+     "dots": 15,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "CJPF Kalugamage",
+     "overs": "7.0",
+     "maidens": 0,
+     "runs": 36,
+     "wickets": 2,
+     "economy": 5.14,
+     "dots": 27,
+     "wides": 6,
+     "noballs": 0
+    },
+    {
+     "name": "Zain Ali",
+     "overs": "9.0",
+     "maidens": 0,
+     "runs": 31,
+     "wickets": 2,
+     "economy": 3.44,
+     "dots": 33,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "A Senaratne",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "economy": 4.5,
+     "dots": 7,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-10",
+     "overs_bowled": "10.0",
+     "runs": 28,
+     "wickets": 0,
+     "run_rate": 2.8
+    },
+    {
+     "phase": "Middle",
+     "overs": "11-40",
+     "overs_bowled": "30.0",
+     "runs": 120,
+     "wickets": 3,
+     "run_rate": 4.0
+    },
+    {
+     "phase": "Death",
+     "overs": "41-50",
+     "overs_bowled": "5.5",
+     "runs": 45,
+     "wickets": 1,
+     "run_rate": 7.71
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 79,
+     "player": "Adeeb Usmani",
+     "over": "22.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 89,
+     "player": "Harpreet Singh",
+     "over": "24.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 132,
+     "player": "Muhammad Shahdad",
+     "over": "37.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 152,
+     "player": "R Chopra",
+     "over": "41.1",
+     "kind": "bowled"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 79,
+     "balls": 137,
+     "batters": [
+      "V Aravind",
+      "Adeeb Usmani"
+     ],
+     "contributions": {
+      "V Aravind": 36,
+      "Adeeb Usmani": 31
+     },
+     "ended_by": "Adeeb Usmani (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 10,
+     "balls": 12,
+     "batters": [
+      "Harpreet Singh",
+      "V Aravind"
+     ],
+     "contributions": {
+      "Harpreet Singh": 5,
+      "V Aravind": 2
+     },
+     "ended_by": "Harpreet Singh (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 43,
+     "balls": 77,
+     "batters": [
+      "Muhammad Shahdad",
+      "V Aravind"
+     ],
+     "contributions": {
+      "Muhammad Shahdad": 23,
+      "V Aravind": 20
+     },
+     "ended_by": "Muhammad Shahdad (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 20,
+     "balls": 21,
+     "batters": [
+      "R Chopra",
+      "V Aravind"
+     ],
+     "contributions": {
+      "R Chopra": 11,
+      "V Aravind": 9
+     },
+     "ended_by": "R Chopra (bowled)"
+    },
+    {
+     "wicket": 5,
+     "runs": 41,
+     "balls": 28,
+     "batters": [
+      "AD Nath",
+      "V Aravind"
+     ],
+     "contributions": {
+      "AD Nath": 20,
+      "V Aravind": 20
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Stewart",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ali Hasan",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Stewart",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ali Hasan",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Stewart",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ali Hasan",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Stewart",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ali Hasan",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Stewart",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ali Hasan",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Stewart",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ali Hasan",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JT Smuts",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HJ Manenti",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JT Smuts",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HJ Manenti",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JT Smuts",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HJ Manenti",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CJPF Kalugamage",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Zain Ali",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CJPF Kalugamage",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Zain Ali",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "CJPF Kalugamage",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Zain Ali",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "CJPF Kalugamage",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Zain Ali",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CJPF Kalugamage",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Zain Ali",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CJPF Kalugamage",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Stewart",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Senaratne",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Stewart",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Senaratne",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "HJ Manenti",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JT Smuts",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CJPF Kalugamage",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JT Smuts",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 6,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Zain Ali",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JT Smuts",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Zain Ali",
+     "legal_balls": 6
+    },
+    {
+     "over": 41,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ali Hasan",
+     "legal_balls": 6
+    },
+    {
+     "over": 42,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Zain Ali",
+     "legal_balls": 6
+    },
+    {
+     "over": 43,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ali Hasan",
+     "legal_balls": 6
+    },
+    {
+     "over": 44,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Zain Ali",
+     "legal_balls": 6
+    },
+    {
+     "over": 45,
+     "runs": 13,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ali Hasan",
+     "legal_balls": 6
+    },
+    {
+     "over": 46,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Stewart",
+     "legal_balls": 5
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "V Aravind",
+    "runs": 87,
+    "balls": 148,
+    "strike_rate": 58.8
+   },
+   {
+    "name": "J Mosca",
+    "runs": 56,
+    "balls": 81,
+    "strike_rate": 69.1
+   },
+   {
+    "name": "HJ Manenti",
+    "runs": 35,
+    "balls": 43,
+    "strike_rate": 81.4
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "Muhammad Rohid",
+    "figures": "3/38",
+    "overs": "10.0",
+    "economy": 3.8
+   },
+   {
+    "name": "Ali Naseer",
+    "figures": "3/47",
+    "overs": "9.0",
+    "economy": 5.22
+   },
+   {
+    "name": "Zain Ali",
+    "figures": "2/31",
+    "overs": "9.0",
+    "economy": 3.44
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "Italy",
+   "type": "big_over",
+   "over": 33,
+   "detail": "Over 33 (Awais Ali Shah) went for 18 runs"
+  },
+  {
+   "innings": 2,
+   "team": "United Arab Emirates",
+   "type": "required_rate",
+   "over": 6,
+   "detail": "After 6 overs: 15 scored, needed 173 from 42 overs (RRR 4.12)"
+  },
+  {
+   "innings": 2,
+   "team": "United Arab Emirates",
+   "type": "required_rate",
+   "over": 10,
+   "detail": "After 10 overs: 28 scored, needed 160 from 38 overs (RRR 4.21)"
+  },
+  {
+   "innings": 2,
+   "team": "United Arab Emirates",
+   "type": "required_rate",
+   "over": 15,
+   "detail": "After 15 overs: 46 scored, needed 142 from 33 overs (RRR 4.3)"
+  },
+  {
+   "innings": 2,
+   "team": "United Arab Emirates",
+   "type": "required_rate",
+   "over": 40,
+   "detail": "After 40 overs: 148 scored, needed 40 from 8 overs (RRR 5.0)"
+  }
+ ],
+ "checks": []
+}

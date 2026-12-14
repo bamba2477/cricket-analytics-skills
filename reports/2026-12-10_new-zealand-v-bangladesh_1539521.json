@@ -1,0 +1,999 @@
+{
+ "match": {
+  "teams": [
+   "New Zealand",
+   "Bangladesh"
+  ],
+  "dates": [
+   "2026-12-10"
+  ],
+  "venue": "Saxton Oval, Nelson",
+  "city": "Nelson",
+  "event": "Bangladesh Women tour of New Zealand",
+  "match_number": 1,
+  "match_type": "T20",
+  "overs": 20,
+  "toss": {
+   "decision": "field",
+   "winner": "Bangladesh"
+  },
+  "player_of_match": [
+   "IG Sharp"
+  ],
+  "result": "New Zealand won by 64 runs (D/L)"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "New Zealand",
+   "batting_team": "New Zealand",
+   "bowling_team": "Bangladesh",
+   "super_over": false,
+   "total": 177,
+   "wickets": 2,
+   "overs": "20.0",
+   "run_rate": 8.85,
+   "target": null,
+   "extras": {
+    "wides": 2,
+    "noballs": 1,
+    "byes": 1
+   },
+   "batting": [
+    {
+     "name": "AC Kerr",
+     "dismissal": "c Nigar Sultana b Nahida Akter",
+     "runs": 50,
+     "balls": 39,
+     "dots": 11,
+     "fours": 6,
+     "sixes": 0,
+     "strike_rate": 128.2
+    },
+    {
+     "name": "GE Plimmer",
+     "dismissal": "c Nahida Akter b Disha Biswas",
+     "runs": 33,
+     "balls": 23,
+     "dots": 8,
+     "fours": 5,
+     "sixes": 0,
+     "strike_rate": 143.5
+    },
+    {
+     "name": "IG Sharp",
+     "dismissal": "not out",
+     "runs": 62,
+     "balls": 37,
+     "dots": 9,
+     "fours": 4,
+     "sixes": 4,
+     "strike_rate": 167.6
+    },
+    {
+     "name": "ML Green",
+     "dismissal": "not out",
+     "runs": 28,
+     "balls": 22,
+     "dots": 5,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 127.3
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Sanjida Akter Meghla",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 33,
+     "wickets": 0,
+     "economy": 8.25,
+     "dots": 7,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Habiba Islam",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 0,
+     "economy": 12.67,
+     "dots": 5,
+     "wides": 1,
+     "noballs": 1
+    },
+    {
+     "name": "Disha Biswas",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 49,
+     "wickets": 1,
+     "economy": 12.25,
+     "dots": 3,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Rabeya Khan",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 0,
+     "economy": 6.0,
+     "dots": 7,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "Nahida Akter",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 1,
+     "economy": 6.25,
+     "dots": 8,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Afia Ashima",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 0,
+     "economy": 7.0,
+     "dots": 2,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 55,
+     "wickets": 0,
+     "run_rate": 9.17
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 65,
+     "wickets": 2,
+     "run_rate": 7.22
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "5.0",
+     "runs": 57,
+     "wickets": 0,
+     "run_rate": 11.4
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 61,
+     "player": "GE Plimmer",
+     "over": "6.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 98,
+     "player": "AC Kerr",
+     "over": "12.4",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 61,
+     "balls": 41,
+     "batters": [
+      "AC Kerr",
+      "GE Plimmer"
+     ],
+     "contributions": {
+      "AC Kerr": 26,
+      "GE Plimmer": 33
+     },
+     "ended_by": "GE Plimmer (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 37,
+     "balls": 35,
+     "batters": [
+      "IG Sharp",
+      "AC Kerr"
+     ],
+     "contributions": {
+      "IG Sharp": 13,
+      "AC Kerr": 24
+     },
+     "ended_by": "AC Kerr (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 79,
+     "balls": 44,
+     "batters": [
+      "ML Green",
+      "IG Sharp"
+     ],
+     "contributions": {
+      "ML Green": 28,
+      "IG Sharp": 49
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Sanjida Akter Meghla",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Habiba Islam",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Sanjida Akter Meghla",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Habiba Islam",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Disha Biswas",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Rabeya Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Disha Biswas",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Rabeya Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Nahida Akter",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Rabeya Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Nahida Akter",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Sanjida Akter Meghla",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Nahida Akter",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 14,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Disha Biswas",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Afia Ashima",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Sanjida Akter Meghla",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 15,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Habiba Islam",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Rabeya Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Nahida Akter",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 18,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Disha Biswas",
+     "legal_balls": 6
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "Bangladesh",
+   "batting_team": "Bangladesh",
+   "bowling_team": "New Zealand",
+   "super_over": false,
+   "total": 107,
+   "wickets": 7,
+   "overs": "19.0",
+   "run_rate": 5.63,
+   "target": 172,
+   "extras": {
+    "wides": 2,
+    "byes": 4
+   },
+   "batting": [
+    {
+     "name": "Dilara Akter",
+     "dismissal": "c ML Green b JM Kerr",
+     "runs": 7,
+     "balls": 11,
+     "dots": 7,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 63.6
+    },
+    {
+     "name": "Juairiya Ferdous",
+     "dismissal": "c PM Inglis b BG Illing",
+     "runs": 4,
+     "balls": 2,
+     "dots": 1,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 200.0
+    },
+    {
+     "name": "S Rani",
+     "dismissal": "c RA Mair b BG Illing",
+     "runs": 30,
+     "balls": 30,
+     "dots": 17,
+     "fours": 4,
+     "sixes": 1,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "Nigar Sultana",
+     "dismissal": "c & b AC Kerr",
+     "runs": 32,
+     "balls": 20,
+     "dots": 7,
+     "fours": 6,
+     "sixes": 0,
+     "strike_rate": 160.0
+    },
+    {
+     "name": "S Mostary",
+     "dismissal": "st PM Inglis b AC Kerr",
+     "runs": 1,
+     "balls": 6,
+     "dots": 5,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 16.7
+    },
+    {
+     "name": "Afia Ashima",
+     "dismissal": "c ML Green b BG Illing",
+     "runs": 3,
+     "balls": 11,
+     "dots": 8,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 27.3
+    },
+    {
+     "name": "Rabeya Khan",
+     "dismissal": "c & b BG Illing",
+     "runs": 0,
+     "balls": 2,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "Nahida Akter",
+     "dismissal": "not out",
+     "runs": 9,
+     "balls": 16,
+     "dots": 7,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 56.2
+    },
+    {
+     "name": "Disha Biswas",
+     "dismissal": "not out",
+     "runs": 15,
+     "balls": 16,
+     "dots": 7,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 93.8
+    }
+   ],
+   "bowling": [
+    {
+     "name": "BG Illing",
+     "overs": "4.0",
+     "maidens": 1,
+     "runs": 15,
+     "wickets": 4,
+     "economy": 3.75,
+     "dots": 19,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "JM Kerr",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 1,
+     "economy": 5.75,
+     "dots": 11,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "RA Mair",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 0,
+     "economy": 7.25,
+     "dots": 9,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "NH Patel",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 0,
+     "economy": 7.0,
+     "dots": 7,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "AC Kerr",
+     "overs": "4.0",
+     "maidens": 1,
+     "runs": 15,
+     "wickets": 2,
+     "economy": 3.75,
+     "dots": 15,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 51,
+     "wickets": 2,
+     "run_rate": 8.5
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 33,
+     "wickets": 5,
+     "run_rate": 3.67
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "4.0",
+     "runs": 23,
+     "wickets": 0,
+     "run_rate": 5.75
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 5,
+     "player": "Juairiya Ferdous",
+     "over": "0.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 20,
+     "player": "Dilara Akter",
+     "over": "3.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 71,
+     "player": "Nigar Sultana",
+     "over": "8.4",
+     "kind": "caught and bowled"
+    },
+    {
+     "wicket": 4,
+     "score": 73,
+     "player": "S Mostary",
+     "over": "10.2",
+     "kind": "stumped"
+    },
+    {
+     "wicket": 5,
+     "score": 81,
+     "player": "S Rani",
+     "over": "12.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 81,
+     "player": "Rabeya Khan",
+     "over": "12.5",
+     "kind": "caught and bowled"
+    },
+    {
+     "wicket": 7,
+     "score": 84,
+     "player": "Afia Ashima",
+     "over": "14.2",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 5,
+     "balls": 3,
+     "batters": [
+      "Dilara Akter",
+      "Juairiya Ferdous"
+     ],
+     "contributions": {
+      "Dilara Akter": 1,
+      "Juairiya Ferdous": 4
+     },
+     "ended_by": "Juairiya Ferdous (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 15,
+     "balls": 18,
+     "batters": [
+      "S Rani",
+      "Dilara Akter"
+     ],
+     "contributions": {
+      "S Rani": 8,
+      "Dilara Akter": 6
+     },
+     "ended_by": "Dilara Akter (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 51,
+     "balls": 31,
+     "batters": [
+      "Nigar Sultana",
+      "S Rani"
+     ],
+     "contributions": {
+      "Nigar Sultana": 32,
+      "S Rani": 15
+     },
+     "ended_by": "Nigar Sultana (caught and bowled)"
+    },
+    {
+     "wicket": 4,
+     "runs": 2,
+     "balls": 10,
+     "batters": [
+      "S Mostary",
+      "S Rani"
+     ],
+     "contributions": {
+      "S Mostary": 1,
+      "S Rani": 1
+     },
+     "ended_by": "S Mostary (stumped)"
+    },
+    {
+     "wicket": 5,
+     "runs": 8,
+     "balls": 13,
+     "batters": [
+      "Afia Ashima",
+      "S Rani"
+     ],
+     "contributions": {
+      "Afia Ashima": 1,
+      "S Rani": 6
+     },
+     "ended_by": "S Rani (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 0,
+     "balls": 2,
+     "batters": [
+      "Rabeya Khan",
+      "Afia Ashima"
+     ],
+     "contributions": {
+      "Rabeya Khan": 0,
+      "Afia Ashima": 0
+     },
+     "ended_by": "Rabeya Khan (caught and bowled)"
+    },
+    {
+     "wicket": 7,
+     "runs": 3,
+     "balls": 9,
+     "batters": [
+      "Nahida Akter",
+      "Afia Ashima"
+     ],
+     "contributions": {
+      "Nahida Akter": 1,
+      "Afia Ashima": 2
+     },
+     "ended_by": "Afia Ashima (caught)"
+    },
+    {
+     "wicket": 8,
+     "runs": 23,
+     "balls": 28,
+     "batters": [
+      "Disha Biswas",
+      "Nahida Akter"
+     ],
+     "contributions": {
+      "Disha Biswas": 15,
+      "Nahida Akter": 8
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 9,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "BG Illing",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JM Kerr",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "BG Illing",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 9,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "JM Kerr",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RA Mair",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NH Patel",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AC Kerr",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RA Mair",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "AC Kerr",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NH Patel",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "AC Kerr",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JM Kerr",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 1,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "BG Illing",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RA Mair",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "BG Illing",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "NH Patel",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AC Kerr",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JM Kerr",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RA Mair",
+     "legal_balls": 6
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "IG Sharp",
+    "runs": 62,
+    "balls": 37,
+    "strike_rate": 167.6
+   },
+   {
+    "name": "AC Kerr",
+    "runs": 50,
+    "balls": 39,
+    "strike_rate": 128.2
+   },
+   {
+    "name": "GE Plimmer",
+    "runs": 33,
+    "balls": 23,
+    "strike_rate": 143.5
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "BG Illing",
+    "figures": "4/15",
+    "overs": "4.0",
+    "economy": 3.75
+   },
+   {
+    "name": "AC Kerr",
+    "figures": "2/15",
+    "overs": "4.0",
+    "economy": 3.75
+   },
+   {
+    "name": "JM Kerr",
+    "figures": "1/23",
+    "overs": "4.0",
+    "economy": 5.75
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "New Zealand",
+   "type": "big_over",
+   "over": 17,
+   "detail": "Over 17 (Habiba Islam) went for 15 runs"
+  },
+  {
+   "innings": 1,
+   "team": "New Zealand",
+   "type": "big_over",
+   "over": 20,
+   "detail": "Over 20 (Disha Biswas) went for 18 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Bangladesh",
+   "type": "required_rate",
+   "over": 6,
+   "detail": "After 6 overs: 51 scored, needed 121 from 13 overs (RRR 9.31)"
+  },
+  {
+   "innings": 2,
+   "team": "Bangladesh",
+   "type": "required_rate",
+   "over": 10,
+   "detail": "After 10 overs: 73 scored, needed 99 from 9 overs (RRR 11.0)"
+  },
+  {
+   "innings": 2,
+   "team": "Bangladesh",
+   "type": "wicket_burst",
+   "over": 13,
+   "detail": "2 wickets fell in over 13 (bowled by BG Illing, 2 credited to BG Illing)"
+  },
+  {
+   "innings": 2,
+   "team": "Bangladesh",
+   "type": "required_rate",
+   "over": 15,
+   "detail": "After 15 overs: 84 scored, needed 88 from 4 overs (RRR 22.0)"
+  }
+ ],
+ "checks": []
+}

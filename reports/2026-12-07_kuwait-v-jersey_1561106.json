@@ -1,0 +1,1552 @@
+{
+ "match": {
+  "teams": [
+   "Kuwait",
+   "Jersey"
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+  "city": "Kirtipur",
+  "event": "ICC Cricket World Cup Qualifier Play-off",
+  "match_number": 7,
+  "match_type": "ODI",
+  "overs": 50,
+  "toss": {
+   "decision": "bat",
+   "winner": "Kuwait"
+  },
+  "player_of_match": [
+   "C Brennan"
+  ],
+  "result": "Jersey won by 4 wickets"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "Kuwait",
+   "batting_team": "Kuwait",
+   "bowling_team": "Jersey",
+   "super_over": false,
+   "total": 175,
+   "wickets": 7,
+   "overs": "50.0",
+   "run_rate": 3.5,
+   "target": null,
+   "extras": {
+    "wides": 11,
+    "legbyes": 3,
+    "byes": 1
+   },
+   "batting": [
+    {
+     "name": "R Sandaruwan",
+     "dismissal": "c PB Gouge b J Sumerauer",
+     "runs": 7,
+     "balls": 6,
+     "dots": 3,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 116.7
+    },
+    {
+     "name": "CV Anto",
+     "dismissal": "lbw b J Sumerauer",
+     "runs": 9,
+     "balls": 13,
+     "dots": 9,
+     "fours": 0,
+     "sixes": 1,
+     "strike_rate": 69.2
+    },
+    {
+     "name": "Meet Bhavsar",
+     "dismissal": "c JW Jenner b H Carlyon",
+     "runs": 8,
+     "balls": 22,
+     "dots": 20,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 36.4
+    },
+    {
+     "name": "MNM Aslam",
+     "dismissal": "c G Richardson b B Ward",
+     "runs": 64,
+     "balls": 110,
+     "dots": 60,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 58.2
+    },
+    {
+     "name": "Yasin Patel",
+     "dismissal": "b H Carlyon",
+     "runs": 0,
+     "balls": 8,
+     "dots": 8,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "Nimish Lathief",
+     "dismissal": "c JW Jenner b B Ward",
+     "runs": 26,
+     "balls": 83,
+     "dots": 60,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 31.3
+    },
+    {
+     "name": "Bilal Tahir",
+     "dismissal": "c PB Gouge b J Sumerauer",
+     "runs": 33,
+     "balls": 45,
+     "dots": 27,
+     "fours": 1,
+     "sixes": 2,
+     "strike_rate": 73.3
+    },
+    {
+     "name": "Shiraz Khan",
+     "dismissal": "not out",
+     "runs": 11,
+     "balls": 12,
+     "dots": 6,
+     "fours": 0,
+     "sixes": 1,
+     "strike_rate": 91.7
+    },
+    {
+     "name": "Ansal Nazar",
+     "dismissal": "not out",
+     "runs": 2,
+     "balls": 1,
+     "dots": 0,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 200.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "H Carlyon",
+     "overs": "10.0",
+     "maidens": 1,
+     "runs": 24,
+     "wickets": 2,
+     "economy": 2.4,
+     "dots": 41,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "J Sumerauer",
+     "overs": "10.0",
+     "maidens": 0,
+     "runs": 36,
+     "wickets": 3,
+     "economy": 3.6,
+     "dots": 40,
+     "wides": 3,
+     "noballs": 0
+    },
+    {
+     "name": "G Richardson",
+     "overs": "7.0",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 0,
+     "economy": 3.0,
+     "dots": 28,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "B Ward",
+     "overs": "7.0",
+     "maidens": 0,
+     "runs": 45,
+     "wickets": 2,
+     "economy": 6.43,
+     "dots": 19,
+     "wides": 4,
+     "noballs": 0
+    },
+    {
+     "name": "JAD Lawrenson",
+     "overs": "10.0",
+     "maidens": 1,
+     "runs": 20,
+     "wickets": 0,
+     "economy": 2.0,
+     "dots": 45,
+     "wides": 3,
+     "noballs": 0
+    },
+    {
+     "name": "CW Perchard",
+     "overs": "6.0",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 0,
+     "economy": 4.17,
+     "dots": 20,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-10",
+     "overs_bowled": "10.0",
+     "runs": 29,
+     "wickets": 3,
+     "run_rate": 2.9
+    },
+    {
+     "phase": "Middle",
+     "overs": "11-40",
+     "overs_bowled": "30.0",
+     "runs": 86,
+     "wickets": 2,
+     "run_rate": 2.87
+    },
+    {
+     "phase": "Death",
+     "overs": "41-50",
+     "overs_bowled": "10.0",
+     "runs": 60,
+     "wickets": 2,
+     "run_rate": 6.0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 7,
+     "player": "R Sandaruwan",
+     "over": "1.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 21,
+     "player": "CV Anto",
+     "over": "5.2",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 3,
+     "score": 28,
+     "player": "Meet Bhavsar",
+     "over": "8.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 34,
+     "player": "Yasin Patel",
+     "over": "12.2",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 5,
+     "score": 98,
+     "player": "Nimish Lathief",
+     "over": "35.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 142,
+     "player": "MNM Aslam",
+     "over": "46.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 173,
+     "player": "Bilal Tahir",
+     "over": "49.5",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 7,
+     "balls": 7,
+     "batters": [
+      "R Sandaruwan",
+      "CV Anto"
+     ],
+     "contributions": {
+      "R Sandaruwan": 7,
+      "CV Anto": 0
+     },
+     "ended_by": "R Sandaruwan (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 14,
+     "balls": 25,
+     "batters": [
+      "Meet Bhavsar",
+      "CV Anto"
+     ],
+     "contributions": {
+      "Meet Bhavsar": 4,
+      "CV Anto": 9
+     },
+     "ended_by": "CV Anto (lbw)"
+    },
+    {
+     "wicket": 3,
+     "runs": 7,
+     "balls": 20,
+     "batters": [
+      "MNM Aslam",
+      "Meet Bhavsar"
+     ],
+     "contributions": {
+      "MNM Aslam": 2,
+      "Meet Bhavsar": 4
+     },
+     "ended_by": "Meet Bhavsar (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 6,
+     "balls": 22,
+     "batters": [
+      "Yasin Patel",
+      "MNM Aslam"
+     ],
+     "contributions": {
+      "Yasin Patel": 0,
+      "MNM Aslam": 6
+     },
+     "ended_by": "Yasin Patel (bowled)"
+    },
+    {
+     "wicket": 5,
+     "runs": 64,
+     "balls": 140,
+     "batters": [
+      "Nimish Lathief",
+      "MNM Aslam"
+     ],
+     "contributions": {
+      "Nimish Lathief": 26,
+      "MNM Aslam": 32
+     },
+     "ended_by": "Nimish Lathief (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 44,
+     "balls": 65,
+     "batters": [
+      "Bilal Tahir",
+      "MNM Aslam"
+     ],
+     "contributions": {
+      "Bilal Tahir": 17,
+      "MNM Aslam": 24
+     },
+     "ended_by": "MNM Aslam (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 31,
+     "balls": 20,
+     "batters": [
+      "Shiraz Khan",
+      "Bilal Tahir"
+     ],
+     "contributions": {
+      "Shiraz Khan": 11,
+      "Bilal Tahir": 16
+     },
+     "ended_by": "Bilal Tahir (caught)"
+    },
+    {
+     "wicket": 8,
+     "runs": 2,
+     "balls": 1,
+     "batters": [
+      "Ansal Nazar",
+      "Shiraz Khan"
+     ],
+     "contributions": {
+      "Ansal Nazar": 2,
+      "Shiraz Khan": 0
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "H Carlyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "J Sumerauer",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "H Carlyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Sumerauer",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "H Carlyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "J Sumerauer",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "H Carlyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Sumerauer",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "H Carlyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Sumerauer",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "H Carlyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Richardson",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "H Carlyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Richardson",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "H Carlyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Richardson",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "B Ward",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Richardson",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "B Ward",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Richardson",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JAD Lawrenson",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Richardson",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JAD Lawrenson",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Sumerauer",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JAD Lawrenson",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Sumerauer",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JAD Lawrenson",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CW Perchard",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JAD Lawrenson",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CW Perchard",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JAD Lawrenson",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CW Perchard",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JAD Lawrenson",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "B Ward",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JAD Lawrenson",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "B Ward",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JAD Lawrenson",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "B Ward",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JAD Lawrenson",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CW Perchard",
+     "legal_balls": 6
+    },
+    {
+     "over": 41,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "H Carlyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 42,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CW Perchard",
+     "legal_balls": 6
+    },
+    {
+     "over": 43,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "H Carlyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 44,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Sumerauer",
+     "legal_balls": 6
+    },
+    {
+     "over": 45,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "B Ward",
+     "legal_balls": 6
+    },
+    {
+     "over": 46,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Sumerauer",
+     "legal_balls": 6
+    },
+    {
+     "over": 47,
+     "runs": 8,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "B Ward",
+     "legal_balls": 6
+    },
+    {
+     "over": 48,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CW Perchard",
+     "legal_balls": 6
+    },
+    {
+     "over": 49,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Richardson",
+     "legal_balls": 6
+    },
+    {
+     "over": 50,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "J Sumerauer",
+     "legal_balls": 6
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "Jersey",
+   "batting_team": "Jersey",
+   "bowling_team": "Kuwait",
+   "super_over": false,
+   "total": 178,
+   "wickets": 6,
+   "overs": "39.3",
+   "run_rate": 4.51,
+   "target": 176,
+   "extras": {
+    "legbyes": 2
+   },
+   "batting": [
+    {
+     "name": "PB Gouge",
+     "dismissal": "lbw b Yasin Patel",
+     "runs": 5,
+     "balls": 15,
+     "dots": 11,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 33.3
+    },
+    {
+     "name": "J Sumerauer",
+     "dismissal": "b Yasin Patel",
+     "runs": 21,
+     "balls": 18,
+     "dots": 8,
+     "fours": 1,
+     "sixes": 1,
+     "strike_rate": 116.7
+    },
+    {
+     "name": "JAD Lawrenson",
+     "dismissal": "lbw b Meet Bhavsar",
+     "runs": 16,
+     "balls": 33,
+     "dots": 21,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 48.5
+    },
+    {
+     "name": "ZM Tribe",
+     "dismissal": "b Meet Bhavsar",
+     "runs": 18,
+     "balls": 19,
+     "dots": 13,
+     "fours": 2,
+     "sixes": 1,
+     "strike_rate": 94.7
+    },
+    {
+     "name": "H Carlyon",
+     "dismissal": "not out",
+     "runs": 33,
+     "balls": 66,
+     "dots": 41,
+     "fours": 0,
+     "sixes": 1,
+     "strike_rate": 50.0
+    },
+    {
+     "name": "JW Jenner",
+     "dismissal": "lbw b MNM Aslam",
+     "runs": 4,
+     "balls": 8,
+     "dots": 6,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 50.0
+    },
+    {
+     "name": "C Brennan",
+     "dismissal": "c Yasin Patel b Meet Bhavsar",
+     "runs": 78,
+     "balls": 77,
+     "dots": 45,
+     "fours": 4,
+     "sixes": 6,
+     "strike_rate": 101.3
+    },
+    {
+     "name": "B Ward",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "dots": 0,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 100.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Yasin Patel",
+     "overs": "8.0",
+     "maidens": 1,
+     "runs": 34,
+     "wickets": 2,
+     "economy": 4.25,
+     "dots": 32,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Ansal Nazar",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 0,
+     "economy": 7.0,
+     "dots": 9,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Meet Bhavsar",
+     "overs": "9.3",
+     "maidens": 1,
+     "runs": 33,
+     "wickets": 3,
+     "economy": 3.47,
+     "dots": 36,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "MNM Aslam",
+     "overs": "7.0",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 1,
+     "economy": 3.86,
+     "dots": 28,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Nimish Lathief",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "economy": 2.25,
+     "dots": 15,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Abdullah Zaheer",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 0,
+     "economy": 6.5,
+     "dots": 7,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Mohamed Shafeeq",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 0,
+     "economy": 7.33,
+     "dots": 10,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Bilal Tahir",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "economy": 4.5,
+     "dots": 6,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Shiraz Khan",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 0,
+     "economy": 8.0,
+     "dots": 2,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-10",
+     "overs_bowled": "10.0",
+     "runs": 48,
+     "wickets": 2,
+     "run_rate": 4.8
+    },
+    {
+     "phase": "Middle",
+     "overs": "11-40",
+     "overs_bowled": "29.3",
+     "runs": 130,
+     "wickets": 4,
+     "run_rate": 4.41
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 22,
+     "player": "PB Gouge",
+     "over": "4.5",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 2,
+     "score": 29,
+     "player": "J Sumerauer",
+     "over": "6.1",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 3,
+     "score": 56,
+     "player": "ZM Tribe",
+     "over": "11.6",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 4,
+     "score": 65,
+     "player": "JAD Lawrenson",
+     "over": "15.2",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 5,
+     "score": 70,
+     "player": "JW Jenner",
+     "over": "18.1",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 6,
+     "score": 171,
+     "player": "C Brennan",
+     "over": "39.1",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 22,
+     "balls": 29,
+     "batters": [
+      "PB Gouge",
+      "J Sumerauer"
+     ],
+     "contributions": {
+      "PB Gouge": 5,
+      "J Sumerauer": 17
+     },
+     "ended_by": "PB Gouge (lbw)"
+    },
+    {
+     "wicket": 2,
+     "runs": 7,
+     "balls": 8,
+     "batters": [
+      "JAD Lawrenson",
+      "J Sumerauer"
+     ],
+     "contributions": {
+      "JAD Lawrenson": 3,
+      "J Sumerauer": 4
+     },
+     "ended_by": "J Sumerauer (bowled)"
+    },
+    {
+     "wicket": 3,
+     "runs": 27,
+     "balls": 35,
+     "batters": [
+      "ZM Tribe",
+      "JAD Lawrenson"
+     ],
+     "contributions": {
+      "ZM Tribe": 18,
+      "JAD Lawrenson": 9
+     },
+     "ended_by": "ZM Tribe (bowled)"
+    },
+    {
+     "wicket": 4,
+     "runs": 9,
+     "balls": 20,
+     "batters": [
+      "JAD Lawrenson",
+      "H Carlyon"
+     ],
+     "contributions": {
+      "JAD Lawrenson": 4,
+      "H Carlyon": 5
+     },
+     "ended_by": "JAD Lawrenson (lbw)"
+    },
+    {
+     "wicket": 5,
+     "runs": 5,
+     "balls": 17,
+     "batters": [
+      "JW Jenner",
+      "H Carlyon"
+     ],
+     "contributions": {
+      "JW Jenner": 4,
+      "H Carlyon": 1
+     },
+     "ended_by": "JW Jenner (lbw)"
+    },
+    {
+     "wicket": 6,
+     "runs": 101,
+     "balls": 126,
+     "batters": [
+      "C Brennan",
+      "H Carlyon"
+     ],
+     "contributions": {
+      "C Brennan": 78,
+      "H Carlyon": 21
+     },
+     "ended_by": "C Brennan (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 7,
+     "balls": 2,
+     "batters": [
+      "B Ward",
+      "H Carlyon"
+     ],
+     "contributions": {
+      "B Ward": 1,
+      "H Carlyon": 6
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Yasin Patel",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ansal Nazar",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Yasin Patel",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ansal Nazar",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Yasin Patel",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Meet Bhavsar",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 6,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Yasin Patel",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Meet Bhavsar",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Yasin Patel",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Meet Bhavsar",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Yasin Patel",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 6,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Meet Bhavsar",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MNM Aslam",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Meet Bhavsar",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MNM Aslam",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Meet Bhavsar",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MNM Aslam",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Meet Bhavsar",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "MNM Aslam",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Meet Bhavsar",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MNM Aslam",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Nimish Lathief",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MNM Aslam",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Nimish Lathief",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 14,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MNM Aslam",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Nimish Lathief",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Ansal Nazar",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Yasin Patel",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Abdullah Zaheer",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Yasin Patel",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Abdullah Zaheer",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Nimish Lathief",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohamed Shafeeq",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Bilal Tahir",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohamed Shafeeq",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Bilal Tahir",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 13,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mohamed Shafeeq",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Meet Bhavsar",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Shiraz Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Meet Bhavsar",
+     "legal_balls": 3
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "C Brennan",
+    "runs": 78,
+    "balls": 77,
+    "strike_rate": 101.3
+   },
+   {
+    "name": "MNM Aslam",
+    "runs": 64,
+    "balls": 110,
+    "strike_rate": 58.2
+   },
+   {
+    "name": "Bilal Tahir",
+    "runs": 33,
+    "balls": 45,
+    "strike_rate": 73.3
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "Meet Bhavsar",
+    "figures": "3/33",
+    "overs": "9.3",
+    "economy": 3.47
+   },
+   {
+    "name": "J Sumerauer",
+    "figures": "3/36",
+    "overs": "10.0",
+    "economy": 3.6
+   },
+   {
+    "name": "H Carlyon",
+    "figures": "2/24",
+    "overs": "10.0",
+    "economy": 2.4
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 2,
+   "team": "Jersey",
+   "type": "required_rate",
+   "over": 6,
+   "detail": "After 6 overs: 29 scored, needed 147 from 44 overs (RRR 3.34)"
+  },
+  {
+   "innings": 2,
+   "team": "Jersey",
+   "type": "required_rate",
+   "over": 10,
+   "detail": "After 10 overs: 48 scored, needed 128 from 40 overs (RRR 3.2)"
+  },
+  {
+   "innings": 2,
+   "team": "Jersey",
+   "type": "required_rate",
+   "over": 15,
+   "detail": "After 15 overs: 65 scored, needed 111 from 35 overs (RRR 3.17)"
+  },
+  {
+   "innings": 2,
+   "team": "Jersey",
+   "type": "required_rate",
+   "over": 40,
+   "detail": "After 40 overs: 178 scored, needed -2 from 10 overs (RRR -0.2)"
+  }
+ ],
+ "checks": []
+}

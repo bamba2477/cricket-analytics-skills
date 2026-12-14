@@ -1,0 +1,2675 @@
+{
+ "match": {
+  "teams": [
+   "Auckland Aces",
+   "Wellington Firebirds"
+  ],
+  "dates": [
+   "2026-12-07",
+   "2026-12-08",
+   "2026-12-09"
+  ],
+  "venue": "Bay Oval, Mount Maunganui",
+  "city": "Mount Maunganui",
+  "event": "Plunket Shield",
+  "match_number": 7,
+  "match_type": "MDM",
+  "overs": null,
+  "toss": {
+   "decision": "field",
+   "winner": "Wellington Firebirds"
+  },
+  "player_of_match": [],
+  "result": "Auckland Aces won by 2 runs"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "Auckland Aces",
+   "batting_team": "Auckland Aces",
+   "bowling_team": "Wellington Firebirds",
+   "super_over": false,
+   "total": 297,
+   "wickets": 10,
+   "overs": "80.3",
+   "run_rate": 3.69,
+   "target": null,
+   "extras": {
+    "legbyes": 8,
+    "noballs": 13,
+    "byes": 30,
+    "wides": 1
+   },
+   "batting": [
+    {
+     "name": "SM Solia",
+     "dismissal": "c NA Greenwood b RD Tsourgas",
+     "runs": 39,
+     "balls": 113,
+     "dots": 84,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 34.5
+    },
+    {
+     "name": "DN Phillips",
+     "dismissal": "c CR McLachlan b RD Tsourgas",
+     "runs": 26,
+     "balls": 32,
+     "dots": 22,
+     "fours": 5,
+     "sixes": 0,
+     "strike_rate": 81.2
+    },
+    {
+     "name": "LD Watson",
+     "dismissal": "c NA Greenwood b MA Abbas",
+     "runs": 5,
+     "balls": 10,
+     "dots": 8,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 50.0
+    },
+    {
+     "name": "MP O'Dowd",
+     "dismissal": "c CR McLachlan b MA Abbas",
+     "runs": 26,
+     "balls": 60,
+     "dots": 43,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 43.3
+    },
+    {
+     "name": "LN Stackpole",
+     "dismissal": "c RD Tsourgas b OT Jackson",
+     "runs": 20,
+     "balls": 26,
+     "dots": 15,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 76.9
+    },
+    {
+     "name": "CD Fletcher",
+     "dismissal": "c OT Jackson b A Paranjpe",
+     "runs": 11,
+     "balls": 29,
+     "dots": 24,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 37.9
+    },
+    {
+     "name": "SB Keene",
+     "dismissal": "not out",
+     "runs": 80,
+     "balls": 123,
+     "dots": 89,
+     "fours": 13,
+     "sixes": 0,
+     "strike_rate": 65.0
+    },
+    {
+     "name": "RD Harrison",
+     "dismissal": "c TB Robinson b A Paranjpe",
+     "runs": 4,
+     "balls": 14,
+     "dots": 11,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 28.6
+    },
+    {
+     "name": "S Dixit",
+     "dismissal": "c NA Greenwood b RD Tsourgas",
+     "runs": 16,
+     "balls": 28,
+     "dots": 21,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 57.1
+    },
+    {
+     "name": "J Sandhu",
+     "dismissal": "c CR McLachlan b LR Dudding",
+     "runs": 12,
+     "balls": 23,
+     "dots": 19,
+     "fours": 1,
+     "sixes": 1,
+     "strike_rate": 52.2
+    },
+    {
+     "name": "Samrath Singh",
+     "dismissal": "c CR McLachlan b A Paranjpe",
+     "runs": 6,
+     "balls": 38,
+     "dots": 36,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 15.8
+    }
+   ],
+   "bowling": [
+    {
+     "name": "LR Dudding",
+     "overs": "20.0",
+     "maidens": 7,
+     "runs": 40,
+     "wickets": 1,
+     "economy": 2.0,
+     "dots": 102,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "A Paranjpe",
+     "overs": "19.3",
+     "maidens": 1,
+     "runs": 68,
+     "wickets": 3,
+     "economy": 3.49,
+     "dots": 88,
+     "wides": 0,
+     "noballs": 7
+    },
+    {
+     "name": "RD Tsourgas",
+     "overs": "20.0",
+     "maidens": 0,
+     "runs": 84,
+     "wickets": 3,
+     "economy": 4.2,
+     "dots": 80,
+     "wides": 1,
+     "noballs": 1
+    },
+    {
+     "name": "MA Abbas",
+     "overs": "9.0",
+     "maidens": 1,
+     "runs": 23,
+     "wickets": 2,
+     "economy": 2.56,
+     "dots": 40,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "OT Jackson",
+     "overs": "6.0",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 1,
+     "economy": 5.33,
+     "dots": 25,
+     "wides": 0,
+     "noballs": 5
+    },
+    {
+     "name": "JM Tashkoff",
+     "overs": "6.0",
+     "maidens": 2,
+     "runs": 12,
+     "wickets": 0,
+     "economy": 2.0,
+     "dots": 28,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 54,
+     "player": "DN Phillips",
+     "over": "13.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 65,
+     "player": "LD Watson",
+     "over": "16.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 114,
+     "player": "SM Solia",
+     "over": "33.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 131,
+     "player": "MP O'Dowd",
+     "over": "36.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 159,
+     "player": "LN Stackpole",
+     "over": "43.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 163,
+     "player": "CD Fletcher",
+     "over": "44.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 177,
+     "player": "RD Harrison",
+     "over": "48.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 8,
+     "score": 229,
+     "player": "S Dixit",
+     "over": "58.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 9,
+     "score": 254,
+     "player": "J Sandhu",
+     "over": "63.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 10,
+     "score": 297,
+     "player": "Samrath Singh",
+     "over": "80.3",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 54,
+     "balls": 80,
+     "batters": [
+      "SM Solia",
+      "DN Phillips"
+     ],
+     "contributions": {
+      "SM Solia": 19,
+      "DN Phillips": 26
+     },
+     "ended_by": "DN Phillips (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 11,
+     "balls": 21,
+     "batters": [
+      "LD Watson",
+      "SM Solia"
+     ],
+     "contributions": {
+      "LD Watson": 5,
+      "SM Solia": 6
+     },
+     "ended_by": "LD Watson (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 49,
+     "balls": 98,
+     "batters": [
+      "MP O'Dowd",
+      "SM Solia"
+     ],
+     "contributions": {
+      "MP O'Dowd": 19,
+      "SM Solia": 14
+     },
+     "ended_by": "SM Solia (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 17,
+     "balls": 18,
+     "batters": [
+      "LN Stackpole",
+      "MP O'Dowd"
+     ],
+     "contributions": {
+      "LN Stackpole": 9,
+      "MP O'Dowd": 7
+     },
+     "ended_by": "MP O'Dowd (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 28,
+     "balls": 42,
+     "batters": [
+      "CD Fletcher",
+      "LN Stackpole"
+     ],
+     "contributions": {
+      "CD Fletcher": 11,
+      "LN Stackpole": 11
+     },
+     "ended_by": "LN Stackpole (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 4,
+     "balls": 7,
+     "batters": [
+      "SB Keene",
+      "CD Fletcher"
+     ],
+     "contributions": {
+      "SB Keene": 4,
+      "CD Fletcher": 0
+     },
+     "ended_by": "CD Fletcher (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 14,
+     "balls": 24,
+     "batters": [
+      "RD Harrison",
+      "SB Keene"
+     ],
+     "contributions": {
+      "RD Harrison": 4,
+      "SB Keene": 2
+     },
+     "ended_by": "RD Harrison (caught)"
+    },
+    {
+     "wicket": 8,
+     "runs": 52,
+     "balls": 59,
+     "batters": [
+      "S Dixit",
+      "SB Keene"
+     ],
+     "contributions": {
+      "S Dixit": 16,
+      "SB Keene": 33
+     },
+     "ended_by": "S Dixit (caught)"
+    },
+    {
+     "wicket": 9,
+     "runs": 25,
+     "balls": 33,
+     "batters": [
+      "J Sandhu",
+      "SB Keene"
+     ],
+     "contributions": {
+      "J Sandhu": 12,
+      "SB Keene": 7
+     },
+     "ended_by": "J Sandhu (caught)"
+    },
+    {
+     "wicket": 10,
+     "runs": 43,
+     "balls": 101,
+     "batters": [
+      "Samrath Singh",
+      "SB Keene"
+     ],
+     "contributions": {
+      "Samrath Singh": 6,
+      "SB Keene": 34
+     },
+     "ended_by": "Samrath Singh (caught)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Dudding",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Paranjpe",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Dudding",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Paranjpe",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Dudding",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Paranjpe",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Dudding",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 17,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Paranjpe",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Dudding",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Tsourgas",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Dudding",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Tsourgas",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MA Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "RD Tsourgas",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MA Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Tsourgas",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "MA Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Tsourgas",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MA Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Paranjpe",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MA Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Paranjpe",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Dudding",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Paranjpe",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Dudding",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Paranjpe",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Dudding",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Paranjpe",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Dudding",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Tsourgas",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "OT Jackson",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Tsourgas",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "OT Jackson",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "RD Tsourgas",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MA Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Tsourgas",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 8,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "MA Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Tsourgas",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MA Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "OT Jackson",
+     "legal_balls": 6
+    },
+    {
+     "over": 41,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "MA Abbas",
+     "legal_balls": 6
+    },
+    {
+     "over": 42,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "OT Jackson",
+     "legal_balls": 6
+    },
+    {
+     "over": 43,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Paranjpe",
+     "legal_balls": 6
+    },
+    {
+     "over": 44,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "OT Jackson",
+     "legal_balls": 6
+    },
+    {
+     "over": 45,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "A Paranjpe",
+     "legal_balls": 6
+    },
+    {
+     "over": 46,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JM Tashkoff",
+     "legal_balls": 6
+    },
+    {
+     "over": 47,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Paranjpe",
+     "legal_balls": 6
+    },
+    {
+     "over": 48,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JM Tashkoff",
+     "legal_balls": 6
+    },
+    {
+     "over": 49,
+     "runs": 8,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "A Paranjpe",
+     "legal_balls": 6
+    },
+    {
+     "over": 50,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JM Tashkoff",
+     "legal_balls": 6
+    },
+    {
+     "over": 51,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Paranjpe",
+     "legal_balls": 6
+    },
+    {
+     "over": 52,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Dudding",
+     "legal_balls": 6
+    },
+    {
+     "over": 53,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Tsourgas",
+     "legal_balls": 6
+    },
+    {
+     "over": 54,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Dudding",
+     "legal_balls": 6
+    },
+    {
+     "over": 55,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Tsourgas",
+     "legal_balls": 6
+    },
+    {
+     "over": 56,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Dudding",
+     "legal_balls": 6
+    },
+    {
+     "over": 57,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Tsourgas",
+     "legal_balls": 6
+    },
+    {
+     "over": 58,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Dudding",
+     "legal_balls": 6
+    },
+    {
+     "over": 59,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "RD Tsourgas",
+     "legal_balls": 6
+    },
+    {
+     "over": 60,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Dudding",
+     "legal_balls": 6
+    },
+    {
+     "over": 61,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Tsourgas",
+     "legal_balls": 6
+    },
+    {
+     "over": 62,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Dudding",
+     "legal_balls": 6
+    },
+    {
+     "over": 63,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Tsourgas",
+     "legal_balls": 6
+    },
+    {
+     "over": 64,
+     "runs": 6,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "LR Dudding",
+     "legal_balls": 6
+    },
+    {
+     "over": 65,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Paranjpe",
+     "legal_balls": 6
+    },
+    {
+     "over": 66,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Dudding",
+     "legal_balls": 6
+    },
+    {
+     "over": 67,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Paranjpe",
+     "legal_balls": 6
+    },
+    {
+     "over": 68,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Dudding",
+     "legal_balls": 6
+    },
+    {
+     "over": 69,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Paranjpe",
+     "legal_balls": 6
+    },
+    {
+     "over": 70,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "LR Dudding",
+     "legal_balls": 6
+    },
+    {
+     "over": 71,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Paranjpe",
+     "legal_balls": 6
+    },
+    {
+     "over": 72,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Tsourgas",
+     "legal_balls": 6
+    },
+    {
+     "over": 73,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "A Paranjpe",
+     "legal_balls": 6
+    },
+    {
+     "over": 74,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Tsourgas",
+     "legal_balls": 6
+    },
+    {
+     "over": 75,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JM Tashkoff",
+     "legal_balls": 6
+    },
+    {
+     "over": 76,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Tsourgas",
+     "legal_balls": 6
+    },
+    {
+     "over": 77,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JM Tashkoff",
+     "legal_balls": 6
+    },
+    {
+     "over": 78,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Tsourgas",
+     "legal_balls": 6
+    },
+    {
+     "over": 79,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JM Tashkoff",
+     "legal_balls": 6
+    },
+    {
+     "over": 80,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "OT Jackson",
+     "legal_balls": 6
+    },
+    {
+     "over": 81,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "A Paranjpe",
+     "legal_balls": 3
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "Wellington Firebirds",
+   "batting_team": "Wellington Firebirds",
+   "bowling_team": "Auckland Aces",
+   "super_over": false,
+   "total": 98,
+   "wickets": 10,
+   "overs": "28.2",
+   "run_rate": 3.46,
+   "target": null,
+   "extras": {
+    "legbyes": 9,
+    "noballs": 3,
+    "byes": 4
+   },
+   "batting": [
+    {
+     "name": "JM Tashkoff",
+     "dismissal": "c CD Fletcher b SB Keene",
+     "runs": 0,
+     "balls": 6,
+     "dots": 6,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "NA Greenwood",
+     "dismissal": "c SM Solia b J Sandhu",
+     "runs": 9,
+     "balls": 20,
+     "dots": 17,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 45.0
+    },
+    {
+     "name": "GR Severin",
+     "dismissal": "lbw b SB Keene",
+     "runs": 5,
+     "balls": 16,
+     "dots": 14,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 31.2
+    },
+    {
+     "name": "TB Robinson",
+     "dismissal": "c LD Watson b J Sandhu",
+     "runs": 1,
+     "balls": 6,
+     "dots": 5,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 16.7
+    },
+    {
+     "name": "MA Abbas",
+     "dismissal": "c LN Stackpole b J Sandhu",
+     "runs": 5,
+     "balls": 15,
+     "dots": 13,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 33.3
+    },
+    {
+     "name": "SM Mycock",
+     "dismissal": "b J Sandhu",
+     "runs": 17,
+     "balls": 14,
+     "dots": 7,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 121.4
+    },
+    {
+     "name": "CR McLachlan",
+     "dismissal": "lbw b SB Keene",
+     "runs": 21,
+     "balls": 40,
+     "dots": 30,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 52.5
+    },
+    {
+     "name": "OT Jackson",
+     "dismissal": "c CD Fletcher b Samrath Singh",
+     "runs": 17,
+     "balls": 29,
+     "dots": 20,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 58.6
+    },
+    {
+     "name": "A Paranjpe",
+     "dismissal": "not out",
+     "runs": 7,
+     "balls": 18,
+     "dots": 14,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 38.9
+    },
+    {
+     "name": "LR Dudding",
+     "dismissal": "c LD Watson b Samrath Singh",
+     "runs": 0,
+     "balls": 6,
+     "dots": 6,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "RD Tsourgas",
+     "dismissal": "run out (LN Stackpole)",
+     "runs": 0,
+     "balls": 3,
+     "dots": 3,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "SB Keene",
+     "overs": "10.0",
+     "maidens": 4,
+     "runs": 21,
+     "wickets": 3,
+     "economy": 2.1,
+     "dots": 49,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "J Sandhu",
+     "overs": "8.0",
+     "maidens": 1,
+     "runs": 38,
+     "wickets": 4,
+     "economy": 4.75,
+     "dots": 34,
+     "wides": 0,
+     "noballs": 1
+    },
+    {
+     "name": "RD Harrison",
+     "overs": "4.0",
+     "maidens": 2,
+     "runs": 12,
+     "wickets": 0,
+     "economy": 3.0,
+     "dots": 19,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Samrath Singh",
+     "overs": "6.0",
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 2,
+     "economy": 2.33,
+     "dots": 29,
+     "wides": 0,
+     "noballs": 2
+    },
+    {
+     "name": "S Dixit",
+     "overs": "0.2",
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 0,
+     "economy": 0.0,
+     "dots": 2,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 0,
+     "player": "JM Tashkoff",
+     "over": "0.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 10,
+     "player": "NA Greenwood",
+     "over": "5.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 14,
+     "player": "GR Severin",
+     "over": "6.6",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 4,
+     "score": 20,
+     "player": "TB Robinson",
+     "over": "9.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 31,
+     "player": "MA Abbas",
+     "over": "11.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 48,
+     "player": "SM Mycock",
+     "over": "15.2",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 7,
+     "score": 75,
+     "player": "OT Jackson",
+     "over": "23.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 8,
+     "score": 92,
+     "player": "CR McLachlan",
+     "over": "26.3",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 9,
+     "score": 93,
+     "player": "LR Dudding",
+     "over": "27.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 10,
+     "score": 98,
+     "player": "RD Tsourgas",
+     "over": "28.2",
+     "kind": "run out"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 0,
+     "balls": 6,
+     "batters": [
+      "JM Tashkoff",
+      "NA Greenwood"
+     ],
+     "contributions": {
+      "JM Tashkoff": 0,
+      "NA Greenwood": 0
+     },
+     "ended_by": "JM Tashkoff (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 10,
+     "balls": 30,
+     "batters": [
+      "NA Greenwood",
+      "GR Severin"
+     ],
+     "contributions": {
+      "NA Greenwood": 9,
+      "GR Severin": 1
+     },
+     "ended_by": "NA Greenwood (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 4,
+     "balls": 6,
+     "batters": [
+      "GR Severin",
+      "TB Robinson"
+     ],
+     "contributions": {
+      "GR Severin": 4,
+      "TB Robinson": 0
+     },
+     "ended_by": "GR Severin (lbw)"
+    },
+    {
+     "wicket": 4,
+     "runs": 6,
+     "balls": 14,
+     "batters": [
+      "TB Robinson",
+      "MA Abbas"
+     ],
+     "contributions": {
+      "TB Robinson": 1,
+      "MA Abbas": 1
+     },
+     "ended_by": "TB Robinson (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 11,
+     "balls": 13,
+     "batters": [
+      "SM Mycock",
+      "MA Abbas"
+     ],
+     "contributions": {
+      "SM Mycock": 7,
+      "MA Abbas": 4
+     },
+     "ended_by": "MA Abbas (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 17,
+     "balls": 23,
+     "batters": [
+      "CR McLachlan",
+      "SM Mycock"
+     ],
+     "contributions": {
+      "CR McLachlan": 7,
+      "SM Mycock": 10
+     },
+     "ended_by": "SM Mycock (bowled)"
+    },
+    {
+     "wicket": 7,
+     "runs": 27,
+     "balls": 48,
+     "batters": [
+      "OT Jackson",
+      "CR McLachlan"
+     ],
+     "contributions": {
+      "OT Jackson": 17,
+      "CR McLachlan": 8
+     },
+     "ended_by": "OT Jackson (caught)"
+    },
+    {
+     "wicket": 8,
+     "runs": 17,
+     "balls": 19,
+     "batters": [
+      "A Paranjpe",
+      "CR McLachlan"
+     ],
+     "contributions": {
+      "A Paranjpe": 6,
+      "CR McLachlan": 6
+     },
+     "ended_by": "CR McLachlan (lbw)"
+    },
+    {
+     "wicket": 9,
+     "runs": 1,
+     "balls": 7,
+     "batters": [
+      "LR Dudding",
+      "A Paranjpe"
+     ],
+     "contributions": {
+      "LR Dudding": 0,
+      "A Paranjpe": 1
+     },
+     "ended_by": "LR Dudding (caught)"
+    },
+    {
+     "wicket": 10,
+     "runs": 5,
+     "balls": 4,
+     "batters": [
+      "RD Tsourgas",
+      "A Paranjpe"
+     ],
+     "contributions": {
+      "RD Tsourgas": 0,
+      "A Paranjpe": 0
+     },
+     "ended_by": "RD Tsourgas (run out)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "SB Keene",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Sandhu",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SB Keene",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Sandhu",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SB Keene",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "J Sandhu",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "SB Keene",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Sandhu",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SB Keene",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "J Sandhu",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SB Keene",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 8,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "J Sandhu",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SB Keene",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Sandhu",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 13,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "J Sandhu",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SB Keene",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SB Keene",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "SB Keene",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 6,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 0,
+     "bowler": "S Dixit",
+     "legal_balls": 2
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "team": "Wellington Firebirds",
+   "batting_team": "Wellington Firebirds",
+   "bowling_team": "Auckland Aces",
+   "super_over": false,
+   "total": 197,
+   "wickets": 10,
+   "overs": "57.4",
+   "run_rate": 3.42,
+   "target": null,
+   "extras": {
+    "noballs": 5,
+    "legbyes": 1
+   },
+   "batting": [
+    {
+     "name": "JM Tashkoff",
+     "dismissal": "lbw b RD Harrison",
+     "runs": 26,
+     "balls": 23,
+     "dots": 13,
+     "fours": 5,
+     "sixes": 0,
+     "strike_rate": 113.0
+    },
+    {
+     "name": "NA Greenwood",
+     "dismissal": "c DN Phillips b Samrath Singh",
+     "runs": 21,
+     "balls": 39,
+     "dots": 28,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 53.8
+    },
+    {
+     "name": "GR Severin",
+     "dismissal": "lbw b RD Harrison",
+     "runs": 5,
+     "balls": 5,
+     "dots": 3,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "TB Robinson",
+     "dismissal": "lbw b S Dixit",
+     "runs": 37,
+     "balls": 38,
+     "dots": 23,
+     "fours": 7,
+     "sixes": 0,
+     "strike_rate": 97.4
+    },
+    {
+     "name": "MA Abbas",
+     "dismissal": "c DN Phillips b RD Harrison",
+     "runs": 51,
+     "balls": 108,
+     "dots": 80,
+     "fours": 5,
+     "sixes": 0,
+     "strike_rate": 47.2
+    },
+    {
+     "name": "SM Mycock",
+     "dismissal": "c CD Fletcher b Samrath Singh",
+     "runs": 12,
+     "balls": 23,
+     "dots": 18,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 52.2
+    },
+    {
+     "name": "CR McLachlan",
+     "dismissal": "c SM Solia b RD Harrison",
+     "runs": 13,
+     "balls": 52,
+     "dots": 40,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 25.0
+    },
+    {
+     "name": "OT Jackson",
+     "dismissal": "c CD Fletcher b J Sandhu",
+     "runs": 5,
+     "balls": 15,
+     "dots": 13,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 33.3
+    },
+    {
+     "name": "A Paranjpe",
+     "dismissal": "c Samrath Singh b SB Keene",
+     "runs": 15,
+     "balls": 24,
+     "dots": 17,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 62.5
+    },
+    {
+     "name": "LR Dudding",
+     "dismissal": "c SM Solia b Samrath Singh",
+     "runs": 6,
+     "balls": 23,
+     "dots": 20,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 26.1
+    },
+    {
+     "name": "RD Tsourgas",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 1,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "SB Keene",
+     "overs": "11.0",
+     "maidens": 2,
+     "runs": 24,
+     "wickets": 1,
+     "economy": 2.18,
+     "dots": 53,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "J Sandhu",
+     "overs": "10.0",
+     "maidens": 1,
+     "runs": 46,
+     "wickets": 1,
+     "economy": 4.6,
+     "dots": 40,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "RD Harrison",
+     "overs": "13.0",
+     "maidens": 2,
+     "runs": 41,
+     "wickets": 4,
+     "economy": 3.15,
+     "dots": 54,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Samrath Singh",
+     "overs": "13.4",
+     "maidens": 3,
+     "runs": 51,
+     "wickets": 3,
+     "economy": 3.73,
+     "dots": 62,
+     "wides": 0,
+     "noballs": 5
+    },
+    {
+     "name": "SM Solia",
+     "overs": "4.0",
+     "maidens": 1,
+     "runs": 13,
+     "wickets": 0,
+     "economy": 3.25,
+     "dots": 19,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "S Dixit",
+     "overs": "6.0",
+     "maidens": 1,
+     "runs": 21,
+     "wickets": 1,
+     "economy": 3.5,
+     "dots": 26,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 47,
+     "player": "JM Tashkoff",
+     "over": "8.3",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 2,
+     "score": 53,
+     "player": "GR Severin",
+     "over": "10.3",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 3,
+     "score": 62,
+     "player": "NA Greenwood",
+     "over": "11.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 102,
+     "player": "TB Robinson",
+     "over": "23.3",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 5,
+     "score": 121,
+     "player": "SM Mycock",
+     "over": "29.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 168,
+     "player": "MA Abbas",
+     "over": "46.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 171,
+     "player": "CR McLachlan",
+     "over": "48.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 8,
+     "score": 179,
+     "player": "OT Jackson",
+     "over": "51.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 9,
+     "score": 193,
+     "player": "A Paranjpe",
+     "over": "56.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 10,
+     "score": 197,
+     "player": "LR Dudding",
+     "over": "57.4",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 47,
+     "balls": 51,
+     "batters": [
+      "JM Tashkoff",
+      "NA Greenwood"
+     ],
+     "contributions": {
+      "JM Tashkoff": 26,
+      "NA Greenwood": 20
+     },
+     "ended_by": "JM Tashkoff (lbw)"
+    },
+    {
+     "wicket": 2,
+     "runs": 6,
+     "balls": 12,
+     "batters": [
+      "GR Severin",
+      "NA Greenwood"
+     ],
+     "contributions": {
+      "GR Severin": 5,
+      "NA Greenwood": 1
+     },
+     "ended_by": "GR Severin (lbw)"
+    },
+    {
+     "wicket": 3,
+     "runs": 9,
+     "balls": 8,
+     "batters": [
+      "TB Robinson",
+      "NA Greenwood"
+     ],
+     "contributions": {
+      "TB Robinson": 8,
+      "NA Greenwood": 0
+     },
+     "ended_by": "NA Greenwood (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 40,
+     "balls": 70,
+     "batters": [
+      "MA Abbas",
+      "TB Robinson"
+     ],
+     "contributions": {
+      "MA Abbas": 10,
+      "TB Robinson": 29
+     },
+     "ended_by": "TB Robinson (lbw)"
+    },
+    {
+     "wicket": 5,
+     "runs": 19,
+     "balls": 38,
+     "batters": [
+      "SM Mycock",
+      "MA Abbas"
+     ],
+     "contributions": {
+      "SM Mycock": 12,
+      "MA Abbas": 6
+     },
+     "ended_by": "SM Mycock (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 47,
+     "balls": 98,
+     "batters": [
+      "CR McLachlan",
+      "MA Abbas"
+     ],
+     "contributions": {
+      "CR McLachlan": 11,
+      "MA Abbas": 35
+     },
+     "ended_by": "MA Abbas (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 3,
+     "balls": 13,
+     "batters": [
+      "OT Jackson",
+      "CR McLachlan"
+     ],
+     "contributions": {
+      "OT Jackson": 1,
+      "CR McLachlan": 2
+     },
+     "ended_by": "CR McLachlan (caught)"
+    },
+    {
+     "wicket": 8,
+     "runs": 8,
+     "balls": 18,
+     "batters": [
+      "A Paranjpe",
+      "OT Jackson"
+     ],
+     "contributions": {
+      "A Paranjpe": 4,
+      "OT Jackson": 4
+     },
+     "ended_by": "OT Jackson (caught)"
+    },
+    {
+     "wicket": 9,
+     "runs": 14,
+     "balls": 33,
+     "batters": [
+      "LR Dudding",
+      "A Paranjpe"
+     ],
+     "contributions": {
+      "LR Dudding": 2,
+      "A Paranjpe": 11
+     },
+     "ended_by": "A Paranjpe (caught)"
+    },
+    {
+     "wicket": 10,
+     "runs": 4,
+     "balls": 5,
+     "batters": [
+      "RD Tsourgas",
+      "LR Dudding"
+     ],
+     "contributions": {
+      "RD Tsourgas": 0,
+      "LR Dudding": 4
+     },
+     "ended_by": "LR Dudding (caught)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SB Keene",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Sandhu",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SB Keene",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Sandhu",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SB Keene",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Sandhu",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 3,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 9,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SM Solia",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Sandhu",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SM Solia",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Sandhu",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SM Solia",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Dixit",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SM Solia",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Dixit",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SB Keene",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 6,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "S Dixit",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SB Keene",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Dixit",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SB Keene",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Dixit",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 8,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "S Dixit",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SB Keene",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SB Keene",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 41,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SB Keene",
+     "legal_balls": 6
+    },
+    {
+     "over": 42,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 43,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 44,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Sandhu",
+     "legal_balls": 6
+    },
+    {
+     "over": 45,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 46,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Sandhu",
+     "legal_balls": 6
+    },
+    {
+     "over": 47,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 48,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Sandhu",
+     "legal_balls": 6
+    },
+    {
+     "over": 49,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 50,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Sandhu",
+     "legal_balls": 6
+    },
+    {
+     "over": 51,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 52,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "J Sandhu",
+     "legal_balls": 6
+    },
+    {
+     "over": 53,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "RD Harrison",
+     "legal_balls": 6
+    },
+    {
+     "over": 54,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 55,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "SB Keene",
+     "legal_balls": 6
+    },
+    {
+     "over": 56,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Samrath Singh",
+     "legal_balls": 6
+    },
+    {
+     "over": 57,
+     "runs": 1,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "SB Keene",
+     "legal_balls": 6
+    },
+    {
+     "over": 58,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Samrath Singh",
+     "legal_balls": 4
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "SB Keene",
+    "runs": 80,
+    "balls": 123,
+    "strike_rate": 65.0
+   },
+   {
+    "name": "MA Abbas",
+    "runs": 51,
+    "balls": 108,
+    "strike_rate": 47.2
+   },
+   {
+    "name": "SM Solia",
+    "runs": 39,
+    "balls": 113,
+    "strike_rate": 34.5
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "J Sandhu",
+    "figures": "4/38",
+    "overs": "8.0",
+    "economy": 4.75
+   },
+   {
+    "name": "RD Harrison",
+    "figures": "4/41",
+    "overs": "13.0",
+    "economy": 3.15
+   },
+   {
+    "name": "SB Keene",
+    "figures": "3/21",
+    "overs": "10.0",
+    "economy": 2.1
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "Auckland Aces",
+   "type": "big_over",
+   "over": 8,
+   "detail": "Over 8 (A Paranjpe) went for 17 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Wellington Firebirds",
+   "type": "big_over",
+   "over": 16,
+   "detail": "Over 16 (J Sandhu) went for 13 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Wellington Firebirds",
+   "type": "collapse",
+   "over": 27,
+   "detail": "3 wickets fell between overs 27 and 29"
+  },
+  {
+   "innings": 3,
+   "team": "Wellington Firebirds",
+   "type": "big_over",
+   "over": 37,
+   "detail": "Over 37 (SB Keene) went for 12 runs"
+  }
+ ],
+ "checks": []
+}

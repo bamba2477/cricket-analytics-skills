@@ -1,0 +1,573 @@
+{
+ "match": {
+  "teams": [
+   "Maldives",
+   "Bahrain"
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "venue": "Gelephu International Cricket Ground",
+  "city": "Gelephu",
+  "event": "Gelephu Men's T20I Series",
+  "match_number": 5,
+  "match_type": "T20",
+  "overs": 20,
+  "toss": {
+   "decision": "bat",
+   "winner": "Maldives"
+  },
+  "player_of_match": [
+   "Asif Ali"
+  ],
+  "result": "Bahrain won by 10 wickets"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "Maldives",
+   "batting_team": "Maldives",
+   "bowling_team": "Bahrain",
+   "super_over": false,
+   "total": 44,
+   "wickets": 5,
+   "overs": "9.0",
+   "run_rate": 4.89,
+   "target": null,
+   "extras": {
+    "wides": 2,
+    "legbyes": 2
+   },
+   "batting": [
+    {
+     "name": "O Theekshana",
+     "dismissal": "c Abdul Majid b Asif Javed",
+     "runs": 7,
+     "balls": 11,
+     "dots": 5,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 63.6
+    },
+    {
+     "name": "Umar Adam",
+     "dismissal": "c Asif Ali b Imran Anwar",
+     "runs": 8,
+     "balls": 8,
+     "dots": 5,
+     "fours": 0,
+     "sixes": 1,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "S Dinesh",
+     "dismissal": "c Shujaat Rasool b Imran Anwar",
+     "runs": 0,
+     "balls": 2,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "Shaof Hassan",
+     "dismissal": "c Imran Khan b Asif Javed",
+     "runs": 8,
+     "balls": 14,
+     "dots": 10,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 57.1
+    },
+    {
+     "name": "Ibrahim Rizan",
+     "dismissal": "not out",
+     "runs": 8,
+     "balls": 12,
+     "dots": 9,
+     "fours": 0,
+     "sixes": 1,
+     "strike_rate": 66.7
+    },
+    {
+     "name": "P Gunathilake",
+     "dismissal": "run out (P Kurup, Ahmer Bin Nisar)",
+     "runs": 1,
+     "balls": 2,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 50.0
+    },
+    {
+     "name": "Nifraz Nazme",
+     "dismissal": "not out",
+     "runs": 8,
+     "balls": 5,
+     "dots": 1,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 160.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Imran Anwar",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 2,
+     "economy": 5.5,
+     "dots": 8,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "Imran Khan",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 5,
+     "wickets": 0,
+     "economy": 2.5,
+     "dots": 8,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Abdul Majid",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "economy": 4.5,
+     "dots": 7,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Asif Javed",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 10,
+     "wickets": 2,
+     "economy": 5.0,
+     "dots": 6,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Asif Shaikh",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 0,
+     "economy": 7.0,
+     "dots": 4,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 31,
+     "wickets": 3,
+     "run_rate": 5.17
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "3.0",
+     "runs": 13,
+     "wickets": 2,
+     "run_rate": 4.33
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 14,
+     "player": "Umar Adam",
+     "over": "2.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 15,
+     "player": "S Dinesh",
+     "over": "2.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 24,
+     "player": "O Theekshana",
+     "over": "4.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 31,
+     "player": "Shaof Hassan",
+     "over": "6.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 34,
+     "player": "P Gunathilake",
+     "over": "6.4",
+     "kind": "run out"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 14,
+     "balls": 14,
+     "batters": [
+      "O Theekshana",
+      "Umar Adam"
+     ],
+     "contributions": {
+      "O Theekshana": 5,
+      "Umar Adam": 8
+     },
+     "ended_by": "Umar Adam (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 1,
+     "balls": 2,
+     "batters": [
+      "S Dinesh",
+      "O Theekshana"
+     ],
+     "contributions": {
+      "S Dinesh": 0,
+      "O Theekshana": 0
+     },
+     "ended_by": "S Dinesh (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 9,
+     "balls": 13,
+     "batters": [
+      "Shaof Hassan",
+      "O Theekshana"
+     ],
+     "contributions": {
+      "Shaof Hassan": 7,
+      "O Theekshana": 2
+     },
+     "ended_by": "O Theekshana (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 7,
+     "balls": 8,
+     "batters": [
+      "Ibrahim Rizan",
+      "Shaof Hassan"
+     ],
+     "contributions": {
+      "Ibrahim Rizan": 6,
+      "Shaof Hassan": 1
+     },
+     "ended_by": "Shaof Hassan (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 3,
+     "balls": 3,
+     "batters": [
+      "P Gunathilake",
+      "Ibrahim Rizan"
+     ],
+     "contributions": {
+      "P Gunathilake": 1,
+      "Ibrahim Rizan": 1
+     },
+     "ended_by": "P Gunathilake (run out)"
+    },
+    {
+     "wicket": 6,
+     "runs": 10,
+     "balls": 14,
+     "batters": [
+      "Nifraz Nazme",
+      "Ibrahim Rizan"
+     ],
+     "contributions": {
+      "Nifraz Nazme": 8,
+      "Ibrahim Rizan": 1
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Imran Anwar",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Imran Khan",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 7,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "Imran Anwar",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Abdul Majid",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 2,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Asif Javed",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Asif Shaikh",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 9,
+     "wickets": 2,
+     "bowler_wickets": 1,
+     "bowler": "Asif Javed",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Abdul Majid",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Imran Khan",
+     "legal_balls": 6
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "Bahrain",
+   "batting_team": "Bahrain",
+   "bowling_team": "Maldives",
+   "super_over": false,
+   "total": 47,
+   "wickets": 0,
+   "overs": "4.0",
+   "run_rate": 11.75,
+   "target": 45,
+   "extras": {},
+   "batting": [
+    {
+     "name": "Asif Ali",
+     "dismissal": "not out",
+     "runs": 40,
+     "balls": 19,
+     "dots": 6,
+     "fours": 5,
+     "sixes": 2,
+     "strike_rate": 210.5
+    },
+    {
+     "name": "P Kurup",
+     "dismissal": "not out",
+     "runs": 7,
+     "balls": 5,
+     "dots": 1,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 140.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "L Shafeeg",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 0,
+     "economy": 9.5,
+     "dots": 5,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Mabsar Abdulla",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 0,
+     "economy": 14.0,
+     "dots": 2,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "4.0",
+     "runs": 47,
+     "wickets": 0,
+     "run_rate": 11.75
+    }
+   ],
+   "fall_of_wickets": [],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 47,
+     "balls": 24,
+     "batters": [
+      "Asif Ali",
+      "P Kurup"
+     ],
+     "contributions": {
+      "Asif Ali": 40,
+      "P Kurup": 7
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "L Shafeeg",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mabsar Abdulla",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 13,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "L Shafeeg",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 18,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mabsar Abdulla",
+     "legal_balls": 6
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "Asif Ali",
+    "runs": 40,
+    "balls": 19,
+    "strike_rate": 210.5
+   },
+   {
+    "name": "Nifraz Nazme",
+    "runs": 8,
+    "balls": 5,
+    "strike_rate": 160.0
+   },
+   {
+    "name": "Umar Adam",
+    "runs": 8,
+    "balls": 8,
+    "strike_rate": 100.0
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "Asif Javed",
+    "figures": "2/10",
+    "overs": "2.0",
+    "economy": 5.0
+   },
+   {
+    "name": "Imran Anwar",
+    "figures": "2/11",
+    "overs": "2.0",
+    "economy": 5.5
+   },
+   {
+    "name": "Imran Khan",
+    "figures": "0/5",
+    "overs": "2.0",
+    "economy": 2.5
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "Maldives",
+   "type": "wicket_burst",
+   "over": 3,
+   "detail": "2 wickets fell in over 3 (bowled by Imran Anwar, 2 credited to Imran Anwar)"
+  },
+  {
+   "innings": 1,
+   "team": "Maldives",
+   "type": "wicket_burst",
+   "over": 7,
+   "detail": "2 wickets fell in over 7 (bowled by Asif Javed, 1 credited to Asif Javed)"
+  },
+  {
+   "innings": 2,
+   "team": "Bahrain",
+   "type": "big_over",
+   "over": 4,
+   "detail": "Over 4 (Mabsar Abdulla) went for 18 runs"
+  }
+ ],
+ "checks": []
+}

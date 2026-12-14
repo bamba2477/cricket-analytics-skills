@@ -2,6 +2,56 @@
 
 | Date | Match | Format | Event | Result |
 |---|---|---|---|---|
+| 2026-12-14 | [Jersey vs Namibia](2026-12-14_jersey-v-namibia_1561117.md) | ODI | ICC Cricket World Cup Qualifier Play-off | Namibia won by 6 wickets |
+| 2026-12-14 | [Canada vs Nepal](2026-12-14_canada-v-nepal_1561116.md) | ODI | ICC Cricket World Cup Qualifier Play-off | Nepal won by 5 wickets |
+| 2026-12-14 | [Cambodia vs Indonesia](2026-12-14_cambodia-v-indonesia_1565673.md) | T20 | Cambodia tour of Indonesia | Indonesia won by 9 wickets |
+| 2026-12-13 | [Uganda vs Kuwait](2026-12-13_uganda-v-kuwait_1561114.md) | ODI | ICC Cricket World Cup Qualifier Play-off | Uganda won by 15 runs |
+| 2026-12-13 | [MI Emirates vs Dubai Capitals](2026-12-13_mi-emirates-v-dubai-capitals_1557470.md) | T20 | International League T20 | Dubai Capitals won by 6 wickets |
+| 2026-12-13 | [Mali vs Gambia](2026-12-13_mali-v-gambia_1563763.md) | T20 | Mali tour of Gambia | Mali won by 7 runs |
+| 2026-12-13 | [Maldives vs Thailand](2026-12-13_maldives-v-thailand_1565454.md) | T20 | Gelephu Men's T20I Series | Maldives won by 118 runs |
+| 2026-12-13 | [Italy vs United Arab Emirates](2026-12-13_italy-v-united-arab-emirates_1561115.md) | ODI | ICC Cricket World Cup Qualifier Play-off | United Arab Emirates won by 6 wickets |
+| 2026-12-13 | [India vs Sri Lanka](2026-12-13_india-v-sri-lanka_1529235.md) | ODI | Sri Lanka tour of India | Sri Lanka won by 6 wickets |
+| 2026-12-13 | [Desert Vipers vs Gulf Giants](2026-12-13_desert-vipers-v-gulf-giants_1557471.md) | T20 | International League T20 | Desert Vipers won by 35 runs |
+| 2026-12-13 | [Cambodia vs Indonesia](2026-12-13_cambodia-v-indonesia_1565672.md) | T20 | Cambodia tour of Indonesia | Indonesia won by 8 wickets |
+| 2026-12-13 | [Bangladesh vs South Africa](2026-12-13_bangladesh-v-south-africa_1525669.md) | T20 | Bangladesh tour of South Africa | No result |
+| 2026-12-12 | [South Africa vs Bangladesh](2026-12-12_south-africa-v-bangladesh_1525668.md) | T20 | Bangladesh tour of South Africa | No result |
+| 2026-12-12 | [Pakistan vs West Indies](2026-12-12_pakistan-v-west-indies_1564610.md) | T20 | Pakistan Women tour of West Indies | West Indies won by 3 wickets |
+| 2026-12-12 | [New Zealand vs Bangladesh](2026-12-12_new-zealand-v-bangladesh_1539522.md) | T20 | Bangladesh Women tour of New Zealand | New Zealand won by 65 runs |
+| 2026-12-12 | [Namibia vs Canada](2026-12-12_namibia-v-canada_1561113.md) | ODI | ICC Cricket World Cup Qualifier Play-off | Canada won by 6 wickets |
+| 2026-12-12 | [Melbourne Renegades vs Perth Scorchers](2026-12-12_melbourne-renegades-v-perth-scorchers_1545498.md) | T20 | Big Bash League | Perth Scorchers won by 4 wickets |
+| 2026-12-12 | [Jersey vs Nepal](2026-12-12_jersey-v-nepal_1561112.md) | ODI | ICC Cricket World Cup Qualifier Play-off | Nepal won by 3 wickets |
+| 2026-12-12 | [Gambia vs Mali](2026-12-12_gambia-v-mali_1563762.md) | T20 | Mali tour of Gambia | Gambia won by 64 runs |
+| 2026-12-12 | [Desert Vipers vs Abu Dhabi Knight Riders](2026-12-12_desert-vipers-v-abu-dhabi-knight-riders_1557469.md) | T20 | International League T20 | Abu Dhabi Knight Riders won by 1 wicket |
+| 2026-12-11 | [MI Emirates vs Sharjah Warriorz](2026-12-11_mi-emirates-v-sharjah-warriorz_1557468.md) | T20 | International League T20 | Sharjah Warriorz won by 6 wickets |
+| 2026-12-11 | [Indonesia vs Cambodia](2026-12-11_indonesia-v-cambodia_1565670.md) | T20 | Cambodia tour of Indonesia | Indonesia won by 56 runs |
+| 2026-12-11 | [Cambodia vs Indonesia](2026-12-11_cambodia-v-indonesia_1565671.md) | T20 | Cambodia tour of Indonesia | Indonesia won by 7 wickets |
+| 2026-12-11 | [Bhutan vs Thailand](2026-12-11_bhutan-v-thailand_1565452.md) | T20 | Gelephu Men's T20I Series | Bhutan won by 29 runs |
+| 2026-12-10 | [Pakistan vs West Indies](2026-12-10_pakistan-v-west-indies_1564609.md) | T20 | Pakistan Women tour of West Indies | Pakistan won by 3 runs |
+| 2026-12-10 | [New Zealand vs Bangladesh](2026-12-10_new-zealand-v-bangladesh_1539521.md) | T20 | Bangladesh Women tour of New Zealand | New Zealand won by 64 runs (D/L) |
+| 2026-12-10 | [Nepal vs United Arab Emirates](2026-12-10_nepal-v-united-arab-emirates_1561110.md) | ODI | ICC Cricket World Cup Qualifier Play-off | Nepal won by 64 runs |
+| 2026-12-10 | [Namibia vs Kuwait](2026-12-10_namibia-v-kuwait_1561111.md) | ODI | ICC Cricket World Cup Qualifier Play-off | Namibia won by 240 runs |
+| 2026-12-10 | [Gulf Giants vs Dubai Capitals](2026-12-10_gulf-giants-v-dubai-capitals_1557467.md) | T20 | International League T20 | Dubai Capitals won by 4 wickets |
+| 2026-12-10 | [Cambodia vs Indonesia](2026-12-10_cambodia-v-indonesia_1565669.md) | T20 | Cambodia tour of Indonesia | Indonesia won by 10 wickets |
+| 2026-12-10 | [Bangladesh vs South Africa](2026-12-10_bangladesh-v-south-africa_1525667.md) | T20 | Bangladesh tour of South Africa | South Africa won by 7 wickets |
+| 2026-12-09 | [Uganda vs Jersey](2026-12-09_uganda-v-jersey_1561109.md) | ODI | ICC Cricket World Cup Qualifier Play-off | Uganda won by 32 runs |
+| 2026-12-09 | [Thailand vs Bahrain](2026-12-09_thailand-v-bahrain_1565449.md) | T20 | Gelephu Men's T20I Series | Bahrain won by 6 wickets |
+| 2026-12-09 | [South Africa vs India](2026-12-09_south-africa-v-india_1543896.md) | Test | India Women tour of South Africa | Draw |
+| 2026-12-09 | [Singapore vs Uzbekistan](2026-12-09_singapore-v-uzbekistan_1564828.md) | T20 | Uzbekistan tour of Singapore | Singapore won by 119 runs |
+| 2026-12-09 | [Sharjah Warriorz vs Abu Dhabi Knight Riders](2026-12-09_sharjah-warriorz-v-abu-dhabi-knight-riders_1557466.md) | T20 | International League T20 | Sharjah Warriorz won by 25 runs |
+| 2026-12-09 | [Canada vs Italy](2026-12-09_canada-v-italy_1561108.md) | ODI | ICC Cricket World Cup Qualifier Play-off | Italy won by 6 wickets |
+| 2026-12-09 | [Australia vs New Zealand](2026-12-09_australia-v-new-zealand_1528711.md) | Test | New Zealand tour of Australia | Draw |
+| 2026-12-08 | [Pakistan vs West Indies](2026-12-08_pakistan-v-west-indies_1564608.md) | T20 | Pakistan Women tour of West Indies | West Indies won by 6 wickets |
+| 2026-12-08 | [Dubai Capitals vs Sharjah Warriorz](2026-12-08_dubai-capitals-v-sharjah-warriorz_1557465.md) | T20 | International League T20 | Sharjah Warriorz won by 4 wickets |
+| 2026-12-08 | [Bhutan vs Maldives](2026-12-08_bhutan-v-maldives_1565448.md) | T20 | Gelephu Men's T20I Series | Bhutan won by 26 runs (D/L) |
+| 2026-12-07 | [United Arab Emirates vs Canada](2026-12-07_united-arab-emirates-v-canada_1561107.md) | ODI | ICC Cricket World Cup Qualifier Play-off | Canada won by 2 wickets |
+| 2026-12-07 | [Northern Districts vs Canterbury](2026-12-07_northern-districts-v-canterbury_1552540.md) | MDM | Plunket Shield | Canterbury won by 7 wickets |
+| 2026-12-07 | [MI Emirates vs Gulf Giants](2026-12-07_mi-emirates-v-gulf-giants_1557464.md) | T20 | International League T20 | Gulf Giants won by 8 wickets |
+| 2026-12-07 | [Maldives vs Bahrain](2026-12-07_maldives-v-bahrain_1565445.md) | T20 | Gelephu Men's T20I Series | Bahrain won by 10 wickets |
+| 2026-12-07 | [Kuwait vs Jersey](2026-12-07_kuwait-v-jersey_1561106.md) | ODI | ICC Cricket World Cup Qualifier Play-off | Jersey won by 4 wickets |
+| 2026-12-07 | [Central Stags vs Otago Volts](2026-12-07_central-stags-v-otago-volts_1552541.md) | MDM | Plunket Shield | Central Stags won by 253 runs |
+| 2026-12-07 | [Bhutan vs Thailand](2026-12-07_bhutan-v-thailand_1565446.md) | T20 | Gelephu Men's T20I Series | Thailand won by 4 wickets |
+| 2026-12-07 | [Bangladesh vs South Africa](2026-12-07_bangladesh-v-south-africa_1525666.md) | ODI | Bangladesh tour of South Africa | South Africa won by 3 wickets |
+| 2026-12-07 | [Auckland Aces vs Wellington Firebirds](2026-12-07_auckland-aces-v-wellington-firebirds_1552539.md) | MDM | Plunket Shield | Auckland Aces won by 2 runs |
 | 2026-12-06 | [Sharjah Warriorz vs MI Emirates](2026-12-06_sharjah-warriorz-v-mi-emirates_1557462.md) | T20 | International League T20 | MI Emirates won by 6 wickets |
 | 2026-12-06 | [Nepal vs Uganda](2026-12-06_nepal-v-uganda_1561104.md) | ODI | ICC Cricket World Cup Qualifier Play-off | Nepal won by 66 runs |
 | 2026-12-06 | [Namibia vs Italy](2026-12-06_namibia-v-italy_1561105.md) | ODI | ICC Cricket World Cup Qualifier Play-off | Namibia won by 159 runs |

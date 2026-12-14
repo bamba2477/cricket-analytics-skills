@@ -1,0 +1,390 @@
+{
+ "match": {
+  "teams": [
+   "Bangladesh",
+   "South Africa"
+  ],
+  "dates": [
+   "2026-12-13"
+  ],
+  "venue": "SuperSport Park, Centurion",
+  "city": "Centurion",
+  "event": "Bangladesh tour of South Africa",
+  "match_number": 3,
+  "match_type": "T20",
+  "overs": 20,
+  "toss": {
+   "decision": "field",
+   "winner": "South Africa"
+  },
+  "player_of_match": [],
+  "result": "No result"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "Bangladesh",
+   "batting_team": "Bangladesh",
+   "bowling_team": "South Africa",
+   "super_over": false,
+   "total": 32,
+   "wickets": 5,
+   "overs": "5.1",
+   "run_rate": 6.19,
+   "target": null,
+   "extras": {
+    "wides": 1,
+    "penalty": 5
+   },
+   "batting": [
+    {
+     "name": "Saif Hassan",
+     "dismissal": "c T Stubbs b N Mokoena",
+     "runs": 2,
+     "balls": 3,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 66.7
+    },
+    {
+     "name": "Tanzid Hasan",
+     "dismissal": "c T Stubbs b E Bosch",
+     "runs": 4,
+     "balls": 5,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 80.0
+    },
+    {
+     "name": "Liton Das",
+     "dismissal": "not out",
+     "runs": 5,
+     "balls": 8,
+     "dots": 3,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 62.5
+    },
+    {
+     "name": "Towhid Hridoy",
+     "dismissal": "c S Qeshile b E Bosch",
+     "runs": 1,
+     "balls": 2,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 50.0
+    },
+    {
+     "name": "Parvez Hossain Emon",
+     "dismissal": "c T Stubbs b T van Vuuren",
+     "runs": 14,
+     "balls": 10,
+     "dots": 5,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 140.0
+    },
+    {
+     "name": "Shamim Hossain",
+     "dismissal": "c MP Breetzke b T van Vuuren",
+     "runs": 0,
+     "balls": 3,
+     "dots": 3,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    },
+    {
+     "name": "Rishad Hossain",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 0,
+     "dots": 0,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": null
+    }
+   ],
+   "bowling": [
+    {
+     "name": "N Mokoena",
+     "overs": "2.0",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 1,
+     "economy": 9.0,
+     "dots": 2,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "E Bosch",
+     "overs": "2.1",
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 2,
+     "economy": 3.69,
+     "dots": 8,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "T van Vuuren",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 1,
+     "wickets": 2,
+     "economy": 1.0,
+     "dots": 5,
+     "wides": 0,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "5.1",
+     "runs": 32,
+     "wickets": 5,
+     "run_rate": 6.19
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 6,
+     "player": "Saif Hassan",
+     "over": "0.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 6,
+     "player": "Tanzid Hasan",
+     "over": "1.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 8,
+     "player": "Towhid Hridoy",
+     "over": "1.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 32,
+     "player": "Parvez Hossain Emon",
+     "over": "4.3",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 32,
+     "player": "Shamim Hossain",
+     "over": "4.6",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 6,
+     "balls": 6,
+     "batters": [
+      "Saif Hassan",
+      "Tanzid Hasan"
+     ],
+     "contributions": {
+      "Saif Hassan": 2,
+      "Tanzid Hasan": 4
+     },
+     "ended_by": "Saif Hassan (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 0,
+     "balls": 2,
+     "batters": [
+      "Tanzid Hasan",
+      "Liton Das"
+     ],
+     "contributions": {
+      "Tanzid Hasan": 0,
+      "Liton Das": 0
+     },
+     "ended_by": "Tanzid Hasan (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 2,
+     "balls": 4,
+     "batters": [
+      "Towhid Hridoy",
+      "Liton Das"
+     ],
+     "contributions": {
+      "Towhid Hridoy": 1,
+      "Liton Das": 1
+     },
+     "ended_by": "Towhid Hridoy (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 24,
+     "balls": 15,
+     "batters": [
+      "Liton Das",
+      "Parvez Hossain Emon"
+     ],
+     "contributions": {
+      "Liton Das": 4,
+      "Parvez Hossain Emon": 14
+     },
+     "ended_by": "Parvez Hossain Emon (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 0,
+     "balls": 3,
+     "batters": [
+      "Shamim Hossain",
+      "Liton Das"
+     ],
+     "contributions": {
+      "Shamim Hossain": 0,
+      "Liton Das": 0
+     },
+     "ended_by": "Shamim Hossain (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 0,
+     "balls": 1,
+     "batters": [
+      "Liton Das",
+      "Rishad Hossain"
+     ],
+     "contributions": {
+      "Liton Das": 0,
+      "Rishad Hossain": 0
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 6,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "N Mokoena",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 2,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "E Bosch",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 12,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "N Mokoena",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "E Bosch",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 1,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "T van Vuuren",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "E Bosch",
+     "legal_balls": 1
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "Parvez Hossain Emon",
+    "runs": 14,
+    "balls": 10,
+    "strike_rate": 140.0
+   },
+   {
+    "name": "Liton Das",
+    "runs": 5,
+    "balls": 8,
+    "strike_rate": 62.5
+   },
+   {
+    "name": "Tanzid Hasan",
+    "runs": 4,
+    "balls": 5,
+    "strike_rate": 80.0
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "T van Vuuren",
+    "figures": "2/1",
+    "overs": "1.0",
+    "economy": 1.0
+   },
+   {
+    "name": "E Bosch",
+    "figures": "2/8",
+    "overs": "2.1",
+    "economy": 3.69
+   },
+   {
+    "name": "N Mokoena",
+    "figures": "1/18",
+    "overs": "2.0",
+    "economy": 9.0
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "Bangladesh",
+   "type": "wicket_burst",
+   "over": 2,
+   "detail": "2 wickets fell in over 2 (bowled by E Bosch, 2 credited to E Bosch)"
+  },
+  {
+   "innings": 1,
+   "team": "Bangladesh",
+   "type": "wicket_burst",
+   "over": 5,
+   "detail": "2 wickets fell in over 5 (bowled by T van Vuuren, 2 credited to T van Vuuren)"
+  }
+ ],
+ "checks": []
+}

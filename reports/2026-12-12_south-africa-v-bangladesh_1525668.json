@@ -1,0 +1,517 @@
+{
+ "match": {
+  "teams": [
+   "South Africa",
+   "Bangladesh"
+  ],
+  "dates": [
+   "2026-12-12"
+  ],
+  "venue": "Willowmoore Park, Benoni",
+  "city": "Benoni",
+  "event": "Bangladesh tour of South Africa",
+  "match_number": 2,
+  "match_type": "T20",
+  "overs": 20,
+  "toss": {
+   "decision": "field",
+   "winner": "Bangladesh"
+  },
+  "player_of_match": [],
+  "result": "No result"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "South Africa",
+   "batting_team": "South Africa",
+   "bowling_team": "Bangladesh",
+   "super_over": false,
+   "total": 215,
+   "wickets": 4,
+   "overs": "20.0",
+   "run_rate": 10.75,
+   "target": null,
+   "extras": {
+    "byes": 1,
+    "wides": 10,
+    "legbyes": 2
+   },
+   "batting": [
+    {
+     "name": "J Hermann",
+     "dismissal": "run out (Saif Hassan, Liton Das)",
+     "runs": 14,
+     "balls": 10,
+     "dots": 3,
+     "fours": 0,
+     "sixes": 1,
+     "strike_rate": 140.0
+    },
+    {
+     "name": "S Qeshile",
+     "dismissal": "c Shamim Hossain b Nasum Ahmed",
+     "runs": 12,
+     "balls": 7,
+     "dots": 3,
+     "fours": 1,
+     "sixes": 1,
+     "strike_rate": 171.4
+    },
+    {
+     "name": "C Esterhuizen",
+     "dismissal": "c Rishad Hossain b Nasum Ahmed",
+     "runs": 9,
+     "balls": 9,
+     "dots": 6,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "D Brevis",
+     "dismissal": "not out",
+     "runs": 66,
+     "balls": 42,
+     "dots": 14,
+     "fours": 4,
+     "sixes": 5,
+     "strike_rate": 157.1
+    },
+    {
+     "name": "T Stubbs",
+     "dismissal": "b Mustafizur Rahman",
+     "runs": 1,
+     "balls": 2,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 50.0
+    },
+    {
+     "name": "D Ferreira",
+     "dismissal": "not out",
+     "runs": 100,
+     "balls": 50,
+     "dots": 15,
+     "fours": 7,
+     "sixes": 8,
+     "strike_rate": 200.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Nasum Ahmed",
+     "overs": "4.0",
+     "maidens": 1,
+     "runs": 20,
+     "wickets": 2,
+     "economy": 5.0,
+     "dots": 13,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "Taskin Ahmed",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 64,
+     "wickets": 0,
+     "economy": 16.0,
+     "dots": 6,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "R Mondol",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 53,
+     "wickets": 0,
+     "economy": 13.25,
+     "dots": 7,
+     "wides": 6,
+     "noballs": 0
+    },
+    {
+     "name": "Mustafizur Rahman",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 49,
+     "wickets": 1,
+     "economy": 12.25,
+     "dots": 9,
+     "wides": 1,
+     "noballs": 0
+    },
+    {
+     "name": "Rishad Hossain",
+     "overs": "4.0",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 0,
+     "economy": 6.5,
+     "dots": 7,
+     "wides": 1,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-6",
+     "overs_bowled": "6.0",
+     "runs": 42,
+     "wickets": 4,
+     "run_rate": 7.0
+    },
+    {
+     "phase": "Middle",
+     "overs": "7-15",
+     "overs_bowled": "9.0",
+     "runs": 83,
+     "wickets": 0,
+     "run_rate": 9.22
+    },
+    {
+     "phase": "Death",
+     "overs": "16-20",
+     "overs_bowled": "5.0",
+     "runs": 90,
+     "wickets": 0,
+     "run_rate": 18.0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 25,
+     "player": "S Qeshile",
+     "over": "2.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 35,
+     "player": "C Esterhuizen",
+     "over": "4.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 40,
+     "player": "J Hermann",
+     "over": "5.3",
+     "kind": "run out"
+    },
+    {
+     "wicket": 4,
+     "score": 42,
+     "player": "T Stubbs",
+     "over": "5.6",
+     "kind": "bowled"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 25,
+     "balls": 14,
+     "batters": [
+      "J Hermann",
+      "S Qeshile"
+     ],
+     "contributions": {
+      "J Hermann": 13,
+      "S Qeshile": 12
+     },
+     "ended_by": "S Qeshile (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 10,
+     "balls": 12,
+     "batters": [
+      "C Esterhuizen",
+      "J Hermann"
+     ],
+     "contributions": {
+      "C Esterhuizen": 9,
+      "J Hermann": 1
+     },
+     "ended_by": "C Esterhuizen (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 5,
+     "balls": 7,
+     "batters": [
+      "D Brevis",
+      "J Hermann"
+     ],
+     "contributions": {
+      "D Brevis": 4,
+      "J Hermann": 0
+     },
+     "ended_by": "J Hermann (run out)"
+    },
+    {
+     "wicket": 4,
+     "runs": 2,
+     "balls": 3,
+     "batters": [
+      "T Stubbs",
+      "D Brevis"
+     ],
+     "contributions": {
+      "T Stubbs": 1,
+      "D Brevis": 1
+     },
+     "ended_by": "T Stubbs (bowled)"
+    },
+    {
+     "wicket": 5,
+     "runs": 173,
+     "balls": 84,
+     "batters": [
+      "D Brevis",
+      "D Ferreira"
+     ],
+     "contributions": {
+      "D Brevis": 61,
+      "D Ferreira": 100
+     },
+     "ended_by": "unbroken"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Nasum Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 14,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Taskin Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Nasum Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "R Mondol",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "Nasum Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 6,
+     "wickets": 2,
+     "bowler_wickets": 1,
+     "bowler": "Mustafizur Rahman",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Nasum Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Taskin Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mustafizur Rahman",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Rishad Hossain",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 17,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "R Mondol",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Rishad Hossain",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 16,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mustafizur Rahman",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Rishad Hossain",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 21,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Taskin Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Rishad Hossain",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 22,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Mustafizur Rahman",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 15,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "R Mondol",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 27,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "Taskin Ahmed",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 17,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "R Mondol",
+     "legal_balls": 6
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "D Ferreira",
+    "runs": 100,
+    "balls": 50,
+    "strike_rate": 200.0
+   },
+   {
+    "name": "D Brevis",
+    "runs": 66,
+    "balls": 42,
+    "strike_rate": 157.1
+   },
+   {
+    "name": "J Hermann",
+    "runs": 14,
+    "balls": 10,
+    "strike_rate": 140.0
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "Nasum Ahmed",
+    "figures": "2/20",
+    "overs": "4.0",
+    "economy": 5.0
+   },
+   {
+    "name": "Mustafizur Rahman",
+    "figures": "1/49",
+    "overs": "4.0",
+    "economy": 12.25
+   },
+   {
+    "name": "Rishad Hossain",
+    "figures": "0/26",
+    "overs": "4.0",
+    "economy": 6.5
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "South Africa",
+   "type": "wicket_burst",
+   "over": 6,
+   "detail": "2 wickets fell in over 6 (bowled by Mustafizur Rahman, 1 credited to Mustafizur Rahman)"
+  },
+  {
+   "innings": 1,
+   "team": "South Africa",
+   "type": "big_over",
+   "over": 17,
+   "detail": "Over 17 (Mustafizur Rahman) went for 22 runs"
+  },
+  {
+   "innings": 1,
+   "team": "South Africa",
+   "type": "big_over",
+   "over": 19,
+   "detail": "Over 19 (Taskin Ahmed) went for 27 runs"
+  }
+ ],
+ "checks": []
+}

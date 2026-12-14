@@ -1,0 +1,1755 @@
+{
+ "match": {
+  "teams": [
+   "Uganda",
+   "Jersey"
+  ],
+  "dates": [
+   "2026-12-09"
+  ],
+  "venue": "Mulpani Cricket Ground",
+  "city": "Kathmandu",
+  "event": "ICC Cricket World Cup Qualifier Play-off",
+  "match_number": 10,
+  "match_type": "ODI",
+  "overs": 50,
+  "toss": {
+   "decision": "field",
+   "winner": "Jersey"
+  },
+  "player_of_match": [
+   "Raghav Dhawan"
+  ],
+  "result": "Uganda won by 32 runs"
+ },
+ "innings": [
+  {
+   "number": 1,
+   "team": "Uganda",
+   "batting_team": "Uganda",
+   "bowling_team": "Jersey",
+   "super_over": false,
+   "total": 291,
+   "wickets": 8,
+   "overs": "50.0",
+   "run_rate": 5.82,
+   "target": null,
+   "extras": {
+    "wides": 8,
+    "legbyes": 6,
+    "noballs": 1
+   },
+   "batting": [
+    {
+     "name": "C Musemez",
+     "dismissal": "lbw b B Ward",
+     "runs": 27,
+     "balls": 50,
+     "dots": 37,
+     "fours": 4,
+     "sixes": 0,
+     "strike_rate": 54.0
+    },
+    {
+     "name": "Raghav Dhawan",
+     "dismissal": "lbw b B Ward",
+     "runs": 92,
+     "balls": 127,
+     "dots": 73,
+     "fours": 7,
+     "sixes": 3,
+     "strike_rate": 72.4
+    },
+    {
+     "name": "SL Verma",
+     "dismissal": "c ZM Tribe b B Ward",
+     "runs": 64,
+     "balls": 57,
+     "dots": 24,
+     "fours": 6,
+     "sixes": 2,
+     "strike_rate": 112.3
+    },
+    {
+     "name": "Olipa Gerald",
+     "dismissal": "c JE Dunford b J Sumerauer",
+     "runs": 19,
+     "balls": 18,
+     "dots": 11,
+     "fours": 2,
+     "sixes": 1,
+     "strike_rate": 105.6
+    },
+    {
+     "name": "Riazat Ali Shah",
+     "dismissal": "c ZM Tribe b CW Perchard",
+     "runs": 15,
+     "balls": 11,
+     "dots": 6,
+     "fours": 1,
+     "sixes": 1,
+     "strike_rate": 136.4
+    },
+    {
+     "name": "DM Nakrani",
+     "dismissal": "c J Sumerauer b CW Perchard",
+     "runs": 48,
+     "balls": 22,
+     "dots": 6,
+     "fours": 1,
+     "sixes": 5,
+     "strike_rate": 218.2
+    },
+    {
+     "name": "AR Ramjani",
+     "dismissal": "lbw b J Sumerauer",
+     "runs": 10,
+     "balls": 11,
+     "dots": 5,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 90.9
+    },
+    {
+     "name": "K Waiswa",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 3,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 33.3
+    },
+    {
+     "name": "J Miyaji",
+     "dismissal": "c JE Dunford b CW Perchard",
+     "runs": 0,
+     "balls": 2,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 0.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "H Carlyon",
+     "overs": "6.0",
+     "maidens": 1,
+     "runs": 19,
+     "wickets": 0,
+     "economy": 3.17,
+     "dots": 27,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "J Sumerauer",
+     "overs": "10.0",
+     "maidens": 1,
+     "runs": 52,
+     "wickets": 2,
+     "economy": 5.2,
+     "dots": 35,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "G Richardson",
+     "overs": "5.0",
+     "maidens": 1,
+     "runs": 28,
+     "wickets": 0,
+     "economy": 5.6,
+     "dots": 16,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "B Ward",
+     "overs": "10.0",
+     "maidens": 0,
+     "runs": 72,
+     "wickets": 3,
+     "economy": 7.2,
+     "dots": 35,
+     "wides": 5,
+     "noballs": 0
+    },
+    {
+     "name": "CW Perchard",
+     "overs": "8.0",
+     "maidens": 0,
+     "runs": 46,
+     "wickets": 3,
+     "economy": 5.75,
+     "dots": 22,
+     "wides": 0,
+     "noballs": 1
+    },
+    {
+     "name": "ZM Tribe",
+     "overs": "3.0",
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 0,
+     "economy": 7.33,
+     "dots": 9,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "JAD Lawrenson",
+     "overs": "8.0",
+     "maidens": 0,
+     "runs": 46,
+     "wickets": 0,
+     "economy": 5.75,
+     "dots": 22,
+     "wides": 1,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-10",
+     "overs_bowled": "10.0",
+     "runs": 40,
+     "wickets": 0,
+     "run_rate": 4.0
+    },
+    {
+     "phase": "Middle",
+     "overs": "11-40",
+     "overs_bowled": "30.0",
+     "runs": 160,
+     "wickets": 2,
+     "run_rate": 5.33
+    },
+    {
+     "phase": "Death",
+     "overs": "41-50",
+     "overs_bowled": "10.0",
+     "runs": 91,
+     "wickets": 6,
+     "run_rate": 9.1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 63,
+     "player": "C Musemez",
+     "over": "15.5",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 2,
+     "score": 176,
+     "player": "SL Verma",
+     "over": "35.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 3,
+     "score": 212,
+     "player": "Olipa Gerald",
+     "over": "41.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 4,
+     "score": 216,
+     "player": "Raghav Dhawan",
+     "over": "42.1",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 5,
+     "score": 251,
+     "player": "Riazat Ali Shah",
+     "over": "45.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 287,
+     "player": "AR Ramjani",
+     "over": "48.5",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 7,
+     "score": 291,
+     "player": "DM Nakrani",
+     "over": "49.4",
+     "kind": "caught"
+    },
+    {
+     "wicket": 8,
+     "score": 291,
+     "player": "J Miyaji",
+     "over": "49.6",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 63,
+     "balls": 95,
+     "batters": [
+      "C Musemez",
+      "Raghav Dhawan"
+     ],
+     "contributions": {
+      "C Musemez": 27,
+      "Raghav Dhawan": 36
+     },
+     "ended_by": "C Musemez (lbw)"
+    },
+    {
+     "wicket": 2,
+     "runs": 113,
+     "balls": 121,
+     "batters": [
+      "SL Verma",
+      "Raghav Dhawan"
+     ],
+     "contributions": {
+      "SL Verma": 64,
+      "Raghav Dhawan": 42
+     },
+     "ended_by": "SL Verma (caught)"
+    },
+    {
+     "wicket": 3,
+     "runs": 36,
+     "balls": 34,
+     "batters": [
+      "Raghav Dhawan",
+      "Olipa Gerald"
+     ],
+     "contributions": {
+      "Raghav Dhawan": 13,
+      "Olipa Gerald": 19
+     },
+     "ended_by": "Olipa Gerald (caught)"
+    },
+    {
+     "wicket": 4,
+     "runs": 4,
+     "balls": 3,
+     "batters": [
+      "Riazat Ali Shah",
+      "Raghav Dhawan"
+     ],
+     "contributions": {
+      "Riazat Ali Shah": 3,
+      "Raghav Dhawan": 1
+     },
+     "ended_by": "Raghav Dhawan (lbw)"
+    },
+    {
+     "wicket": 5,
+     "runs": 35,
+     "balls": 18,
+     "batters": [
+      "DM Nakrani",
+      "Riazat Ali Shah"
+     ],
+     "contributions": {
+      "DM Nakrani": 21,
+      "Riazat Ali Shah": 12
+     },
+     "ended_by": "Riazat Ali Shah (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 36,
+     "balls": 22,
+     "batters": [
+      "AR Ramjani",
+      "DM Nakrani"
+     ],
+     "contributions": {
+      "AR Ramjani": 10,
+      "DM Nakrani": 25
+     },
+     "ended_by": "AR Ramjani (lbw)"
+    },
+    {
+     "wicket": 7,
+     "runs": 4,
+     "balls": 5,
+     "batters": [
+      "K Waiswa",
+      "DM Nakrani"
+     ],
+     "contributions": {
+      "K Waiswa": 1,
+      "DM Nakrani": 2
+     },
+     "ended_by": "DM Nakrani (caught)"
+    },
+    {
+     "wicket": 8,
+     "runs": 0,
+     "balls": 2,
+     "batters": [
+      "J Miyaji",
+      "K Waiswa"
+     ],
+     "contributions": {
+      "J Miyaji": 0,
+      "K Waiswa": 0
+     },
+     "ended_by": "J Miyaji (caught)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "H Carlyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Sumerauer",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "H Carlyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Sumerauer",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "H Carlyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Sumerauer",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "H Carlyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 0,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Richardson",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "H Carlyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Richardson",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "H Carlyon",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Richardson",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Sumerauer",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "B Ward",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Sumerauer",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "B Ward",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Sumerauer",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "B Ward",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Sumerauer",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "B Ward",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CW Perchard",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Richardson",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CW Perchard",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "G Richardson",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CW Perchard",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZM Tribe",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JAD Lawrenson",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZM Tribe",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JAD Lawrenson",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "ZM Tribe",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JAD Lawrenson",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "B Ward",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JAD Lawrenson",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "B Ward",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JAD Lawrenson",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 11,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "B Ward",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JAD Lawrenson",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "B Ward",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JAD Lawrenson",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CW Perchard",
+     "legal_balls": 6
+    },
+    {
+     "over": 41,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "JAD Lawrenson",
+     "legal_balls": 6
+    },
+    {
+     "over": 42,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "J Sumerauer",
+     "legal_balls": 6
+    },
+    {
+     "over": 43,
+     "runs": 11,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "B Ward",
+     "legal_balls": 6
+    },
+    {
+     "over": 44,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CW Perchard",
+     "legal_balls": 6
+    },
+    {
+     "over": 45,
+     "runs": 19,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "B Ward",
+     "legal_balls": 6
+    },
+    {
+     "over": 46,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "CW Perchard",
+     "legal_balls": 6
+    },
+    {
+     "over": 47,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Sumerauer",
+     "legal_balls": 6
+    },
+    {
+     "over": 48,
+     "runs": 15,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "CW Perchard",
+     "legal_balls": 6
+    },
+    {
+     "over": 49,
+     "runs": 13,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "J Sumerauer",
+     "legal_balls": 6
+    },
+    {
+     "over": 50,
+     "runs": 3,
+     "wickets": 2,
+     "bowler_wickets": 2,
+     "bowler": "CW Perchard",
+     "legal_balls": 6
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "team": "Jersey",
+   "batting_team": "Jersey",
+   "bowling_team": "Uganda",
+   "super_over": false,
+   "total": 259,
+   "wickets": 10,
+   "overs": "49.1",
+   "run_rate": 5.27,
+   "target": 292,
+   "extras": {
+    "wides": 7,
+    "legbyes": 6,
+    "byes": 2
+   },
+   "batting": [
+    {
+     "name": "PB Gouge",
+     "dismissal": "lbw b J Baguma",
+     "runs": 44,
+     "balls": 64,
+     "dots": 39,
+     "fours": 5,
+     "sixes": 0,
+     "strike_rate": 68.8
+    },
+    {
+     "name": "J Sumerauer",
+     "dismissal": "c K Waiswa b M Musinguzi",
+     "runs": 57,
+     "balls": 34,
+     "dots": 16,
+     "fours": 3,
+     "sixes": 5,
+     "strike_rate": 167.6
+    },
+    {
+     "name": "JAD Lawrenson",
+     "dismissal": "lbw b M Musinguzi",
+     "runs": 38,
+     "balls": 61,
+     "dots": 37,
+     "fours": 4,
+     "sixes": 0,
+     "strike_rate": 62.3
+    },
+    {
+     "name": "ZM Tribe",
+     "dismissal": "c J Baguma b AR Ramjani",
+     "runs": 23,
+     "balls": 48,
+     "dots": 29,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 47.9
+    },
+    {
+     "name": "JW Jenner",
+     "dismissal": "c Raghav Dhawan b M Musinguzi",
+     "runs": 26,
+     "balls": 26,
+     "dots": 11,
+     "fours": 3,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "H Carlyon",
+     "dismissal": "b J Miyaji",
+     "runs": 23,
+     "balls": 26,
+     "dots": 9,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 88.5
+    },
+    {
+     "name": "C Brennan",
+     "dismissal": "c Olipa Gerald b J Baguma",
+     "runs": 8,
+     "balls": 7,
+     "dots": 2,
+     "fours": 1,
+     "sixes": 0,
+     "strike_rate": 114.3
+    },
+    {
+     "name": "B Ward",
+     "dismissal": "c AR Ramjani b DM Nakrani",
+     "runs": 11,
+     "balls": 10,
+     "dots": 5,
+     "fours": 2,
+     "sixes": 0,
+     "strike_rate": 110.0
+    },
+    {
+     "name": "JE Dunford",
+     "dismissal": "b DM Nakrani",
+     "runs": 5,
+     "balls": 5,
+     "dots": 1,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 100.0
+    },
+    {
+     "name": "CW Perchard",
+     "dismissal": "c R Obuya b J Miyaji",
+     "runs": 7,
+     "balls": 10,
+     "dots": 4,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 70.0
+    },
+    {
+     "name": "G Richardson",
+     "dismissal": "not out",
+     "runs": 2,
+     "balls": 4,
+     "dots": 2,
+     "fours": 0,
+     "sixes": 0,
+     "strike_rate": 50.0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "M Musinguzi",
+     "overs": "10.0",
+     "maidens": 0,
+     "runs": 64,
+     "wickets": 3,
+     "economy": 6.4,
+     "dots": 31,
+     "wides": 2,
+     "noballs": 0
+    },
+    {
+     "name": "J Miyaji",
+     "overs": "8.1",
+     "maidens": 1,
+     "runs": 45,
+     "wickets": 2,
+     "economy": 5.51,
+     "dots": 27,
+     "wides": 3,
+     "noballs": 0
+    },
+    {
+     "name": "AR Ramjani",
+     "overs": "10.0",
+     "maidens": 0,
+     "runs": 48,
+     "wickets": 1,
+     "economy": 4.8,
+     "dots": 30,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "DM Nakrani",
+     "overs": "10.0",
+     "maidens": 0,
+     "runs": 41,
+     "wickets": 2,
+     "economy": 4.1,
+     "dots": 30,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "K Waiswa",
+     "overs": "1.0",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 0,
+     "economy": 11.0,
+     "dots": 2,
+     "wides": 0,
+     "noballs": 0
+    },
+    {
+     "name": "J Baguma",
+     "overs": "10.0",
+     "maidens": 1,
+     "runs": 42,
+     "wickets": 2,
+     "economy": 4.2,
+     "dots": 35,
+     "wides": 2,
+     "noballs": 0
+    }
+   ],
+   "phases": [
+    {
+     "phase": "Powerplay",
+     "overs": "1-10",
+     "overs_bowled": "10.0",
+     "runs": 78,
+     "wickets": 0,
+     "run_rate": 7.8
+    },
+    {
+     "phase": "Middle",
+     "overs": "11-40",
+     "overs_bowled": "30.0",
+     "runs": 128,
+     "wickets": 5,
+     "run_rate": 4.27
+    },
+    {
+     "phase": "Death",
+     "overs": "41-50",
+     "overs_bowled": "9.1",
+     "runs": 53,
+     "wickets": 5,
+     "run_rate": 5.78
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "score": 84,
+     "player": "J Sumerauer",
+     "over": "10.2",
+     "kind": "caught"
+    },
+    {
+     "wicket": 2,
+     "score": 133,
+     "player": "PB Gouge",
+     "over": "22.4",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 3,
+     "score": 161,
+     "player": "JAD Lawrenson",
+     "over": "32.2",
+     "kind": "lbw"
+    },
+    {
+     "wicket": 4,
+     "score": 195,
+     "player": "ZM Tribe",
+     "over": "37.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 5,
+     "score": 206,
+     "player": "JW Jenner",
+     "over": "39.6",
+     "kind": "caught"
+    },
+    {
+     "wicket": 6,
+     "score": 220,
+     "player": "C Brennan",
+     "over": "42.1",
+     "kind": "caught"
+    },
+    {
+     "wicket": 7,
+     "score": 237,
+     "player": "B Ward",
+     "over": "44.5",
+     "kind": "caught"
+    },
+    {
+     "wicket": 8,
+     "score": 247,
+     "player": "JE Dunford",
+     "over": "46.3",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 9,
+     "score": 249,
+     "player": "H Carlyon",
+     "over": "47.1",
+     "kind": "bowled"
+    },
+    {
+     "wicket": 10,
+     "score": 259,
+     "player": "CW Perchard",
+     "over": "49.1",
+     "kind": "caught"
+    }
+   ],
+   "partnerships": [
+    {
+     "wicket": 1,
+     "runs": 84,
+     "balls": 62,
+     "batters": [
+      "PB Gouge",
+      "J Sumerauer"
+     ],
+     "contributions": {
+      "PB Gouge": 23,
+      "J Sumerauer": 57
+     },
+     "ended_by": "J Sumerauer (caught)"
+    },
+    {
+     "wicket": 2,
+     "runs": 49,
+     "balls": 74,
+     "batters": [
+      "JAD Lawrenson",
+      "PB Gouge"
+     ],
+     "contributions": {
+      "JAD Lawrenson": 26,
+      "PB Gouge": 21
+     },
+     "ended_by": "PB Gouge (lbw)"
+    },
+    {
+     "wicket": 3,
+     "runs": 28,
+     "balls": 58,
+     "batters": [
+      "ZM Tribe",
+      "JAD Lawrenson"
+     ],
+     "contributions": {
+      "ZM Tribe": 12,
+      "JAD Lawrenson": 12
+     },
+     "ended_by": "JAD Lawrenson (lbw)"
+    },
+    {
+     "wicket": 4,
+     "runs": 34,
+     "balls": 34,
+     "batters": [
+      "JW Jenner",
+      "ZM Tribe"
+     ],
+     "contributions": {
+      "JW Jenner": 23,
+      "ZM Tribe": 11
+     },
+     "ended_by": "ZM Tribe (caught)"
+    },
+    {
+     "wicket": 5,
+     "runs": 11,
+     "balls": 12,
+     "batters": [
+      "JW Jenner",
+      "H Carlyon"
+     ],
+     "contributions": {
+      "JW Jenner": 3,
+      "H Carlyon": 8
+     },
+     "ended_by": "JW Jenner (caught)"
+    },
+    {
+     "wicket": 6,
+     "runs": 14,
+     "balls": 13,
+     "batters": [
+      "H Carlyon",
+      "C Brennan"
+     ],
+     "contributions": {
+      "H Carlyon": 4,
+      "C Brennan": 8
+     },
+     "ended_by": "C Brennan (caught)"
+    },
+    {
+     "wicket": 7,
+     "runs": 17,
+     "balls": 16,
+     "batters": [
+      "B Ward",
+      "H Carlyon"
+     ],
+     "contributions": {
+      "B Ward": 11,
+      "H Carlyon": 5
+     },
+     "ended_by": "B Ward (caught)"
+    },
+    {
+     "wicket": 8,
+     "runs": 10,
+     "balls": 10,
+     "batters": [
+      "JE Dunford",
+      "H Carlyon"
+     ],
+     "contributions": {
+      "JE Dunford": 5,
+      "H Carlyon": 5
+     },
+     "ended_by": "JE Dunford (bowled)"
+    },
+    {
+     "wicket": 9,
+     "runs": 2,
+     "balls": 4,
+     "batters": [
+      "CW Perchard",
+      "H Carlyon"
+     ],
+     "contributions": {
+      "CW Perchard": 1,
+      "H Carlyon": 1
+     },
+     "ended_by": "H Carlyon (bowled)"
+    },
+    {
+     "wicket": 10,
+     "runs": 10,
+     "balls": 12,
+     "batters": [
+      "G Richardson",
+      "CW Perchard"
+     ],
+     "contributions": {
+      "G Richardson": 2,
+      "CW Perchard": 6
+     },
+     "ended_by": "CW Perchard (caught)"
+    }
+   ],
+   "over_by_over": [
+    {
+     "over": 1,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Musinguzi",
+     "legal_balls": 6
+    },
+    {
+     "over": 2,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Miyaji",
+     "legal_balls": 6
+    },
+    {
+     "over": 3,
+     "runs": 16,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Musinguzi",
+     "legal_balls": 6
+    },
+    {
+     "over": 4,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Miyaji",
+     "legal_balls": 6
+    },
+    {
+     "over": 5,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AR Ramjani",
+     "legal_balls": 6
+    },
+    {
+     "over": 6,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Miyaji",
+     "legal_balls": 6
+    },
+    {
+     "over": 7,
+     "runs": 9,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AR Ramjani",
+     "legal_balls": 6
+    },
+    {
+     "over": 8,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Miyaji",
+     "legal_balls": 6
+    },
+    {
+     "over": 9,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AR Ramjani",
+     "legal_balls": 6
+    },
+    {
+     "over": 10,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "DM Nakrani",
+     "legal_balls": 6
+    },
+    {
+     "over": 11,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "M Musinguzi",
+     "legal_balls": 6
+    },
+    {
+     "over": 12,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "DM Nakrani",
+     "legal_balls": 6
+    },
+    {
+     "over": 13,
+     "runs": 7,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Musinguzi",
+     "legal_balls": 6
+    },
+    {
+     "over": 14,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "DM Nakrani",
+     "legal_balls": 6
+    },
+    {
+     "over": 15,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Musinguzi",
+     "legal_balls": 6
+    },
+    {
+     "over": 16,
+     "runs": 11,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "K Waiswa",
+     "legal_balls": 6
+    },
+    {
+     "over": 17,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Baguma",
+     "legal_balls": 6
+    },
+    {
+     "over": 18,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AR Ramjani",
+     "legal_balls": 6
+    },
+    {
+     "over": 19,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Baguma",
+     "legal_balls": 6
+    },
+    {
+     "over": 20,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AR Ramjani",
+     "legal_balls": 6
+    },
+    {
+     "over": 21,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Baguma",
+     "legal_balls": 6
+    },
+    {
+     "over": 22,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "DM Nakrani",
+     "legal_balls": 6
+    },
+    {
+     "over": 23,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "J Baguma",
+     "legal_balls": 6
+    },
+    {
+     "over": 24,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "DM Nakrani",
+     "legal_balls": 6
+    },
+    {
+     "over": 25,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Baguma",
+     "legal_balls": 6
+    },
+    {
+     "over": 26,
+     "runs": 3,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "DM Nakrani",
+     "legal_balls": 6
+    },
+    {
+     "over": 27,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Baguma",
+     "legal_balls": 6
+    },
+    {
+     "over": 28,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AR Ramjani",
+     "legal_balls": 6
+    },
+    {
+     "over": 29,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Musinguzi",
+     "legal_balls": 6
+    },
+    {
+     "over": 30,
+     "runs": 1,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AR Ramjani",
+     "legal_balls": 6
+    },
+    {
+     "over": 31,
+     "runs": 2,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Musinguzi",
+     "legal_balls": 6
+    },
+    {
+     "over": 32,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AR Ramjani",
+     "legal_balls": 6
+    },
+    {
+     "over": 33,
+     "runs": 6,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "M Musinguzi",
+     "legal_balls": 6
+    },
+    {
+     "over": 34,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Miyaji",
+     "legal_balls": 6
+    },
+    {
+     "over": 35,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Baguma",
+     "legal_balls": 6
+    },
+    {
+     "over": 36,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Miyaji",
+     "legal_balls": 6
+    },
+    {
+     "over": 37,
+     "runs": 10,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "M Musinguzi",
+     "legal_balls": 6
+    },
+    {
+     "over": 38,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "AR Ramjani",
+     "legal_balls": 6
+    },
+    {
+     "over": 39,
+     "runs": 4,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Baguma",
+     "legal_balls": 6
+    },
+    {
+     "over": 40,
+     "runs": 7,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "M Musinguzi",
+     "legal_balls": 6
+    },
+    {
+     "over": 41,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Baguma",
+     "legal_balls": 6
+    },
+    {
+     "over": 42,
+     "runs": 8,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "DM Nakrani",
+     "legal_balls": 6
+    },
+    {
+     "over": 43,
+     "runs": 10,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "J Baguma",
+     "legal_balls": 6
+    },
+    {
+     "over": 44,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "AR Ramjani",
+     "legal_balls": 6
+    },
+    {
+     "over": 45,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "DM Nakrani",
+     "legal_balls": 6
+    },
+    {
+     "over": 46,
+     "runs": 6,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "J Miyaji",
+     "legal_balls": 6
+    },
+    {
+     "over": 47,
+     "runs": 4,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "DM Nakrani",
+     "legal_balls": 6
+    },
+    {
+     "over": 48,
+     "runs": 5,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "J Miyaji",
+     "legal_balls": 6
+    },
+    {
+     "over": 49,
+     "runs": 5,
+     "wickets": 0,
+     "bowler_wickets": 0,
+     "bowler": "DM Nakrani",
+     "legal_balls": 6
+    },
+    {
+     "over": 50,
+     "runs": 0,
+     "wickets": 1,
+     "bowler_wickets": 1,
+     "bowler": "J Miyaji",
+     "legal_balls": 1
+    }
+   ]
+  }
+ ],
+ "top_performers": {
+  "batters": [
+   {
+    "name": "Raghav Dhawan",
+    "runs": 92,
+    "balls": 127,
+    "strike_rate": 72.4
+   },
+   {
+    "name": "SL Verma",
+    "runs": 64,
+    "balls": 57,
+    "strike_rate": 112.3
+   },
+   {
+    "name": "J Sumerauer",
+    "runs": 57,
+    "balls": 34,
+    "strike_rate": 167.6
+   }
+  ],
+  "bowlers": [
+   {
+    "name": "CW Perchard",
+    "figures": "3/46",
+    "overs": "8.0",
+    "economy": 5.75
+   },
+   {
+    "name": "M Musinguzi",
+    "figures": "3/64",
+    "overs": "10.0",
+    "economy": 6.4
+   },
+   {
+    "name": "B Ward",
+    "figures": "3/72",
+    "overs": "10.0",
+    "economy": 7.2
+   }
+  ]
+ },
+ "turning_points": [
+  {
+   "innings": 1,
+   "team": "Uganda",
+   "type": "big_over",
+   "over": 45,
+   "detail": "Over 45 (B Ward) went for 19 runs"
+  },
+  {
+   "innings": 1,
+   "team": "Uganda",
+   "type": "big_over",
+   "over": 48,
+   "detail": "Over 48 (CW Perchard) went for 15 runs"
+  },
+  {
+   "innings": 1,
+   "team": "Uganda",
+   "type": "wicket_burst",
+   "over": 50,
+   "detail": "2 wickets fell in over 50 (bowled by CW Perchard, 2 credited to CW Perchard)"
+  },
+  {
+   "innings": 2,
+   "team": "Jersey",
+   "type": "big_over",
+   "over": 3,
+   "detail": "Over 3 (M Musinguzi) went for 16 runs"
+  },
+  {
+   "innings": 2,
+   "team": "Jersey",
+   "type": "required_rate",
+   "over": 6,
+   "detail": "After 6 overs: 42 scored, needed 250 from 44 overs (RRR 5.68)"
+  },
+  {
+   "innings": 2,
+   "team": "Jersey",
+   "type": "required_rate",
+   "over": 10,
+   "detail": "After 10 overs: 78 scored, needed 214 from 40 overs (RRR 5.35)"
+  },
+  {
+   "innings": 2,
+   "team": "Jersey",
+   "type": "required_rate",
+   "over": 15,
+   "detail": "After 15 overs: 100 scored, needed 192 from 35 overs (RRR 5.49)"
+  },
+  {
+   "innings": 2,
+   "team": "Jersey",
+   "type": "required_rate",
+   "over": 40,
+   "detail": "After 40 overs: 206 scored, needed 86 from 10 overs (RRR 8.6)"
+  }
+ ],
+ "checks": []
+}
